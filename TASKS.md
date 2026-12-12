@@ -16,11 +16,11 @@ Selesai bila: halaman kosong tampil secara lokal dan di GitHub Pages.
 ## Fase 1: Naskah dan riset (11 jam)
 
 - [ ] T1.1 Putuskan sumber VO dan reviewer naskah. (0,5)
-- [ ] T1.2 Kumpulkan rujukan dan verifikasi tanggal keenam episode. (3)
-- [ ] T1.3 Tulis naskah episode 1, bagi per adegan, sertakan sumber tiap klaim. (3)
-- [ ] T1.4 Tulis judul dan ringkasan episode 2 sampai 6. (1,5)
+- [ ] T1.2 Kumpulkan rujukan dan verifikasi tanggal keenam episode. (3) Sebagian: lihat `riset/rujukan.md`; nomor halaman kitab dan tahun Hijriah belum dicek.
+- [x] T1.3 Tulis naskah episode 1, bagi per adegan, sertakan sumber tiap klaim. (3)
+- [x] T1.4 Tulis judul dan ringkasan episode 2 sampai 6. (1,5)
 - [ ] T1.5 Review naskah dan terapkan koreksi. (1)
-- [ ] T1.6 Susun outline musim 2 sampai 8: judul, rentang tahun, daftar episode, rujukan utama. (2)
+- [x] T1.6 Susun outline musim 2 sampai 8: judul, rentang tahun, daftar episode, rujukan utama. (2)
 
 Selesai bila: naskah episode 1 disetujui reviewer. VO belum boleh dibuat sebelum ini.
 
