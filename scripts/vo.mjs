@@ -1,8 +1,8 @@
 // Membuat VO adegan 2 dan seterusnya dengan VoxCPM2 di ComfyUI, meniru suara adegan 1.
 // Jalankan ComfyUI lebih dulu, lalu: node scripts/vo.mjs e01 2 3 4 5
 // Variabel: COMFY (alamat server), SEED (ganti bila hasil kurang pas).
-import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { rapikan } from './rapikan-vo.mjs';
 
 const [id, ...scenes] = process.argv.slice(2);
 const api = process.env.COMFY ?? 'http://127.0.0.1:8188';
@@ -52,7 +52,6 @@ for (const scene of scenes.map(Number)) {
   const query = new URLSearchParams(file);
   const flac = `${dir}/s${scene}.flac`;
   writeFileSync(flac, Buffer.from(await (await fetch(`${api}/view?${query}`)).arrayBuffer()));
-  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', flac, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
-    '-ar', '48000', '-b:a', '192k', `${dir}/s${scene}.mp3`]);
+  rapikan(flac, `${dir}/s${scene}.mp3`);
   console.log(`s${scene}.mp3 selesai`);
 }

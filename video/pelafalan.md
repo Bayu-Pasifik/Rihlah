@@ -24,3 +24,7 @@ Tulis di `teks.json` seperti kolom "Ditulis untuk VO". Tambahkan baris bila ada 
 | Al-Qur’an | Al-Qur'an (apostrof lurus) |
 
 Istilah yang perlu didengar saat review: Makkah, Al-Qur'an, Ibrahim, Ismail, zamzam, Ka'bah, Quraisy, Qushay bin Kilab, Syam, Abrahah, Abu Thalib, Al-Amin, Hajar Aswad, Hira.
+
+## Merapikan hasil
+
+`scripts/vo.mjs` memanggil `scripts/rapikan-vo.mjs`, yang membuang bunyi sisa suara acuan (sekitar 0,2 detik di awal hasil kloning) dan meredam ujung. Bila sebuah potongan berakhir terpotong, buat ulang adegan itu dengan `SEED` lain, misalnya `SEED=7 node scripts/vo.mjs e02 4`.
