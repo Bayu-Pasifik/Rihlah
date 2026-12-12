@@ -1,0 +1,85 @@
+{
+  "scenes": [
+    {
+      "heading": "Sejak 1970-an",
+      "kicker": "Perubahan besar",
+      "visual": "dunia",
+      "sources": [
+        "lapidus",
+        "hourani"
+      ],
+      "text": "Sejak tahun tujuh puluhan, minyak mengubah ekonomi Teluk, Revolusi Iran mengganti monarki dengan republik Islam, dan perhatian pada identitas agama menguat di banyak negeri, dengan bentuk yang sangat beragam."
+    },
+    {
+      "heading": "Konflik dan kemanusiaan",
+      "kicker": "Belum selesai",
+      "visual": "duka",
+      "sources": [
+        "rogan",
+        "lapidus"
+      ],
+      "text": "Perang dan krisis menimpa sejumlah negeri, dan kekerasan atas nama agama paling banyak memakan korban muslim sendiri. Situs ini tidak menilai pihak dalam konflik yang masih berlangsung."
+    },
+    {
+      "heading": "Di mana-mana",
+      "kicker": "Sekitar seperempat penduduk dunia",
+      "visual": {
+        "points": [
+          [
+            "Jakarta",
+            1188,
+            582,
+            "l"
+          ],
+          [
+            "Karachi",
+            790,
+            271,
+            "r"
+          ],
+          [
+            "Kairo",
+            432,
+            220,
+            "r"
+          ],
+          [
+            "Lagos",
+            154,
+            455,
+            "r"
+          ],
+          [
+            "London",
+            119,
+            5,
+            "r"
+          ]
+        ]
+      },
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Muslim kini sekitar seperempat penduduk dunia. Sebagian besar tidak berbahasa Arab. Indonesia termasuk negara dengan penduduk muslim terbanyak, dan komunitas muslim tumbuh di Eropa serta Amerika."
+    },
+    {
+      "heading": "Ilmu dan karya",
+      "kicker": "Zaman digital",
+      "visual": "astrolab",
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Para muslim berkarya di sains, seni, usaha, dan kemanusiaan. Teknologi digital membuat ilmu agama mudah dijangkau, sekaligus menuntut ketelitian dalam memilih sumber."
+    },
+    {
+      "heading": "Perjalanan berlanjut",
+      "kicker": "Penutup Rihlah",
+      "visual": "kabah",
+      "sources": [
+        "quran7",
+        "hourani"
+      ],
+      "text": "Dari lembah Makkah hingga seluruh penjuru bumi, perjalanan ini belum selesai. Setiap tahun jutaan orang dari berbagai bangsa berkumpul menunaikan haji. Sejarah berikutnya sedang ditulis hari ini."
+    }
+  ]
+}

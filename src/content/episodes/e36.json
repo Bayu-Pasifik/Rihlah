@@ -1,0 +1,84 @@
+{
+  "season": 8,
+  "order": 3,
+  "slug": "akhir-utsmani",
+  "title": "Akhir Kesultanan Utsmani",
+  "years": {
+    "from": 1908,
+    "to": 1924
+  },
+  "place": {
+    "name": "Istanbul",
+    "x": 410,
+    "y": 110,
+    "side": "r"
+  },
+  "summary": "Revolusi Turki Muda, Perang Dunia Pertama, pembagian wilayah, dan penghapusan khilafah.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Turki Muda"
+    },
+    {
+      "t": 11,
+      "title": "Perang Dunia"
+    },
+    {
+      "t": 23,
+      "title": "Janji dan pembagian"
+    },
+    {
+      "t": 37,
+      "title": "Republik Turki"
+    },
+    {
+      "t": 49,
+      "title": "Khilafah dihapus"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "rogan-fall",
+        "finkel"
+      ],
+      "text": "Gerakan Turki Muda memaksa sultan memulihkan konstitusi. Harapan besar segera diuji oleh perang di Libya dan Balkan, yang membuat Utsmani kehilangan banyak wilayah."
+    },
+    {
+      "t": 11.2,
+      "sources": [
+        "rogan-fall"
+      ],
+      "text": "Utsmani berperang di pihak Jerman. Perang membawa kelaparan dan penderitaan luar biasa, termasuk pembunuhan massal warga Armenia, yang oleh banyak sejarawan disebut genosida."
+    },
+    {
+      "t": 23.2,
+      "sources": [
+        "rogan-fall",
+        "rogan"
+      ],
+      "text": "Inggris menjanjikan kemerdekaan kepada pemimpin Arab, tetapi diam-diam membagi wilayah dengan Prancis. Deklarasi Balfour mendukung tanah air Yahudi di Palestina. Janji yang bertentangan itu berdampak panjang."
+    },
+    {
+      "t": 37,
+      "sources": [
+        "finkel",
+        "rogan-fall"
+      ],
+      "text": "Mustafa Kemal memimpin perang kemerdekaan melawan pendudukan asing. Kesultanan dihapus, sultan terakhir meninggalkan negeri, dan Republik Turki diproklamasikan dengan ibu kota Ankara."
+    },
+    {
+      "t": 49.5,
+      "sources": [
+        "finkel",
+        "hourani"
+      ],
+      "text": "Pada bulan Maret seribu sembilan ratus dua puluh empat, jabatan khalifah dihapus. Umat di berbagai negeri, termasuk India dan Nusantara, bereaksi dan membahas masa depan kepemimpinan Islam."
+    }
+  ],
+  "draft": true,
+  "video": "video/e36.mp4",
+  "poster": "video/e36.webp",
+  "captions": "video/e36.id.vtt"
+}

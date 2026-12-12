@@ -1,0 +1,52 @@
+{
+  "scenes": [
+    {
+      "heading": "Seruan pemurnian",
+      "kicker": "Abad ke-18",
+      "visual": "tenda",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Di Arabia, Muhammad bin Abdul Wahhab menyerukan pemurnian tauhid dan bersekutu dengan keluarga Saud. Gerakan ini berpengaruh luas, dan juga ditentang keras oleh banyak ulama."
+    },
+    {
+      "heading": "Al-Afghani dan Abduh",
+      "kicker": "Akhir abad ke-19",
+      "visual": "koran",
+      "sources": [
+        "hourani"
+      ],
+      "text": "Jamaluddin al-Afghani menyerukan persatuan menghadapi penjajahan. Muridnya, Muhammad Abduh, mendorong pembaruan pendidikan dan penggunaan akal dalam memahami ajaran agama."
+    },
+    {
+      "heading": "India",
+      "kicker": "Aligarh dan Deoband",
+      "visual": "buku",
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Di India, Sayyid Ahmad Khan mendirikan perguruan di Aligarh yang memadukan ilmu modern. Madrasah Deoband memilih memperkuat ilmu agama. Dua jalan itu sama-sama meninggalkan pengaruh panjang."
+    },
+    {
+      "heading": "Perempuan dan pendidikan",
+      "kicker": "Awal abad ke-20",
+      "visual": "cahaya",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Pendidikan perempuan menjadi bahan pembaruan penting. Di berbagai negeri, sekolah putri berdiri, dan para perempuan sendiri menulis serta berorganisasi memperjuangkan haknya."
+    },
+    {
+      "heading": "Banyak jalan",
+      "kicker": "Agama dan bangsa",
+      "visual": "timbangan",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Umat tidak bergerak ke satu arah. Ada yang menekankan kebangsaan, ada persatuan Islam, ada pemisahan agama dan negara, ada pula penerapan syariat. Perdebatan itu masih berlangsung."
+    }
+  ]
+}

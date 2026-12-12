@@ -1,0 +1,83 @@
+{
+  "season": 8,
+  "order": 2,
+  "slug": "gerakan-pembaruan",
+  "title": "Gerakan pembaruan",
+  "years": {
+    "from": 1750,
+    "to": 1940
+  },
+  "place": {
+    "name": "Kairo",
+    "x": 432,
+    "y": 220,
+    "side": "r"
+  },
+  "summary": "Pemurnian ajaran, modernisme, pendidikan, dan gagasan kebangsaan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Seruan pemurnian"
+    },
+    {
+      "t": 12,
+      "title": "Al-Afghani dan Abduh"
+    },
+    {
+      "t": 24,
+      "title": "India"
+    },
+    {
+      "t": 37,
+      "title": "Perempuan dan pendidikan"
+    },
+    {
+      "t": 50,
+      "title": "Banyak jalan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Di Arabia, Muhammad bin Abdul Wahhab menyerukan pemurnian tauhid dan bersekutu dengan keluarga Saud. Gerakan ini berpengaruh luas, dan juga ditentang keras oleh banyak ulama."
+    },
+    {
+      "t": 12.2,
+      "sources": [
+        "hourani"
+      ],
+      "text": "Jamaluddin al-Afghani menyerukan persatuan menghadapi penjajahan. Muridnya, Muhammad Abduh, mendorong pembaruan pendidikan dan penggunaan akal dalam memahami ajaran agama."
+    },
+    {
+      "t": 24.6,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Di India, Sayyid Ahmad Khan mendirikan perguruan di Aligarh yang memadukan ilmu modern. Madrasah Deoband memilih memperkuat ilmu agama. Dua jalan itu sama-sama meninggalkan pengaruh panjang."
+    },
+    {
+      "t": 37.9,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Pendidikan perempuan menjadi bahan pembaruan penting. Di berbagai negeri, sekolah putri berdiri, dan para perempuan sendiri menulis serta berorganisasi memperjuangkan haknya."
+    },
+    {
+      "t": 50.1,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Umat tidak bergerak ke satu arah. Ada yang menekankan kebangsaan, ada persatuan Islam, ada pemisahan agama dan negara, ada pula penerapan syariat. Perdebatan itu masih berlangsung."
+    }
+  ],
+  "draft": true,
+  "video": "video/e35.mp4",
+  "poster": "video/e35.webp",
+  "captions": "video/e35.id.vtt"
+}

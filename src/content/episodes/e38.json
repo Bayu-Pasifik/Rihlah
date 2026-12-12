@@ -1,0 +1,83 @@
+{
+  "season": 8,
+  "order": 5,
+  "slug": "umat-islam-masa-kini",
+  "title": "Umat Islam masa kini",
+  "years": {
+    "from": 1970,
+    "to": null
+  },
+  "place": {
+    "name": "Makkah",
+    "x": 518,
+    "y": 306,
+    "side": "r"
+  },
+  "summary": "Gambaran ringkas sejak 1970-an. Diperbarui sampai Desember 2026.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Sejak 1970-an"
+    },
+    {
+      "t": 14,
+      "title": "Konflik dan kemanusiaan"
+    },
+    {
+      "t": 25,
+      "title": "Di mana-mana"
+    },
+    {
+      "t": 39,
+      "title": "Ilmu dan karya"
+    },
+    {
+      "t": 51,
+      "title": "Perjalanan berlanjut"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "lapidus",
+        "hourani"
+      ],
+      "text": "Sejak tahun tujuh puluhan, minyak mengubah ekonomi Teluk, Revolusi Iran mengganti monarki dengan republik Islam, dan perhatian pada identitas agama menguat di banyak negeri, dengan bentuk yang sangat beragam."
+    },
+    {
+      "t": 14,
+      "sources": [
+        "rogan",
+        "lapidus"
+      ],
+      "text": "Perang dan krisis menimpa sejumlah negeri, dan kekerasan atas nama agama paling banyak memakan korban muslim sendiri. Situs ini tidak menilai pihak dalam konflik yang masih berlangsung."
+    },
+    {
+      "t": 25.6,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Muslim kini sekitar seperempat penduduk dunia. Sebagian besar tidak berbahasa Arab. Indonesia termasuk negara dengan penduduk muslim terbanyak, dan komunitas muslim tumbuh di Eropa serta Amerika."
+    },
+    {
+      "t": 39.1,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Para muslim berkarya di sains, seni, usaha, dan kemanusiaan. Teknologi digital membuat ilmu agama mudah dijangkau, sekaligus menuntut ketelitian dalam memilih sumber."
+    },
+    {
+      "t": 51.5,
+      "sources": [
+        "quran7",
+        "hourani"
+      ],
+      "text": "Dari lembah Makkah hingga seluruh penjuru bumi, perjalanan ini belum selesai. Setiap tahun jutaan orang dari berbagai bangsa berkumpul menunaikan haji. Sejarah berikutnya sedang ditulis hari ini."
+    }
+  ],
+  "draft": true,
+  "video": "video/e38.mp4",
+  "poster": "video/e38.webp",
+  "captions": "video/e38.id.vtt"
+}

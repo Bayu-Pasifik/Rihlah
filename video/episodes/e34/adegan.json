@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "heading": "Napoleon di Mesir",
+      "kicker": "1798 M",
+      "visual": "kapal",
+      "sources": [
+        "hourani",
+        "rogan"
+      ],
+      "text": "Pasukan Prancis di bawah Napoleon mendarat di Mesir. Pendudukannya singkat, tetapi peristiwa itu menyadarkan banyak orang akan jauhnya kemajuan militer dan teknologi Eropa."
+    },
+    {
+      "heading": "Negeri demi negeri",
+      "kicker": "Abad ke-19",
+      "visual": {
+        "points": [
+          [
+            "Aljir",
+            151,
+            153,
+            "b"
+          ],
+          [
+            "Kairo",
+            432,
+            220,
+            "b"
+          ],
+          [
+            "Delhi",
+            892,
+            234,
+            "b"
+          ],
+          [
+            "Jakarta",
+            1188,
+            582,
+            "l"
+          ]
+        ]
+      },
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Prancis menduduki Aljazair, Inggris menguasai India dan Mesir, Belanda mengukuhkan diri di Nusantara, dan Rusia bergerak ke Asia Tengah. Sebagian besar dunia muslim berada di bawah bayang-bayang asing."
+    },
+    {
+      "heading": "Melawan",
+      "kicker": "Abdul Qadir dan lainnya",
+      "visual": "uhud",
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Perlawanan muncul di banyak tempat. Amir Abdul Qadir di Aljazair dan Imam Syamil di Kaukasus bertahan bertahun-tahun, dan dikenang juga karena sikap terhormat mereka."
+    },
+    {
+      "heading": "Tanzimat",
+      "kicker": "Pembaruan Utsmani",
+      "visual": "dokumen",
+      "sources": [
+        "finkel",
+        "rogan"
+      ],
+      "text": "Utsmani mencoba membenahi diri lewat Tanzimat: tentara, hukum, sekolah, dan kesetaraan warga. Hasilnya nyata di beberapa bidang, tetapi utang dan kehilangan wilayah terus membebani."
+    },
+    {
+      "heading": "Dunia yang berubah",
+      "kicker": "Cetak, telegraf, kapal uap",
+      "visual": "koran",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Mesin cetak, telegraf, dan kapal uap mengubah kehidupan. Jemaah haji makin banyak, surat kabar berbahasa Arab, Turki, Urdu, dan Melayu tumbuh, dan gagasan menyebar cepat."
+    }
+  ]
+}

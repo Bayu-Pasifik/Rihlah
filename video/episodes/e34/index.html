@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- Dibuat oleh scripts/episode.mjs dari adegan.json. Jangan disunting langsung. -->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: 'Fraunces'; src: url('assets/fraunces.woff2') format('woff2'); font-weight: 100 900; }
+      @font-face { font-family: 'Source Sans'; src: url('assets/source-sans.woff2') format('woff2'); font-weight: 200 900; }
+      body { margin: 0; background: #101b2d; }
+      #root { position: relative; width: 1280px; height: 720px; overflow: hidden; color: #ede3cc; font-family: 'Source Sans', sans-serif; }
+      .clip { position: absolute; inset: 0; background: #101b2d; }
+      svg { position: absolute; inset: 0; width: 1280px; height: 720px; }
+      .judul { position: absolute; left: 102px; top: 64px; right: 102px; text-shadow: 0 2px 12px #101b2d; }
+      .judul small { display: block; font-size: 28px; color: #d2a24c; letter-spacing: 1px; }
+      .judul h1 { margin: 6px 0 0; font: 600 62px/1.1 'Fraunces', serif; }
+      .rujukan { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 140px; font-size: 30px; line-height: 1.6; }
+      .rujukan h2 { font: 600 56px 'Fraunces', serif; margin: 0 0 16px; color: #d2a24c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="e34" data-start="0" data-duration="69.9" data-width="1280" data-height="720">
+      <section id="s1" class="clip" data-start="0" data-duration="11.6" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><circle class="a1" cx="1000" cy="270" r="60" fill="#d2a24c"/><g class="a1"><g class="hanyut"><path d="M430 520 H830 L760 610 H500Z" fill="#4a4436"/><path d="M630 520 V240" stroke="#ede3cc" stroke-width="10"/><path class="a2" d="M645 260 C780 330 800 420 790 490 H645Z" fill="#ede3cc"/><path class="a2" d="M615 290 C520 350 490 430 500 490 H615Z" fill="#6b7a99"/></g></g><g fill="none" stroke="#8fc0c9" stroke-width="8"><path class="hanyut" d="M-80 610 q80 -30 160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0"/><path class="a3" d="M-40 660 q80 -30 160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0 t160 0"/></g></svg>
+        <div class="judul"><small>1798 M</small><h1>Napoleon di Mesir</h1></div>
+      </section>
+      <section id="s2" class="clip" data-start="11.6" data-duration="14" data-track-index="1">
+        <svg viewBox="-139.9 -188.9 1618.7 910.5"><image href="assets/peta-daratan.svg" x="0" y="0" width="1520" height="640"/><g class="a1"><circle cx="151" cy="153" r="16.187317073170732" fill="#d2a24c"/><text x="180.13717073170733" y="169.18731707317073" text-anchor="start" font-size="42.087024390243904" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Aljir</text></g><g class="a2"><circle cx="432" cy="220" r="16.187317073170732" fill="#d2a24c"/><text x="461.13717073170733" y="236.18731707317073" text-anchor="start" font-size="42.087024390243904" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Kairo</text></g><g class="a3"><circle cx="892" cy="234" r="16.187317073170732" fill="#d2a24c"/><text x="921.1371707317073" y="250.18731707317073" text-anchor="start" font-size="42.087024390243904" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Delhi</text></g><g class="a3"><circle cx="1188" cy="582" r="16.187317073170732" fill="#d2a24c"/><text x="1158.8628292682927" y="598.1873170731708" text-anchor="end" font-size="42.087024390243904" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Jakarta</text></g></svg>
+        <div class="judul"><small>Abad ke-19</small><h1>Negeri demi negeri</h1></div>
+      </section>
+      <section id="s3" class="clip" data-start="25.6" data-duration="11.4" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><path d="M80 620 L330 360 L520 440 L720 290 L930 420 L1220 620Z" fill="#b0563f"/><path class="a1" d="M300 640 C420 520 560 520 660 640Z" fill="#2c3f5c"/><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#4a4436"/><g class="a2" stroke="#ede3cc" stroke-width="7"><path d="M420 540 l110 -130 m0 0 l-32 8 m32 -8 l-6 32"/><path d="M470 540 l110 -130 m0 0 l-32 8 m32 -8 l-6 32"/><path d="M520 540 l110 -130 m0 0 l-32 8 m32 -8 l-6 32"/></g><path class="a3" d="M760 660 C900 600 1020 520 960 470" fill="none" stroke="#d2a24c" stroke-width="7" stroke-dasharray="2 20" stroke-linecap="round"/></svg>
+        <div class="judul"><small>Abdul Qadir dan lainnya</small><h1>Melawan</h1></div>
+      </section>
+      <section id="s4" class="clip" data-start="37" data-duration="13.8" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#223553"/><g class="a1"><g class=""><rect x="450" y="240" width="380" height="420" rx="18" fill="#ede3cc"/><rect x="495" y="300" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="345" width="250" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="390" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="435" width="250" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="480" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="525" width="250" height="12" rx="6" fill="#2c3f5c"/></g></g><circle class="a2" cx="760" cy="600" r="48" fill="#6f8f72"/><g class="a3" stroke="#d2a24c" stroke-width="10" fill="none"><circle cx="300" cy="470" r="60"/><circle cx="980" cy="470" r="60"/></g></svg>
+        <div class="judul"><small>Pembaruan Utsmani</small><h1>Tanzimat</h1></div>
+      </section>
+      <section id="s5" class="clip" data-start="50.8" data-duration="14.1" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#223553"/><g class="a1"><rect x="410" y="300" width="460" height="330" rx="8" fill="#ede3cc"/><rect x="445" y="330" width="390" height="46" fill="#2c3f5c"/><rect x="445" y="405" width="180" height="11" fill="#6b7a99"/><rect x="655" y="405" width="180" height="11" fill="#6b7a99"/><rect x="445" y="440" width="180" height="11" fill="#6b7a99"/><rect x="655" y="440" width="180" height="11" fill="#6b7a99"/><rect x="445" y="475" width="180" height="11" fill="#6b7a99"/><rect x="655" y="475" width="180" height="11" fill="#6b7a99"/><rect x="445" y="510" width="180" height="11" fill="#6b7a99"/><rect x="655" y="510" width="180" height="11" fill="#6b7a99"/><rect x="445" y="545" width="180" height="11" fill="#6b7a99"/><rect x="655" y="545" width="180" height="11" fill="#6b7a99"/><rect x="445" y="580" width="180" height="11" fill="#6b7a99"/><rect x="655" y="580" width="180" height="11" fill="#6b7a99"/></g><g class="a2" stroke="#d2a24c" stroke-width="10" fill="none"><path d="M330 620 L380 440"/><path d="M310 620 h50"/></g><circle class="a3" cx="970" cy="560" r="46" fill="#b0563f"/></svg>
+        <div class="judul"><small>Cetak, telegraf, kapal uap</small><h1>Dunia yang berubah</h1></div>
+      </section>
+      <section id="penutup" class="clip" data-start="64.9" data-duration="5" data-track-index="1">
+        <div class="rujukan">
+          <h2>Rujukan untuk diperiksa</h2>
+          <div><em>Draf: naskah belum direview.</em></div>
+          <div>Albert Hourani, A History of the Arab Peoples.</div>
+          <div>Eugene Rogan, The Arabs: A History.</div>
+          <div>Ira M. Lapidus, A History of Islamic Societies.</div>
+          <div>Caroline Finkel, Osman’s Dream.</div>
+        </div>
+      </section>
+
+      <audio id="vo1" data-start="0.4" data-duration="10.56" data-track-index="2" data-volume="1" src="assets/vo-s1.mp3"></audio>
+      <audio id="vo2" data-start="12.0" data-duration="12.96" data-track-index="2" data-volume="1" src="assets/vo-s2.mp3"></audio>
+      <audio id="vo3" data-start="26.0" data-duration="10.4" data-track-index="2" data-volume="1" src="assets/vo-s3.mp3"></audio>
+      <audio id="vo4" data-start="37.4" data-duration="12.8" data-track-index="2" data-volume="1" src="assets/vo-s4.mp3"></audio>
+      <audio id="vo5" data-start="51.2" data-duration="13.12" data-track-index="2" data-volume="1" src="assets/vo-s5.mp3"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const scenes = [[0,11.6],[11.6,14],[25.6,11.4],[37,13.8],[50.8,14.1]];
+
+      scenes.forEach(([at, dur], i) => {
+        const q = (sel) => document.querySelectorAll('#s' + (i + 1) + ' ' + sel);
+        tl.fromTo(q('.judul'), { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, at + 0.3);
+        // benda muncul bertahap: a1 di awal, a2 di tengah, a3 mendekati akhir
+        [['.a1', 0.05], ['.a2', 0.35], ['.a3', 0.62]].forEach(([cls, part]) => {
+          if (q(cls).length) tl.fromTo(q(cls), { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 1.2, stagger: 0.25, ease: 'power2.out' }, at + dur * part);
+        });
+        // garis rute tergambar bergantian
+        const routes = q('.garis');
+        routes.forEach((el, n) => {
+          tl.fromTo(el, { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: (dur * 0.6) / routes.length, ease: 'power1.inOut' }, at + dur * 0.15 + (n * dur * 0.6) / routes.length);
+        });
+        if (q('.hanyut').length) tl.fromTo(q('.hanyut'), { x: -40 }, { x: 40, duration: dur, ease: 'none' }, at);
+      });
+      tl.fromTo('#penutup .rujukan', { opacity: 0 }, { opacity: 1, duration: 0.8 }, 64.9 + 0.1);
+
+      window.__timelines.e34 = tl;
+    </script>
+  </body>
+</html>

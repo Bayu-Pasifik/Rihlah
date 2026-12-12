@@ -1,0 +1,74 @@
+{
+  "scenes": [
+    {
+      "heading": "Menuju merdeka",
+      "kicker": "1945 dan sesudahnya",
+      "visual": "cahaya",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Setelah Perang Dunia Kedua, penjajahan lama runtuh. Indonesia menyatakan merdeka pada tahun seribu sembilan ratus empat puluh lima, disusul banyak negeri berpenduduk muslim di Asia dan Afrika."
+    },
+    {
+      "heading": "India dan Pakistan",
+      "kicker": "1947 M",
+      "visual": {
+        "points": [
+          [
+            "Karachi",
+            790,
+            271,
+            "l"
+          ],
+          [
+            "Delhi",
+            892,
+            234,
+            "r"
+          ],
+          [
+            "Dhaka",
+            1024,
+            283,
+            "r"
+          ]
+        ]
+      },
+      "sources": [
+        "lapidus"
+      ],
+      "text": "India jajahan Inggris terbagi menjadi India dan Pakistan. Jutaan orang berpindah, dan kekerasan antarkelompok merenggut sangat banyak nyawa. Bagian timur Pakistan kelak menjadi Bangladesh."
+    },
+    {
+      "heading": "Palestina",
+      "kicker": "1948 M",
+      "visual": "duka",
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Berdirinya Israel disertai perang. Ratusan ribu warga Palestina mengungsi atau terusir, dan banyak orang Yahudi dari negeri Arab juga kemudian berpindah. Konflik ini belum selesai."
+    },
+    {
+      "heading": "Aljazair",
+      "kicker": "1954 sampai 1962 M",
+      "visual": "uhud",
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Rakyat Aljazair menjalani perang panjang dan berat melawan Prancis sebelum meraih kemerdekaan. Perjuangan itu menjadi salah satu lambang akhir zaman penjajahan."
+    },
+    {
+      "heading": "Membangun negara",
+      "kicker": "1955 sampai 1971 M",
+      "visual": "koran",
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Negara-negara baru memilih bentuk beragam: kerajaan, republik, sosialis, atau berasas Islam. Pada tahun seribu sembilan ratus enam puluh sembilan berdiri Organisasi Konferensi Islam sebagai wadah kerja sama."
+    }
+  ]
+}

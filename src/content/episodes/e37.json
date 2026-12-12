@@ -1,0 +1,84 @@
+{
+  "season": 8,
+  "order": 4,
+  "slug": "kemerdekaan",
+  "title": "Masa kemerdekaan",
+  "years": {
+    "from": 1922,
+    "to": 1971
+  },
+  "place": {
+    "name": "Jakarta",
+    "x": 1188,
+    "y": 582,
+    "side": "l"
+  },
+  "summary": "Lahirnya negara-negara merdeka, pemisahan India dan Pakistan, dan persoalan Palestina.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Menuju merdeka"
+    },
+    {
+      "t": 12,
+      "title": "India dan Pakistan"
+    },
+    {
+      "t": 25,
+      "title": "Palestina"
+    },
+    {
+      "t": 38,
+      "title": "Aljazair"
+    },
+    {
+      "t": 49,
+      "title": "Membangun negara"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Setelah Perang Dunia Kedua, penjajahan lama runtuh. Indonesia menyatakan merdeka pada tahun seribu sembilan ratus empat puluh lima, disusul banyak negeri berpenduduk muslim di Asia dan Afrika."
+    },
+    {
+      "t": 12.7,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "India jajahan Inggris terbagi menjadi India dan Pakistan. Jutaan orang berpindah, dan kekerasan antarkelompok merenggut sangat banyak nyawa. Bagian timur Pakistan kelak menjadi Bangladesh."
+    },
+    {
+      "t": 25.9,
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Berdirinya Israel disertai perang. Ratusan ribu warga Palestina mengungsi atau terusir, dan banyak orang Yahudi dari negeri Arab juga kemudian berpindah. Konflik ini belum selesai."
+    },
+    {
+      "t": 38.4,
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Rakyat Aljazair menjalani perang panjang dan berat melawan Prancis sebelum meraih kemerdekaan. Perjuangan itu menjadi salah satu lambang akhir zaman penjajahan."
+    },
+    {
+      "t": 49.5,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Negara-negara baru memilih bentuk beragam: kerajaan, republik, sosialis, atau berasas Islam. Pada tahun seribu sembilan ratus enam puluh sembilan berdiri Organisasi Konferensi Islam sebagai wadah kerja sama."
+    }
+  ],
+  "draft": true,
+  "video": "video/e37.mp4",
+  "poster": "video/e37.webp",
+  "captions": "video/e37.id.vtt"
+}

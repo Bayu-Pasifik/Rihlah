@@ -1,0 +1,85 @@
+{
+  "season": 8,
+  "order": 1,
+  "slug": "masa-kolonial",
+  "title": "Di bawah kolonialisme",
+  "years": {
+    "from": 1798,
+    "to": 1914
+  },
+  "place": {
+    "name": "Aljir",
+    "x": 151,
+    "y": 153,
+    "side": "r"
+  },
+  "summary": "Kekuatan Eropa menguasai banyak negeri muslim dan memicu beragam tanggapan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Napoleon di Mesir"
+    },
+    {
+      "t": 11,
+      "title": "Negeri demi negeri"
+    },
+    {
+      "t": 25,
+      "title": "Melawan"
+    },
+    {
+      "t": 37,
+      "title": "Tanzimat"
+    },
+    {
+      "t": 50,
+      "title": "Dunia yang berubah"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hourani",
+        "rogan"
+      ],
+      "text": "Pasukan Prancis di bawah Napoleon mendarat di Mesir. Pendudukannya singkat, tetapi peristiwa itu menyadarkan banyak orang akan jauhnya kemajuan militer dan teknologi Eropa."
+    },
+    {
+      "t": 11.6,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Prancis menduduki Aljazair, Inggris menguasai India dan Mesir, Belanda mengukuhkan diri di Nusantara, dan Rusia bergerak ke Asia Tengah. Sebagian besar dunia muslim berada di bawah bayang-bayang asing."
+    },
+    {
+      "t": 25.6,
+      "sources": [
+        "rogan",
+        "hourani"
+      ],
+      "text": "Perlawanan muncul di banyak tempat. Amir Abdul Qadir di Aljazair dan Imam Syamil di Kaukasus bertahan bertahun-tahun, dan dikenang juga karena sikap terhormat mereka."
+    },
+    {
+      "t": 37,
+      "sources": [
+        "finkel",
+        "rogan"
+      ],
+      "text": "Utsmani mencoba membenahi diri lewat Tanzimat: tentara, hukum, sekolah, dan kesetaraan warga. Hasilnya nyata di beberapa bidang, tetapi utang dan kehilangan wilayah terus membebani."
+    },
+    {
+      "t": 50.8,
+      "sources": [
+        "hourani",
+        "lapidus"
+      ],
+      "text": "Mesin cetak, telegraf, dan kapal uap mengubah kehidupan. Jemaah haji makin banyak, surat kabar berbahasa Arab, Turki, Urdu, dan Melayu tumbuh, dan gagasan menyebar cepat."
+    }
+  ],
+  "draft": true,
+  "video": "video/e34.mp4",
+  "poster": "video/e34.webp",
+  "captions": "video/e34.id.vtt"
+}
