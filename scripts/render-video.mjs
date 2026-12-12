@@ -35,7 +35,7 @@ const n = Number(id.slice(1));
 const file = `src/content/episodes/e0${n}.json`;
 const episode = JSON.parse(readFileSync(file, 'utf8'));
 // awal layar penutup = akhir adegan terakhir
-const total = Number(readFileSync(`${dir}/index.html`, 'utf8').match(/id="s6" class="clip" data-start="([\d.]+)"/)[1]);
+const total = Number(readFileSync(`${dir}/index.html`, 'utf8').match(/id="(?:s6|penutup)" class="clip" data-start="([\d.]+)"/)[1]);
 const clock = (s) => new Date(s * 1000).toISOString().slice(11, 23);
 let cues = 'WEBVTT\n';
 episode.paragraphs.forEach((p, i) => {

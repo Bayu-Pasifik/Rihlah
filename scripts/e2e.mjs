@@ -68,9 +68,23 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
   await page.locator('select').selectOption('1');
   check((await page.locator('.linimasa li').count()) === 13, `${label}: saring musim 1`);
 
-  for (const path of ['#/episode/wahyu-pertama', '#/musim/99', '#/tidak-ada']) {
+  for (const path of ['#/episode/belum-ada', '#/musim/99', '#/tidak-ada']) {
     await page.goto(BASE + path);
     check(await shows('Persinggahan ini belum ada'), `${label}: ${path} ditangani`);
+  }
+
+  // setiap episode punya video, subtitle, dan file yang bisa diputar
+  for (const slug of ['wahyu-pertama', 'ujian-di-makkah', 'hijrah-ke-madinah', 'badar-uhud-khandaq', 'hudaibiyah-sampai-haji-wada']) {
+    await page.goto(`${BASE}#/episode/${slug}`);
+    await page.locator('video').waitFor();
+    const duration = await page.locator('video').evaluate((v) => new Promise((resolve) => {
+      v.onloadedmetadata = () => resolve(v.duration);
+      v.load();
+      setTimeout(() => resolve(0), 8000);
+    }));
+    const track = await page.locator('video track').count();
+    const parts = await page.locator('.alinea').count();
+    check(duration > 60 && track === 1 && parts === 5 && (await noOverflow()), `${label}: ${slug} (${Math.round(duration)} detik)`);
   }
 
   const fresh = await browser.newPage({ viewport });

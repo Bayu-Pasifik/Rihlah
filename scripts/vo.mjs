@@ -9,11 +9,15 @@ const api = process.env.COMFY ?? 'http://127.0.0.1:8188';
 const dir = `video/episodes/${id}/vo`;
 const texts = JSON.parse(readFileSync(`video/episodes/${id}/vo/teks.json`, 'utf8'));
 
+// acuan suara selalu adegan 1 episode 1
+const voice = 'video/episodes/e01/vo';
+const voiceText = JSON.parse(readFileSync(`${voice}/teks.json`, 'utf8'))[0];
+
 const json = async (path, init) => (await fetch(api + path, init)).json();
 
 // suara acuan: adegan 1
 const form = new FormData();
-form.append('image', new Blob([readFileSync(`${dir}/s1.mp3`)]), `rihlah-${id}-acuan.mp3`);
+form.append('image', new Blob([readFileSync(`${voice}/s1.mp3`)]), `rihlah-${id}-acuan.mp3`);
 form.append('overwrite', 'true');
 const { name } = await json('/upload/image', { method: 'POST', body: form });
 
@@ -24,7 +28,7 @@ for (const scene of scenes.map(Number)) {
       class_type: 'VoxCPM2_Clone',
       inputs: {
         model_name: 'VoxCPM2', lora_name: 'None', voice_description: '',
-        text: texts[scene - 1], reference_audio: ['1', 0], prompt_text: texts[0],
+        text: texts[scene - 1], reference_audio: ['1', 0], prompt_text: voiceText,
         cfg_value: 2, inference_timesteps: 10, max_tokens: 4096, normalize_text: false,
         enable_denoiser: false, seed: Number(process.env.SEED ?? 42), force_offload: false,
         dtype: 'auto', device: 'cuda', enable_asr: false, retry_max_attempts: 3,

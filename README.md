@@ -25,6 +25,19 @@ npm run e2e        # perlu npm run preview berjalan
 
 `e2e` memakai Chrome. Untuk browser lain: `npx playwright-core install firefox webkit`, lalu jalankan dengan `BROWSER=firefox` atau `BROWSER=webkit`. `BASE=<alamat>` menguji situs lain, misalnya versi live.
 
+## Membuat video episode
+
+Episode 2 dan seterusnya bersumber dari `video/episodes/eNN/adegan.json`.
+
+```bash
+node scripts/episode.mjs teks e02       # naskah, teks VO
+node scripts/vo.mjs e02 1 2 3 4 5       # perlu ComfyUI dengan node VoxCPM2
+node scripts/episode.mjs video e02      # komposisi
+node scripts/render-video.mjs e02 --publish
+```
+
+Episode 1 memakai komposisi tulisan tangan di `video/episodes/e01/index.html`.
+
 ## Struktur
 
 | Folder | Isi |
