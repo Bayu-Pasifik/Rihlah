@@ -1,0 +1,38 @@
+:root {
+  /* Warna */
+  --malam: #101b2d;
+  --malam-2: #18263d;
+  --pasir: #ede3cc;
+  --kuningan: #d2a24c;
+  --zaitun: #6f8f72;
+  --bata: #b0563f;
+  --tinta: #1e2430;
+
+  /* Huruf */
+  --font-judul: 'Fraunces Variable', Georgia, serif;
+  --font-isi: 'Source Sans 3 Variable', system-ui, sans-serif;
+  --font-arab: 'Amiri', serif;
+
+  /* Skala huruf */
+  --t-xs: 0.875rem;
+  --t-md: 1rem;
+  --t-lg: 1.25rem;
+  --t-xl: 1.563rem;
+  --t-2xl: clamp(1.75rem, 5.5vw, 2.441rem);
+  --t-3xl: clamp(2.441rem, 8vw, 3.815rem);
+
+  /* Jarak */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 1rem;
+  --s-4: 1.5rem;
+  --s-5: 2.5rem;
+  --s-6: 4rem;
+  --lebar-baca: 68ch;
+  --lebar-halaman: 72rem;
+
+  /* Gerak */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --cepat: 200ms;
+  --sedang: 450ms;
+}

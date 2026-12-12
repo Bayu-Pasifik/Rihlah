@@ -26,7 +26,7 @@ Selesai bila: naskah episode 1 disetujui reviewer. VO belum boleh dibuat sebelum
 
 ## Fase 2: Fondasi desain (4 jam)
 
-- [ ] T2.1 Token warna, huruf, jarak, gerak di `src/styles/tokens.css`. (1)
+- [x] T2.1 Token warna, huruf, jarak, gerak di `src/styles/tokens.css`. (1)
 - [ ] T2.2 Self-host Fraunces, Source Sans 3, Amiri. (1)
 - [ ] T2.3 Gaya dasar, fokus keyboard, `prefers-reduced-motion`. (1)
 - [ ] T2.4 Uji kontras warna. (1)
