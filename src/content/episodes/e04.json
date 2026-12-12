@@ -14,9 +14,72 @@
     "side": "r"
   },
   "summary": "Baiat Aqabah, perjalanan ke Yatsrib, persaudaraan, dan Piagam Madinah.",
-  "video": null,
-  "poster": null,
-  "captions": null,
-  "chapters": [],
-  "paragraphs": []
+  "video": "video/e04.mp4",
+  "poster": "video/e04.webp",
+  "captions": "video/e04.id.vtt",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Baiat Aqabah"
+    },
+    {
+      "t": 14,
+      "title": "Malam keberangkatan"
+    },
+    {
+      "t": 28,
+      "title": "Menuju Yatsrib"
+    },
+    {
+      "t": 41,
+      "title": "Masjid dan persaudaraan"
+    },
+    {
+      "t": 55,
+      "title": "Piagam Madinah"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Pada musim haji, sekelompok orang dari Yatsrib beriman dan berbaiat di Aqabah. Mush'ab bin Umair diutus mengajar mereka. Setahun kemudian, rombongan yang lebih besar berjanji melindungi Nabi ﷺ."
+    },
+    {
+      "t": 14.6,
+      "sources": [
+        "quran4",
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Kaum muslim berhijrah secara bertahap. Ketika Quraisy merencanakan pembunuhan, Ali tidur di tempat beliau, sementara Nabi ﷺ pergi bersama Abu Bakar dan bersembunyi di Gua Tsur."
+    },
+    {
+      "t": 28.2,
+      "sources": [
+        "mubarakfuri"
+      ],
+      "text": "Dipandu Abdullah bin Uraiqith, mereka menempuh jalur yang jarang dilalui, dekat pesisir. Di Quba beliau singgah dan mendirikan masjid, lalu memasuki Yatsrib, yang kemudian dikenal sebagai Madinah."
+    },
+    {
+      "t": 41.5,
+      "sources": [
+        "mubarakfuri",
+        "bukhari-ikhwah"
+      ],
+      "text": "Masjid dibangun sebagai tempat ibadah, belajar, dan bermusyawarah. Para pendatang dari Makkah, kaum Muhajirin, dipersaudarakan dengan penduduk Madinah, kaum Anshar, yang berbagi rumah dan penghidupan."
+    },
+    {
+      "t": 55.6,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Disusun pula sebuah kesepakatan yang mengatur hubungan kaum muslim, kabilah-kabilah, dan komunitas Yahudi: saling membela kota, dan menyelesaikan perselisihan bersama. Kelak, peristiwa hijrah dijadikan awal penanggalan Islam."
+    }
+  ],
+  "draft": true
 }

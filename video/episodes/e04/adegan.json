@@ -1,0 +1,15 @@
+{
+  "scenes": [
+    { "heading": "Baiat Aqabah", "kicker": "Sekitar 621 dan 622 M", "visual": "tenda", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Pada musim haji, sekelompok orang dari Yatsrib beriman dan berbaiat di Aqabah. Mush'ab bin Umair diutus mengajar mereka. Setahun kemudian, rombongan yang lebih besar berjanji melindungi Nabi ﷺ." },
+    { "heading": "Malam keberangkatan", "kicker": "622 M", "visual": "gua", "sources": ["quran4", "hisyam", "mubarakfuri"],
+      "text": "Kaum muslim berhijrah secara bertahap. Ketika Quraisy merencanakan pembunuhan, Ali tidur di tempat beliau, sementara Nabi ﷺ pergi bersama Abu Bakar dan bersembunyi di Gua Tsur." },
+    { "heading": "Menuju Yatsrib", "kicker": "Perjalanan lewat jalur yang tidak biasa", "sources": ["mubarakfuri"],
+      "visual": { "points": [["Makkah", 518, 306], ["Gua Tsur", 519, 312], ["Quba", 517, 277.5, "l"], ["Madinah", 516, 273, "l"]], "routes": [["Makkah", "Gua Tsur"], ["Gua Tsur", "Quba"], ["Quba", "Madinah"]] },
+      "text": "Dipandu Abdullah bin Uraiqith, mereka menempuh jalur yang jarang dilalui, dekat pesisir. Di Quba beliau singgah dan mendirikan masjid, lalu memasuki Yatsrib, yang kemudian dikenal sebagai Madinah." },
+    { "heading": "Masjid dan persaudaraan", "kicker": "Tahun pertama Hijriah", "visual": "masjid", "sources": ["mubarakfuri", "bukhari-ikhwah"],
+      "text": "Masjid dibangun sebagai tempat ibadah, belajar, dan bermusyawarah. Para pendatang dari Makkah, kaum Muhajirin, dipersaudarakan dengan penduduk Madinah, kaum Anshar, yang berbagi rumah dan penghidupan." },
+    { "heading": "Piagam Madinah", "kicker": "Hidup bersama", "visual": "dokumen", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Disusun pula sebuah kesepakatan yang mengatur hubungan kaum muslim, kabilah-kabilah, dan komunitas Yahudi: saling membela kota, dan menyelesaikan perselisihan bersama. Kelak, peristiwa hijrah dijadikan awal penanggalan Islam." }
+  ]
+}
