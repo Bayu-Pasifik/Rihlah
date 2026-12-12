@@ -14,9 +14,74 @@
     "side": "r"
   },
   "summary": "Perjanjian damai, Fathu Makkah, khutbah perpisahan, dan wafatnya Nabi.",
-  "video": null,
-  "poster": null,
-  "captions": null,
-  "chapters": [],
-  "paragraphs": []
+  "video": "video/e06.mp4",
+  "poster": "video/e06.webp",
+  "captions": "video/e06.id.vtt",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hudaibiyah"
+    },
+    {
+      "t": 14,
+      "title": "Surat untuk para penguasa"
+    },
+    {
+      "t": 28,
+      "title": "Fathu Makkah"
+    },
+    {
+      "t": 43,
+      "title": "Haji Wada'"
+    },
+    {
+      "t": 57,
+      "title": "Wafat"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "quran6",
+        "bukhari-syurut",
+        "mubarakfuri"
+      ],
+      "text": "Beliau berangkat untuk umrah, tetapi dihalangi di Hudaibiyah. Lahirlah perjanjian damai yang syaratnya tampak berat bagi kaum muslim. Al-Qur'an menyebutnya kemenangan yang nyata, karena suasana damai membuka jalan dakwah."
+    },
+    {
+      "t": 14.3,
+      "sources": [
+        "mubarakfuri",
+        "bukhari-wahyu"
+      ],
+      "text": "Pada masa damai, beliau mengirim surat ajakan kepada para penguasa, di antaranya Heraklius di Romawi, penguasa Persia, dan Najasyi. Di Jazirah Arab, semakin banyak orang dan kabilah memeluk Islam."
+    },
+    {
+      "t": 28.6,
+      "sources": [
+        "bukhari-maghazi",
+        "mubarakfuri",
+        "hisyam"
+      ],
+      "text": "Setelah perjanjian dilanggar oleh pihak sekutu Quraisy, beliau menuju Makkah dengan pasukan besar. Kota itu dimasuki hampir tanpa pertempuran. Berhala di sekitar Ka'bah disingkirkan, dan penduduknya diberi pengampunan luas."
+    },
+    {
+      "t": 43.2,
+      "sources": [
+        "muslim-hajj",
+        "bukhari-maghazi"
+      ],
+      "text": "Dalam haji perpisahan, di Arafah, beliau berpesan: darah, harta, dan kehormatan sesama adalah suci. Perlakukan para istri dengan baik. Berpeganglah pada Kitab Allah, agar kalian tidak tersesat."
+    },
+    {
+      "t": 57.2,
+      "sources": [
+        "bukhari-maghazi",
+        "quran6"
+      ],
+      "text": "Beberapa bulan kemudian, Nabi ﷺ wafat di Madinah. Di tengah duka, Abu Bakar mengingatkan: siapa menyembah Muhammad, beliau telah wafat; siapa menyembah Allah, Allah Mahahidup dan tidak akan mati."
+    }
+  ],
+  "draft": true
 }
