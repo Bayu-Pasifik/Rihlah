@@ -55,10 +55,10 @@ Selesai bila: alur beranda, episode 1, linimasa, rujukan berjalan di ponsel dan 
 
 ## Fase 5: Kualitas dan rilis (7 jam)
 
-- [ ] T5.1 Uji aksesibilitas: keyboard, pembaca layar, reduced motion. (2)
-- [ ] T5.2 Uji performa dan Lighthouse, tunda muat video. (2)
-- [ ] T5.3 Uji di Chrome, Firefox, Safari atau WebKit, ponsel. (1,5)
-- [ ] T5.4 README, lisensi aset, kredit sumber. (1)
+- [ ] T5.1 Uji aksesibilitas: keyboard, pembaca layar, reduced motion. (2) Sebagian: keyboard, reduced motion, dan Lighthouse Accessibility 100 sudah; pembaca layar belum diuji.
+- [x] T5.2 Uji performa dan Lighthouse, tunda muat video. (2)
+- [x] T5.3 Uji di Chrome, Firefox, Safari atau WebKit, ponsel. (1,5)
+- [x] T5.4 README, lisensi aset, kredit sumber. (1)
 - [ ] T5.5 Deploy dan verifikasi versi live. (0,5)
 
 Selesai bila: skor Lighthouse minimal 90 untuk Performance dan Accessibility, situs live.
