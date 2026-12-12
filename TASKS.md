@@ -8,8 +8,8 @@ Total estimasi: sekitar 51 jam untuk web dan episode 1, sekitar 30 jam untuk epi
 
 - [x] T0.1 Inisialisasi Vite + React di folder `rihlah`. (0,5)
 - [x] T0.2 Pasang `gsap`, `@gsap/react`, `react-router-dom`. (0,5)
-- [ ] T0.3 Siapkan repo GitHub dan workflow Pages (`base: '/Rihlah/'`). (0,5)
-- [ ] T0.4 Cek HyperFrames dan FFmpeg terpasang (`npx hyperframes doctor`). (0,5)
+- [x] T0.3 Siapkan repo GitHub dan workflow Pages (`base: '/Rihlah/'`). (0,5)
+- [x] T0.4 Cek HyperFrames dan FFmpeg terpasang (`npx hyperframes doctor`). (0,5)
 
 Selesai bila: halaman kosong tampil secara lokal dan di GitHub Pages.
 
