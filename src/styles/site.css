@@ -1,0 +1,54 @@
+.kepala { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--s-2); padding-block: var(--s-3); }
+.merek { font-family: var(--font-judul); font-size: var(--t-xl); color: var(--pasir); text-decoration: none; }
+.kepala nav { display: flex; gap: var(--s-3); }
+.kepala nav a { color: var(--pasir); text-decoration: none; padding-block: var(--s-2); }
+.kepala nav a.active { color: var(--kuningan); text-decoration: underline; }
+main { min-height: 70vh; padding-block: var(--s-4) var(--s-6); }
+main:focus { outline: none; }
+.kaki { border-top: 1px solid var(--malam-2); padding-block: var(--s-4); font-size: var(--t-xs); }
+button.lewati { border: 0; font: inherit; cursor: pointer; }
+
+.pembuka { padding-block: var(--s-4); }
+.tombol { display: inline-block; background: var(--kuningan); color: var(--tinta); font-weight: 600; text-decoration: none; padding: var(--s-2) var(--s-4); border-radius: 999px; }
+.meta { font-size: var(--t-xs); color: var(--kuningan); margin-bottom: var(--s-2); }
+.lencana { display: inline-block; margin-left: var(--s-2); padding: 0 var(--s-2); border: 1px solid currentColor; border-radius: 999px; }
+
+.musim ol { list-style: none; margin: 0 0 var(--s-4); padding: var(--s-1) var(--s-1) var(--s-2); display: flex; gap: var(--s-2); overflow-x: auto; }
+.musim li { flex: 0 0 12rem; display: flex; }
+.musim a { flex: 1; background: var(--malam-2); color: var(--pasir); text-decoration: none; padding: var(--s-2) var(--s-3); border: 2px solid transparent; border-radius: 0.5rem; line-height: 1.3; }
+.musim a[aria-current] { border-color: var(--kuningan); }
+.musim span { display: block; font-size: var(--t-xs); color: var(--kuningan); }
+
+.peta-wadah { position: sticky; top: 0; z-index: 1; background: var(--malam); padding-block: var(--s-2); }
+.peta { display: block; width: 100%; height: 40vh; border-radius: 0.75rem; background: #0b1424; }
+.peta circle { fill: var(--kuningan); }
+.peta text { fill: var(--pasir); font-family: var(--font-isi); }
+.peta .nomor { fill: var(--tinta); font-weight: 700; }
+.peta .rute { stroke: var(--kuningan); stroke-linecap: round; }
+@media (min-width: 56rem) {
+  .perjalanan { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--s-5); align-items: start; }
+  .peta-wadah { top: var(--s-3); }
+  .peta { height: calc(100vh - 2 * var(--s-4)); }
+}
+
+.daftar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); }
+.kartu { background: var(--malam-2); border-radius: 0.75rem; padding: var(--s-4); min-height: 12rem; }
+.kartu p:last-child { margin: 0; }
+.kartu-segera { background: none; border: 1px dashed var(--zaitun); }
+
+article { max-width: 52rem; margin-inline: auto; }
+.layar { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 0.75rem; margin-bottom: var(--s-4); }
+.layar-kosong { display: grid; place-items: center; text-align: center; background: var(--malam-2); padding: var(--s-3); }
+.peringatan { border-left: 4px solid var(--bata); padding: var(--s-2) var(--s-3); background: var(--malam-2); }
+.bab { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.bab button { font: inherit; color: var(--pasir); background: var(--malam-2); border: 2px solid transparent; border-radius: 999px; padding: var(--s-2) var(--s-3); cursor: pointer; }
+.bab button[aria-current] { border-color: var(--kuningan); }
+.alinea { border-left: 3px solid transparent; padding-left: var(--s-3); }
+.alinea.aktif { border-color: var(--kuningan); }
+.antar { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+
+.linimasa { list-style: none; margin: 0; padding: 0 0 0 var(--s-4); border-left: 3px dotted var(--kuningan); display: grid; gap: var(--s-4); }
+.tahun { display: block; font-size: var(--t-xs); color: var(--kuningan); }
+.saring { display: flex; gap: var(--s-2); align-items: center; flex-wrap: wrap; margin-bottom: var(--s-3); }
+.saring select { font: inherit; max-width: 100%; background: var(--malam-2); color: var(--pasir); border: 1px solid var(--kuningan); border-radius: 0.5rem; padding: var(--s-2); }
+.catatan { font-size: var(--t-xs); margin: var(--s-1) 0 0; opacity: 0.8; }

@@ -1,18 +1,61 @@
+import { useEffect, useRef } from 'react';
+import { HashRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import Season from './pages/Season.jsx';
+import Episode from './pages/Episode.jsx';
+import Timeline from './pages/Timeline.jsx';
+import Sources from './pages/Sources.jsx';
+import About from './pages/About.jsx';
+import NotFound from './pages/NotFound.jsx';
+
+function Layout() {
+  const { pathname } = useLocation();
+  const main = useRef(null);
+  const previous = useRef(pathname);
+
+  useEffect(() => {
+    if (previous.current === pathname) return;
+    previous.current = pathname;
+    window.scrollTo(0, 0);
+    main.current.focus({ preventScroll: true });
+  }, [pathname]);
+
+  return (
+    <>
+      {/* tombol, bukan tautan #, karena hash dipakai router */}
+      <button type="button" className="lewati" onClick={() => main.current.focus()}>
+        Lewati ke isi
+      </button>
+      <header className="kepala wadah">
+        <Link to="/" className="merek">Rihlah</Link>
+        <nav aria-label="Utama">
+          <NavLink to="/linimasa">Linimasa</NavLink>
+          <NavLink to="/rujukan">Rujukan</NavLink>
+          <NavLink to="/tentang">Tentang</NavLink>
+        </nav>
+      </header>
+      <main ref={main} tabIndex={-1} className="wadah">
+        <Routes>
+          <Route path="/" element={<Season />} />
+          <Route path="/musim/:id" element={<Season />} />
+          <Route path="/episode/:slug" element={<Episode />} />
+          <Route path="/linimasa" element={<Timeline />} />
+          <Route path="/rujukan" element={<Sources />} />
+          <Route path="/tentang" element={<About />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+      <footer className="kaki wadah">
+        <p>Rihlah. Kisah sejarah Islam, adegan demi adegan.</p>
+        <p>Data daratan: Natural Earth.</p>
+      </footer>
+    </>
+  );
+}
+
 export default function App() {
   return (
-    <main className="wadah">
-      <h1>Kisah sejarah Islam, adegan demi adegan.</h1>
-      <h2>Makkah sebelum risalah</h2>
-      <h3>Lembah tanpa sungai</h3>
-      <p>
-        Teks isi memakai Source Sans 3. <a href="#uji">Contoh tautan</a> memakai warna kuningan.
-      </p>
-      <p lang="ar" dir="rtl">رِحْلَة</p>
-      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-        {['malam-2', 'pasir', 'kuningan', 'zaitun', 'bata', 'tinta'].map((w) => (
-          <span key={w} style={{ background: `var(--${w})`, width: 64, height: 64, border: '1px solid var(--pasir)' }} />
-        ))}
-      </div>
-    </main>
+    <HashRouter>
+      <Layout />
+    </HashRouter>
   );
 }

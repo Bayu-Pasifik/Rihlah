@@ -2,7 +2,7 @@
 
 Status: **draf, belum direview**. VO tidak boleh dibuat sebelum naskah disetujui.
 
-Perkiraan durasi: 110 detik pada 130 kata per menit.
+Perkiraan durasi: 85 detik pada 130 kata per menit.
 
 ## Adegan 1: Lembah tanpa sungai
 
