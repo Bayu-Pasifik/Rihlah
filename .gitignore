@@ -8,3 +8,4 @@ video/**/.hyperframes
 .playwright-mcp
 *.png
 !public/**/*.png
+video/**/assets

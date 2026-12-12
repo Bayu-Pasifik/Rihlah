@@ -33,10 +33,10 @@ Selesai bila: naskah episode 1 disetujui reviewer. VO belum boleh dibuat sebelum
 
 ## Fase 3: Contoh video episode 1 (12 jam)
 
-- [ ] T3.1 Buat aset: peta SVG, lanskap, ikon benda. (3)
+- [x] T3.1 Buat aset: peta SVG, lanskap, ikon benda. (3)
 - [ ] T3.2 Produksi VO per adegan dan kamus pelafalan. (2)
-- [ ] T3.3 Susun komposisi HyperFrames. (5)
-- [ ] T3.4 Skrip render, kompresi, poster, dan VTT. (1,5)
+- [x] T3.3 Susun komposisi HyperFrames. (5) Draf tanpa suara; durasi adegan disesuaikan lagi setelah VO jadi.
+- [x] T3.4 Skrip render, kompresi, poster, dan VTT. (1,5)
 - [ ] T3.5 Tonton ulang: fakta, sinkron suara, keterbacaan di ponsel. (0,5)
 
 Selesai bila: `e01.mp4` di bawah 15 MB, subtitle sinkron, disetujui.
@@ -59,7 +59,7 @@ Selesai bila: alur beranda, episode 1, linimasa, rujukan berjalan di ponsel dan 
 - [x] T5.2 Uji performa dan Lighthouse, tunda muat video. (2)
 - [x] T5.3 Uji di Chrome, Firefox, Safari atau WebKit, ponsel. (1,5)
 - [x] T5.4 README, lisensi aset, kredit sumber. (1)
-- [ ] T5.5 Deploy dan verifikasi versi live. (0,5)
+- [x] T5.5 Deploy dan verifikasi versi live. (0,5)
 
 Selesai bila: skor Lighthouse minimal 90 untuk Performance dan Accessibility, situs live.
 
