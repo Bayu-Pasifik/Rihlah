@@ -1,0 +1,83 @@
+{
+  "season": 3,
+  "order": 5,
+  "slug": "granada",
+  "title": "Granada, benteng terakhir",
+  "years": {
+    "from": 1238,
+    "to": 1492
+  },
+  "place": {
+    "name": "Granada",
+    "x": 95,
+    "y": 138,
+    "side": "r"
+  },
+  "summary": "Dinasti Nashriyah, istana Alhambra, penyerahan Granada, dan nasib kaum muslim sesudahnya.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Dinasti Nashriyah"
+    },
+    {
+      "t": 13,
+      "title": "Alhambra"
+    },
+    {
+      "t": 24,
+      "title": "Ilmu di ujung zaman"
+    },
+    {
+      "t": 37,
+      "title": "Penyerahan"
+    },
+    {
+      "t": 51,
+      "title": "Sesudah Granada"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Muhammad bin Al-Ahmar mendirikan dinasti Nashriyah di Granada. Dilindungi pegunungan, pandai berunding, dan kadang membayar upeti kepada Kastilia, kerajaan ini bertahan sekitar dua setengah abad."
+    },
+    {
+      "t": 13.2,
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Di atas bukit berdiri istana Alhambra, dengan taman, air mengalir, dan ukiran halus. Di dindingnya berulang tertulis kalimat: tidak ada yang menang selain Allah."
+    },
+    {
+      "t": 24.6,
+      "sources": [
+        "lapidus",
+        "menocal"
+      ],
+      "text": "Granada masih melahirkan penyair dan sarjana, seperti Ibnu al-Khathib. Sahabatnya, Ibnu Khaldun, sempat singgah, lalu kelak menulis Muqaddimah, kajian mendalam tentang masyarakat dan sejarah."
+    },
+    {
+      "t": 37.9,
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Pertikaian di dalam istana melemahkan Granada, sementara Kastilia dan Aragon bersatu. Setelah pengepungan panjang, Sultan Muhammad yang Kedua Belas menyerahkan kota dengan perjanjian yang menjamin hak beragama."
+    },
+    {
+      "t": 51.5,
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Janji itu kemudian dilanggar. Kaum muslim dipaksa berpindah agama, dan pada awal abad ketujuh belas keturunan mereka diusir. Namun warisan Andalusia tetap hidup dalam bahasa, ilmu, dan arsitektur."
+    }
+  ],
+  "draft": true,
+  "video": "video/e15.mp4",
+  "poster": "video/e15.webp",
+  "captions": "video/e15.id.vtt"
+}

@@ -1,0 +1,52 @@
+{
+  "scenes": [
+    {
+      "heading": "Dinasti Nashriyah",
+      "kicker": "1238 M",
+      "visual": "benteng",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Muhammad bin Al-Ahmar mendirikan dinasti Nashriyah di Granada. Dilindungi pegunungan, pandai berunding, dan kadang membayar upeti kepada Kastilia, kerajaan ini bertahan sekitar dua setengah abad."
+    },
+    {
+      "heading": "Alhambra",
+      "kicker": "Abad ke-14",
+      "visual": "lengkung",
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Di atas bukit berdiri istana Alhambra, dengan taman, air mengalir, dan ukiran halus. Di dindingnya berulang tertulis kalimat: tidak ada yang menang selain Allah."
+    },
+    {
+      "heading": "Ilmu di ujung zaman",
+      "kicker": "Ibnu al-Khathib dan Ibnu Khaldun",
+      "visual": "buku",
+      "sources": [
+        "lapidus",
+        "menocal"
+      ],
+      "text": "Granada masih melahirkan penyair dan sarjana, seperti Ibnu al-Khathib. Sahabatnya, Ibnu Khaldun, sempat singgah, lalu kelak menulis Muqaddimah, kajian mendalam tentang masyarakat dan sejarah."
+    },
+    {
+      "heading": "Penyerahan",
+      "kicker": "897 H, 1492 M",
+      "visual": "surat",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Pertikaian di dalam istana melemahkan Granada, sementara Kastilia dan Aragon bersatu. Setelah pengepungan panjang, Sultan Muhammad yang Kedua Belas menyerahkan kota dengan perjanjian yang menjamin hak beragama."
+    },
+    {
+      "heading": "Sesudah Granada",
+      "kicker": "Abad ke-16 dan 17",
+      "visual": "kapal",
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Janji itu kemudian dilanggar. Kaum muslim dipaksa berpindah agama, dan pada awal abad ketujuh belas keturunan mereka diusir. Namun warisan Andalusia tetap hidup dalam bahasa, ilmu, dan arsitektur."
+    }
+  ]
+}

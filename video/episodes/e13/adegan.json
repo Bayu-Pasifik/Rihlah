@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Pangeran pelarian",
+      "kicker": "756 M",
+      "visual": {
+        "points": [
+          [
+            "Damaskus",
+            483,
+            185,
+            "r"
+          ],
+          [
+            "Kairouan",
+            221,
+            163,
+            "b"
+          ],
+          [
+            "Cordoba",
+            72,
+            141,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Damaskus",
+            "Kairouan"
+          ],
+          [
+            "Kairouan",
+            "Cordoba"
+          ]
+        ]
+      },
+      "sources": [
+        "kennedy-andalus",
+        "menocal"
+      ],
+      "text": "Saat keluarga Umayyah diburu, seorang pemuda bernama Abdurrahman lolos ke barat. Setelah perjalanan panjang, ia tiba di Andalusia dan mendirikan pemerintahan sendiri yang berpusat di Cordoba."
+    },
+    {
+      "heading": "Masjid Agung",
+      "kicker": "Dibangun mulai 785 M",
+      "visual": "lengkung",
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Abdurrahman memulai pembangunan Masjid Agung Cordoba. Deretan tiang dan lengkung berwarna merah putih menjadi salah satu karya arsitektur paling dikenal dari Andalusia, dan diperluas oleh para penerusnya."
+    },
+    {
+      "heading": "Menjadi khalifah",
+      "kicker": "929 M",
+      "visual": "kubah",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Abdurrahman yang Ketiga menyatakan dirinya khalifah, menandingi Abbasiyah dan Fathimiyah. Di luar Cordoba ia membangun kota istana Madinatuz Zahra, yang menerima utusan dari berbagai negeri."
+    },
+    {
+      "heading": "Kota ilmu",
+      "kicker": "Abad ke-10",
+      "visual": "buku",
+      "sources": [
+        "menocal",
+        "lapidus"
+      ],
+      "text": "Cordoba menjadi salah satu kota terbesar di Eropa, dengan pasar, pemandian, dan perpustakaan yang masyhur. Dokter Abul Qasim az-Zahrawi menulis karya bedah yang dipakai selama berabad-abad."
+    },
+    {
+      "heading": "Pecahnya khilafah",
+      "kicker": "Awal abad ke-11",
+      "visual": "batu",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Setelah masa kuat di bawah penguasa bayangan, Al-Manshur, pertikaian perebutan takhta meluas. Pada tahun seribu tiga puluh satu, kekhalifahan Cordoba dihapus dan wilayahnya terpecah menjadi kerajaan-kerajaan kecil."
+    }
+  ]
+}

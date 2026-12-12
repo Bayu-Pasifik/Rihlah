@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Kairouan",
+      "kicker": "Sekitar 670 M",
+      "visual": "masjid",
+      "sources": [
+        "kennedy-andalus",
+        "lapidus"
+      ],
+      "text": "Di Afrika Utara, Uqbah bin Nafi’ mendirikan kota Kairouan sebagai pangkalan dan pusat ibadah. Penguasaan wilayah Maghrib berlangsung puluhan tahun, menghadapi Romawi Timur dan perlawanan masyarakat Berber."
+    },
+    {
+      "heading": "Orang-orang Berber",
+      "kicker": "Maghrib",
+      "visual": "tenda",
+      "sources": [
+        "kennedy-andalus",
+        "lapidus"
+      ],
+      "text": "Banyak orang Berber kemudian memeluk Islam dan bergabung dalam pasukan. Meski demikian, mereka kerap tidak diperlakukan setara dengan orang Arab, dan ketimpangan itu kelak memicu pemberontakan."
+    },
+    {
+      "heading": "Menyeberangi selat",
+      "kicker": "92 H, 711 M",
+      "visual": {
+        "points": [
+          [
+            "Kairouan",
+            221,
+            163,
+            "r"
+          ],
+          [
+            "Tanjah",
+            62,
+            162,
+            "b"
+          ],
+          [
+            "Toledo",
+            80,
+            121,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Kairouan",
+            "Tanjah"
+          ],
+          [
+            "Tanjah",
+            "Toledo"
+          ]
+        ]
+      },
+      "sources": [
+        "kennedy-andalus",
+        "menocal"
+      ],
+      "text": "Thariq bin Ziyad menyeberang dari Maghrib ke Semenanjung Iberia. Ia mengalahkan Raja Visigoth, Roderick. Selat dan gunung karang di sana kemudian menyandang namanya: Jabal Thariq, atau Gibraltar."
+    },
+    {
+      "heading": "Al-Andalus",
+      "kicker": "712 sampai 720 M",
+      "visual": "benteng",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Musa bin Nushair menyusul, dan sebagian besar semenanjung dikuasai dalam beberapa tahun. Banyak kota menyerah lewat perjanjian, sehingga penduduk Kristen dan Yahudi tetap menjalankan agama dengan kewajiban membayar jizyah."
+    },
+    {
+      "heading": "Batas di utara",
+      "kicker": "Sekitar 732 M",
+      "visual": "uhud",
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Pasukan muslim melintasi Pegunungan Pirenia. Di dekat Poitiers, mereka dikalahkan oleh Karel Martel. Bobot pertempuran itu dinilai berbeda oleh sejarawan, tetapi perluasan ke utara tidak berlanjut jauh."
+    }
+  ]
+}

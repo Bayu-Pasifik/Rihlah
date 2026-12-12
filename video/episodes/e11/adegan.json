@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "heading": "Pusat di Damaskus",
+      "kicker": "41 H, 661 M",
+      "visual": {
+        "points": [
+          [
+            "Madinah",
+            516,
+            275,
+            "r"
+          ],
+          [
+            "Damaskus",
+            483,
+            185,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Madinah",
+            "Damaskus"
+          ]
+        ]
+      },
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Mu’awiyah memerintah dari Damaskus. Ia memperkuat tentara, armada, dan pemerintahan. Menjelang wafat, ia menunjuk putranya, Yazid, sehingga kepemimpinan menjadi turun-temurun, sesuatu yang ditentang banyak orang."
+    },
+    {
+      "heading": "Karbala",
+      "kicker": "61 H, 680 M",
+      "visual": "duka",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Husain, cucu Nabi, menolak berbaiat kepada Yazid. Dalam perjalanan ke Kufah, rombongan kecilnya dikepung di Karbala. Husain dan banyak anggota keluarganya gugur. Tragedi ini dikenang dengan duka mendalam."
+    },
+    {
+      "heading": "Abdul Malik",
+      "kicker": "685 sampai 705 M",
+      "visual": "kubah",
+      "sources": [
+        "kennedy-prophet",
+        "lapidus"
+      ],
+      "text": "Setelah perang saudara kedua, Abdul Malik bin Marwan menyatukan kembali wilayah. Bahasa Arab dijadikan bahasa administrasi, dicetak dinar bertulisan Arab, dan Kubah Shakhrah dibangun di Yerusalem."
+    },
+    {
+      "heading": "Umar bin Abdul Aziz",
+      "kicker": "717 sampai 720 M",
+      "visual": "timbangan",
+      "sources": [
+        "tabari",
+        "lapidus"
+      ],
+      "text": "Umar bin Abdul Aziz dikenang karena kesederhanaan dan keadilannya. Ia memperbaiki perlakuan terhadap mualaf bukan Arab, meninjau pajak, dan mendorong pencatatan hadis. Masa pemerintahannya hanya sekitar dua tahun lebih."
+    },
+    {
+      "heading": "Runtuh di timur",
+      "kicker": "132 H, 750 M",
+      "visual": "batu",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Ketidakpuasan terus menumpuk, dari mualaf, kelompok Syiah, Khawarij, sampai persaingan antarkabilah. Sebuah gerakan dari Khurasan menumbangkan Umayyah, dan keluarga Abbasiyah mengambil alih kekuasaan."
+    }
+  ]
+}

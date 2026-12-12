@@ -1,0 +1,83 @@
+{
+  "season": 3,
+  "order": 3,
+  "slug": "cordoba",
+  "title": "Cordoba: emirat dan khalifah",
+  "years": {
+    "from": 756,
+    "to": 1031
+  },
+  "place": {
+    "name": "Cordoba",
+    "x": 65,
+    "y": 148,
+    "side": "b"
+  },
+  "summary": "Abdurrahman yang lolos dari Damaskus, Masjid Agung, dan puncak ilmu di Cordoba.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Pangeran pelarian"
+    },
+    {
+      "t": 13,
+      "title": "Masjid Agung"
+    },
+    {
+      "t": 26,
+      "title": "Menjadi khalifah"
+    },
+    {
+      "t": 38,
+      "title": "Kota ilmu"
+    },
+    {
+      "t": 52,
+      "title": "Pecahnya khilafah"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "kennedy-andalus",
+        "menocal"
+      ],
+      "text": "Saat keluarga Umayyah diburu, seorang pemuda bernama Abdurrahman lolos ke barat. Setelah perjalanan panjang, ia tiba di Andalusia dan mendirikan pemerintahan sendiri yang berpusat di Cordoba."
+    },
+    {
+      "t": 13,
+      "sources": [
+        "menocal",
+        "kennedy-andalus"
+      ],
+      "text": "Abdurrahman memulai pembangunan Masjid Agung Cordoba. Deretan tiang dan lengkung berwarna merah putih menjadi salah satu karya arsitektur paling dikenal dari Andalusia, dan diperluas oleh para penerusnya."
+    },
+    {
+      "t": 26.2,
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Abdurrahman yang Ketiga menyatakan dirinya khalifah, menandingi Abbasiyah dan Fathimiyah. Di luar Cordoba ia membangun kota istana Madinatuz Zahra, yang menerima utusan dari berbagai negeri."
+    },
+    {
+      "t": 38.9,
+      "sources": [
+        "menocal",
+        "lapidus"
+      ],
+      "text": "Cordoba menjadi salah satu kota terbesar di Eropa, dengan pasar, pemandian, dan perpustakaan yang masyhur. Dokter Abul Qasim az-Zahrawi menulis karya bedah yang dipakai selama berabad-abad."
+    },
+    {
+      "t": 52.5,
+      "sources": [
+        "kennedy-andalus"
+      ],
+      "text": "Setelah masa kuat di bawah penguasa bayangan, Al-Manshur, pertikaian perebutan takhta meluas. Pada tahun seribu tiga puluh satu, kekhalifahan Cordoba dihapus dan wilayahnya terpecah menjadi kerajaan-kerajaan kecil."
+    }
+  ],
+  "draft": true,
+  "video": "video/e13.mp4",
+  "poster": "video/e13.webp",
+  "captions": "video/e13.id.vtt"
+}

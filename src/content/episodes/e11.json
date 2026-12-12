@@ -1,0 +1,85 @@
+{
+  "season": 3,
+  "order": 1,
+  "slug": "umayyah-damaskus",
+  "title": "Umayyah di Damaskus",
+  "years": {
+    "from": 661,
+    "to": 750
+  },
+  "place": {
+    "name": "Damaskus",
+    "x": 483,
+    "y": 185,
+    "side": "l"
+  },
+  "summary": "Kekhalifahan turun-temurun, Karbala, pembaruan Abdul Malik, dan Umar bin Abdul Aziz.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Pusat di Damaskus"
+    },
+    {
+      "t": 14,
+      "title": "Karbala"
+    },
+    {
+      "t": 29,
+      "title": "Abdul Malik"
+    },
+    {
+      "t": 43,
+      "title": "Umar bin Abdul Aziz"
+    },
+    {
+      "t": 57,
+      "title": "Runtuh di timur"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Mu’awiyah memerintah dari Damaskus. Ia memperkuat tentara, armada, dan pemerintahan. Menjelang wafat, ia menunjuk putranya, Yazid, sehingga kepemimpinan menjadi turun-temurun, sesuatu yang ditentang banyak orang."
+    },
+    {
+      "t": 14.6,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Husain, cucu Nabi, menolak berbaiat kepada Yazid. Dalam perjalanan ke Kufah, rombongan kecilnya dikepung di Karbala. Husain dan banyak anggota keluarganya gugur. Tragedi ini dikenang dengan duka mendalam."
+    },
+    {
+      "t": 29.2,
+      "sources": [
+        "kennedy-prophet",
+        "lapidus"
+      ],
+      "text": "Setelah perang saudara kedua, Abdul Malik bin Marwan menyatukan kembali wilayah. Bahasa Arab dijadikan bahasa administrasi, dicetak dinar bertulisan Arab, dan Kubah Shakhrah dibangun di Yerusalem."
+    },
+    {
+      "t": 43,
+      "sources": [
+        "tabari",
+        "lapidus"
+      ],
+      "text": "Umar bin Abdul Aziz dikenang karena kesederhanaan dan keadilannya. Ia memperbaiki perlakuan terhadap mualaf bukan Arab, meninjau pajak, dan mendorong pencatatan hadis. Masa pemerintahannya hanya sekitar dua tahun lebih."
+    },
+    {
+      "t": 57.8,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Ketidakpuasan terus menumpuk, dari mualaf, kelompok Syiah, Khawarij, sampai persaingan antarkabilah. Sebuah gerakan dari Khurasan menumbangkan Umayyah, dan keluarga Abbasiyah mengambil alih kekuasaan."
+    }
+  ],
+  "draft": true,
+  "video": "video/e11.mp4",
+  "poster": "video/e11.webp",
+  "captions": "video/e11.id.vtt"
+}
