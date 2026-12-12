@@ -1,0 +1,84 @@
+{
+  "scenes": [
+    {
+      "heading": "Amirul Mukminin",
+      "kicker": "13 H, 634 M",
+      "visual": "timbangan",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Umar bin Khaththab dikenal tegas, tetapi hidup sederhana. Ia memakai gelar Amirul Mukminin, pemimpin orang-orang beriman, dan banyak riwayat menceritakan kepeduliannya terhadap rakyat kecil."
+    },
+    {
+      "heading": "Yarmuk dan Qadisiyah",
+      "kicker": "Sekitar 636 M",
+      "visual": {
+        "points": [
+          [
+            "Madinah",
+            516,
+            275,
+            "b"
+          ],
+          [
+            "Yarmuk",
+            478,
+            192,
+            "l"
+          ],
+          [
+            "Qadisiyah",
+            565,
+            205
+          ]
+        ],
+        "routes": [
+          [
+            "Madinah",
+            "Yarmuk"
+          ],
+          [
+            "Madinah",
+            "Qadisiyah"
+          ]
+        ]
+      },
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Di dekat Sungai Yarmuk, pasukan muslim mengalahkan tentara Romawi Timur. Di Qadisiyah, mereka mengalahkan tentara Persia Sasaniyah. Dua kemenangan itu membuka jalan ke Syam dan Irak."
+    },
+    {
+      "heading": "Yerusalem dan Mesir",
+      "kicker": "637 sampai 642 M",
+      "visual": "benteng",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Yerusalem menyerah secara damai, dan Umar datang menerimanya. Penduduknya dijamin keselamatan jiwa dan tempat ibadah, dengan kewajiban membayar jizyah. Kemudian Amr bin Ash membawa Mesir ke dalam wilayah kaum muslim."
+    },
+    {
+      "heading": "Menata pemerintahan",
+      "kicker": "Dewan dan kalender",
+      "visual": "dokumen",
+      "sources": [
+        "tabari",
+        "lapidus"
+      ],
+      "text": "Wilayah yang luas perlu diatur. Umar membentuk diwan untuk mencatat gaji dan pemasukan, mengangkat gubernur serta hakim, dan menetapkan tahun hijrah sebagai awal penanggalan."
+    },
+    {
+      "heading": "Akhir kepemimpinan",
+      "kicker": "23 H, 644 M",
+      "visual": "duka",
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Setelah sekitar sepuluh tahun memimpin, Umar ditikam saat salat Subuh oleh Abu Lu’luah. Sebelum wafat, ia menunjuk enam sahabat untuk bermusyawarah memilih khalifah berikutnya."
+    }
+  ]
+}

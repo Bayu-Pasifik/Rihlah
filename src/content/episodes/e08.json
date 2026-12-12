@@ -1,0 +1,85 @@
+{
+  "season": 2,
+  "order": 2,
+  "slug": "umar-bin-khaththab",
+  "title": "Umar: negara yang meluas",
+  "years": {
+    "from": 634,
+    "to": 644
+  },
+  "place": {
+    "name": "Yerusalem",
+    "x": 472,
+    "y": 202,
+    "side": "l"
+  },
+  "summary": "Perluasan ke Syam, Irak, Persia, dan Mesir, serta penataan pemerintahan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Amirul Mukminin"
+    },
+    {
+      "t": 12,
+      "title": "Yarmuk dan Qadisiyah"
+    },
+    {
+      "t": 25,
+      "title": "Yerusalem dan Mesir"
+    },
+    {
+      "t": 40,
+      "title": "Menata pemerintahan"
+    },
+    {
+      "t": 52,
+      "title": "Akhir kepemimpinan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Umar bin Khaththab dikenal tegas, tetapi hidup sederhana. Ia memakai gelar Amirul Mukminin, pemimpin orang-orang beriman, dan banyak riwayat menceritakan kepeduliannya terhadap rakyat kecil."
+    },
+    {
+      "t": 12.8,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Di dekat Sungai Yarmuk, pasukan muslim mengalahkan tentara Romawi Timur. Di Qadisiyah, mereka mengalahkan tentara Persia Sasaniyah. Dua kemenangan itu membuka jalan ke Syam dan Irak."
+    },
+    {
+      "t": 25.6,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Yerusalem menyerah secara damai, dan Umar datang menerimanya. Penduduknya dijamin keselamatan jiwa dan tempat ibadah, dengan kewajiban membayar jizyah. Kemudian Amr bin Ash membawa Mesir ke dalam wilayah kaum muslim."
+    },
+    {
+      "t": 40.2,
+      "sources": [
+        "tabari",
+        "lapidus"
+      ],
+      "text": "Wilayah yang luas perlu diatur. Umar membentuk diwan untuk mencatat gaji dan pemasukan, mengangkat gubernur serta hakim, dan menetapkan tahun hijrah sebagai awal penanggalan."
+    },
+    {
+      "t": 52.4,
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Setelah sekitar sepuluh tahun memimpin, Umar ditikam saat salat Subuh oleh Abu Lu’luah. Sebelum wafat, ia menunjuk enam sahabat untuk bermusyawarah memilih khalifah berikutnya."
+    }
+  ],
+  "draft": true,
+  "video": "video/e08.mp4",
+  "poster": "video/e08.webp",
+  "captions": "video/e08.id.vtt"
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- Dibuat oleh scripts/episode.mjs dari adegan.json. Jangan disunting langsung. -->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: 'Fraunces'; src: url('assets/fraunces.woff2') format('woff2'); font-weight: 100 900; }
+      @font-face { font-family: 'Source Sans'; src: url('assets/source-sans.woff2') format('woff2'); font-weight: 200 900; }
+      body { margin: 0; background: #101b2d; }
+      #root { position: relative; width: 1280px; height: 720px; overflow: hidden; color: #ede3cc; font-family: 'Source Sans', sans-serif; }
+      .clip { position: absolute; inset: 0; background: #101b2d; }
+      svg { position: absolute; inset: 0; width: 1280px; height: 720px; }
+      .judul { position: absolute; left: 102px; top: 64px; right: 102px; text-shadow: 0 2px 12px #101b2d; }
+      .judul small { display: block; font-size: 28px; color: #d2a24c; letter-spacing: 1px; }
+      .judul h1 { margin: 6px 0 0; font: 600 62px/1.1 'Fraunces', serif; }
+      .rujukan { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 140px; font-size: 30px; line-height: 1.6; }
+      .rujukan h2 { font: 600 56px 'Fraunces', serif; margin: 0 0 16px; color: #d2a24c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="e07" data-start="0" data-duration="75.1" data-width="1280" data-height="720">
+      <section id="s1" class="clip" data-start="0" data-duration="14.6" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><circle cx="20" cy="200" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1163" cy="273" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="91" cy="366" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="712" cy="214" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="483" cy="269" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="582" cy="209" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="796" cy="324" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="225" cy="320" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="852" cy="453" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="591" cy="228" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="55" cy="272" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="242" cy="292" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1038" cy="421" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="26" cy="455" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="248" cy="211" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="568" cy="293" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1169" cy="391" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="558" cy="353" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="819" cy="225" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="420" cy="372" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="963" cy="412" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="709" cy="387" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="839" cy="403" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="740" cy="311" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1092" cy="312" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="850" cy="386" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="646" cy="404" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1260" cy="311" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1059" cy="384" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="739" cy="206" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1242" cy="440" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="917" cy="445" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="374" cy="450" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="538" cy="227" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="269" cy="381" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="734" cy="341" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1237" cy="220" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1162" cy="353" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="677" cy="459" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="307" cy="357" r="1.5" fill="#ede3cc" opacity="0.7"/><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#223553"/><circle class="a2" cx="640" cy="470" r="190" fill="#d2a24c" fill-opacity="0.12"/><g class="a1"><path d="M640 350 v60" stroke="#6b7a99" stroke-width="6"/><path d="M585 410 h110 l-15 130 h-80Z" fill="#2c3f5c" stroke="#d2a24c" stroke-width="7"/><ellipse cx="640" cy="480" rx="20" ry="34" fill="#d2a24c"/></g><circle class="a3" cx="640" cy="470" r="260" fill="none" stroke="#d2a24c" stroke-width="3" stroke-opacity="0.6"/></svg>
+        <div class="judul"><small>11 H, 632 M</small><h1>Sesudah wafatnya Nabi</h1></div>
+      </section>
+      <section id="s2" class="clip" data-start="14.6" data-duration="15.2" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><circle cx="20" cy="200" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1163" cy="273" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="91" cy="366" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="712" cy="214" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="483" cy="269" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="582" cy="209" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="796" cy="324" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="225" cy="320" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="852" cy="453" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="591" cy="228" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="55" cy="272" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="242" cy="292" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1038" cy="421" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="26" cy="455" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="248" cy="211" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="568" cy="293" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1169" cy="391" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="558" cy="353" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="819" cy="225" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="420" cy="372" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="963" cy="412" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="709" cy="387" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="839" cy="403" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="740" cy="311" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1092" cy="312" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="850" cy="386" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="646" cy="404" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1260" cy="311" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1059" cy="384" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="739" cy="206" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1242" cy="440" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="917" cy="445" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="374" cy="450" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="538" cy="227" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="269" cy="381" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="734" cy="341" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="1237" cy="220" r="1.5" fill="#ede3cc" opacity="0.7"/><circle cx="1162" cy="353" r="2.5" fill="#ede3cc" opacity="0.7"/><circle cx="677" cy="459" r="3.5" fill="#ede3cc" opacity="0.7"/><circle cx="307" cy="357" r="1.5" fill="#ede3cc" opacity="0.7"/><path class="hanyut" d="M-60 560 L160 380 L330 480 L520 300 L700 470 L880 350 L1060 500 L1200 410 L1340 500 V720 H-60Z" fill="#223553"/><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#4a4436"/><g class="a1"><path d="M290 630 L380 530 L470 630Z" fill="#6b7a99"/><path d="M355 630 L380 570 L405 630Z" fill="#0a0f19"/></g><g class="a2"><path d="M550 660 L640 560 L730 660Z" fill="#6b7a99"/><path d="M615 660 L640 600 L665 660Z" fill="#0a0f19"/></g><g class="a3"><path d="M810 630 L900 530 L990 630Z" fill="#6b7a99"/><path d="M875 630 L900 570 L925 630Z" fill="#0a0f19"/></g><circle class="a2" cx="640" cy="520" r="20" fill="#d2a24c"/></svg>
+        <div class="judul"><small>Khalifah pertama</small><h1>Di Saqifah</h1></div>
+      </section>
+      <section id="s3" class="clip" data-start="29.8" data-duration="14.3" data-track-index="1">
+        <svg viewBox="394.6 215.3 311.8 175.4"><image href="assets/peta-daratan.svg" x="0" y="0" width="1520" height="640"/><mask id="mMadinahYamamahYaman0" maskUnits="userSpaceOnUse" x="0" y="0" width="1520" height="640"><path class="garis" d="M516 275 L585 280" fill="none" stroke="#fff" stroke-width="6.235897435897435" pathLength="1000" stroke-dasharray="1000"/></mask><path d="M516 275 L585 280" mask="url(#mMadinahYamamahYaman0)" fill="none" stroke="#d2a24c" stroke-width="1.8707692307692305" stroke-linecap="round" stroke-dasharray="0 4.676923076923076"/><mask id="mMadinahYamamahYaman1" maskUnits="userSpaceOnUse" x="0" y="0" width="1520" height="640"><path class="garis" d="M516 275 L560 370" fill="none" stroke="#fff" stroke-width="6.235897435897435" pathLength="1000" stroke-dasharray="1000"/></mask><path d="M516 275 L560 370" mask="url(#mMadinahYamamahYaman1)" fill="none" stroke="#d2a24c" stroke-width="1.8707692307692305" stroke-linecap="round" stroke-dasharray="0 4.676923076923076"/><g class="a1"><circle cx="516" cy="275" r="3.1179487179487175" fill="#d2a24c"/><text x="510.3876923076923" y="278.1179487179487" text-anchor="end" font-size="8.106666666666666" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Madinah</text></g><g class="a2"><circle cx="585" cy="280" r="3.1179487179487175" fill="#d2a24c"/><text x="590.6123076923077" y="283.1179487179487" text-anchor="start" font-size="8.106666666666666" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Yamamah</text></g><g class="a3"><circle cx="560" cy="370" r="3.1179487179487175" fill="#d2a24c"/><text x="565.6123076923077" y="373.1179487179487" text-anchor="start" font-size="8.106666666666666" style="font-family:'Source Sans';font-weight:600" fill="#ede3cc">Yaman</text></g></svg>
+        <div class="judul"><small>632 sampai 633 M</small><h1>Perang Riddah</h1></div>
+      </section>
+      <section id="s4" class="clip" data-start="44.1" data-duration="13" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#223553"/><g class="a1"><g class=""><rect x="450" y="240" width="380" height="420" rx="18" fill="#ede3cc"/><rect x="495" y="300" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="345" width="250" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="390" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="435" width="250" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="480" width="290" height="12" rx="6" fill="#2c3f5c"/><rect x="495" y="525" width="250" height="12" rx="6" fill="#2c3f5c"/></g></g><circle class="a2" cx="760" cy="600" r="48" fill="#6f8f72"/><g class="a3" stroke="#d2a24c" stroke-width="10" fill="none"><circle cx="300" cy="470" r="60"/><circle cx="980" cy="470" r="60"/></g></svg>
+        <div class="judul"><small>Setelah Yamamah</small><h1>Mengumpulkan Al-Qur’an</h1></div>
+      </section>
+      <section id="s5" class="clip" data-start="57.1" data-duration="13" data-track-index="1">
+        <svg viewBox="0 0 1280 720"><path d="M0 600 C300 555 800 640 1280 580 V720 H0Z" fill="#223553"/><g class="a1"><rect x="190" y="420" width="220" height="140" rx="10" fill="#ede3cc"/><path d="M190 420 l110 80 110 -80" fill="none" stroke="#2c3f5c" stroke-width="7"/><circle cx="300" cy="500" r="20" fill="#b0563f"/></g><g class="a2"><rect x="530" y="340" width="220" height="140" rx="10" fill="#ede3cc"/><path d="M530 340 l110 80 110 -80" fill="none" stroke="#2c3f5c" stroke-width="7"/><circle cx="640" cy="420" r="20" fill="#b0563f"/></g><g class="a3"><rect x="870" y="440" width="220" height="140" rx="10" fill="#ede3cc"/><path d="M870 440 l110 80 110 -80" fill="none" stroke="#2c3f5c" stroke-width="7"/><circle cx="980" cy="520" r="20" fill="#b0563f"/></g></svg>
+        <div class="judul"><small>13 H, 634 M</small><h1>Menuju Syam dan Irak</h1></div>
+      </section>
+      <section id="penutup" class="clip" data-start="70.1" data-duration="5" data-track-index="1">
+        <div class="rujukan">
+          <h2>Rujukan untuk diperiksa</h2>
+          <div><em>Draf: naskah belum direview.</em></div>
+          <div>Shahih al-Bukhari, Kitab Fadha’il Ashhabin Nabi.</div>
+          <div>Ath-Thabari, Tarikh ar-Rusul wal-Muluk.</div>
+          <div>Hugh Kennedy, The Prophet and the Age of the Caliphates.</div>
+          <div>Shahih al-Bukhari, Kitab Fadha’ilil Qur’an.</div>
+        </div>
+      </section>
+
+      <audio id="vo1" data-start="0.4" data-duration="13.6" data-track-index="2" data-volume="1" src="assets/vo-s1.mp3"></audio>
+      <audio id="vo2" data-start="15.0" data-duration="14.24" data-track-index="2" data-volume="1" src="assets/vo-s2.mp3"></audio>
+      <audio id="vo3" data-start="30.2" data-duration="13.28" data-track-index="2" data-volume="1" src="assets/vo-s3.mp3"></audio>
+      <audio id="vo4" data-start="44.5" data-duration="12" data-track-index="2" data-volume="1" src="assets/vo-s4.mp3"></audio>
+      <audio id="vo5" data-start="57.5" data-duration="12" data-track-index="2" data-volume="1" src="assets/vo-s5.mp3"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const scenes = [[0,14.6],[14.6,15.2],[29.8,14.3],[44.1,13],[57.1,13]];
+
+      scenes.forEach(([at, dur], i) => {
+        const q = (sel) => document.querySelectorAll('#s' + (i + 1) + ' ' + sel);
+        tl.fromTo(q('.judul'), { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, at + 0.3);
+        // benda muncul bertahap: a1 di awal, a2 di tengah, a3 mendekati akhir
+        [['.a1', 0.05], ['.a2', 0.35], ['.a3', 0.62]].forEach(([cls, part]) => {
+          if (q(cls).length) tl.fromTo(q(cls), { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 1.2, stagger: 0.25, ease: 'power2.out' }, at + dur * part);
+        });
+        // garis rute tergambar bergantian
+        const routes = q('.garis');
+        routes.forEach((el, n) => {
+          tl.fromTo(el, { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: (dur * 0.6) / routes.length, ease: 'power1.inOut' }, at + dur * 0.15 + (n * dur * 0.6) / routes.length);
+        });
+        if (q('.hanyut').length) tl.fromTo(q('.hanyut'), { x: -40 }, { x: 40, duration: dur, ease: 'none' }, at);
+      });
+      tl.fromTo('#penutup .rujukan', { opacity: 0 }, { opacity: 1, duration: 0.8 }, 70.1 + 0.1);
+
+      window.__timelines.e07 = tl;
+    </script>
+  </body>
+</html>

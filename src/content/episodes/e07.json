@@ -1,0 +1,85 @@
+{
+  "season": 2,
+  "order": 1,
+  "slug": "abu-bakar",
+  "title": "Abu Bakar: menjaga kesatuan",
+  "years": {
+    "from": 632,
+    "to": 634
+  },
+  "place": {
+    "name": "Madinah",
+    "x": 516,
+    "y": 275,
+    "side": "r"
+  },
+  "summary": "Pemilihan khalifah pertama, perang Riddah, dan pengumpulan Al-Qur’an.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Sesudah wafatnya Nabi"
+    },
+    {
+      "t": 14,
+      "title": "Di Saqifah"
+    },
+    {
+      "t": 29,
+      "title": "Perang Riddah"
+    },
+    {
+      "t": 44,
+      "title": "Mengumpulkan Al-Qur’an"
+    },
+    {
+      "t": 57,
+      "title": "Menuju Syam dan Irak"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Wafatnya Nabi ﷺ mengguncang Madinah. Abu Bakar mengingatkan kaum muslim bahwa yang mereka sembah adalah Allah, Yang Maha Hidup, bukan seorang manusia. Umat pun harus menentukan siapa yang memimpin urusan mereka."
+    },
+    {
+      "t": 14.6,
+      "sources": [
+        "bukhari-fadail",
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Kaum Anshar dan Muhajirin bermusyawarah di balai Bani Sa’idah. Setelah perdebatan, Abu Bakar dibaiat. Sebagian keluarga Nabi dan sahabat lain baru menerimanya kemudian, dan peristiwa ini dipahami berbeda oleh Sunni dan Syiah."
+    },
+    {
+      "t": 29.8,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Sejumlah kabilah menolak membayar zakat, dan beberapa orang mengaku sebagai nabi. Abu Bakar mengirim pasukan ke berbagai penjuru Arabia. Dalam waktu sekitar setahun, jazirah itu kembali berada di bawah Madinah."
+    },
+    {
+      "t": 44.1,
+      "sources": [
+        "bukhari-quran"
+      ],
+      "text": "Banyak penghafal Al-Qur’an gugur di Yamamah. Atas usul Umar, Abu Bakar menugaskan Zaid bin Tsabit menghimpun tulisan dan hafalan menjadi satu kumpulan lembaran, dengan pemeriksaan yang sangat teliti."
+    },
+    {
+      "t": 57.1,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Pasukan juga dikirim ke perbatasan dua kekaisaran besar, Romawi Timur dan Persia. Abu Bakar wafat setelah memimpin sekitar dua tahun, dan menunjuk Umar bin Khaththab sebagai penggantinya."
+    }
+  ],
+  "draft": true,
+  "video": "video/e07.mp4",
+  "poster": "video/e07.webp",
+  "captions": "video/e07.id.vtt"
+}

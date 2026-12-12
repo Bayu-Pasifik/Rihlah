@@ -1,0 +1,53 @@
+{
+  "scenes": [
+    {
+      "heading": "Terpilihnya Utsman",
+      "kicker": "23 H, 644 M",
+      "visual": "rumah",
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Dari musyawarah enam sahabat, terpilihlah Utsman bin Affan, saudagar dermawan yang menikahi dua putri Nabi secara berurutan. Masa awal pemerintahannya relatif tenang dan makmur."
+    },
+    {
+      "heading": "Armada di lautan",
+      "kicker": "Siprus dan Laut Tengah",
+      "visual": "kapal",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Kaum muslim membangun armada laut. Mereka mencapai Siprus, lalu mengalahkan armada Romawi Timur dalam pertempuran Dzatus Shawari. Di daratan, wilayah terus meluas ke timur dan barat."
+    },
+    {
+      "heading": "Satu mushaf",
+      "kicker": "Penyalinan resmi",
+      "visual": "buku",
+      "sources": [
+        "bukhari-quran"
+      ],
+      "text": "Perbedaan cara baca mulai menimbulkan perselisihan di daerah jauh. Utsman membentuk tim yang dipimpin Zaid bin Tsabit untuk menyalin mushaf, lalu mengirim salinannya ke kota-kota utama."
+    },
+    {
+      "heading": "Ketidakpuasan",
+      "kicker": "Tahun-tahun akhir",
+      "visual": "surat",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Sebagian penduduk daerah mengeluhkan pengangkatan kerabat khalifah sebagai pejabat dan pembagian harta. Para sejarawan berbeda pendapat tentang seberapa benar keluhan itu dan siapa yang mengobarkannya."
+    },
+    {
+      "heading": "Pengepungan",
+      "kicker": "35 H, 656 M",
+      "visual": "duka",
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Rombongan pemberontak mengepung rumah Utsman di Madinah. Ia menolak pertumpahan darah untuk membela dirinya, dan akhirnya terbunuh. Peristiwa ini membuka masa fitnah, perpecahan yang amat berat bagi umat."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Sesudah wafatnya Nabi",
+      "kicker": "11 H, 632 M",
+      "visual": "lentera",
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Wafatnya Nabi ﷺ mengguncang Madinah. Abu Bakar mengingatkan kaum muslim bahwa yang mereka sembah adalah Allah, Yang Maha Hidup, bukan seorang manusia. Umat pun harus menentukan siapa yang memimpin urusan mereka."
+    },
+    {
+      "heading": "Di Saqifah",
+      "kicker": "Khalifah pertama",
+      "visual": "tenda",
+      "sources": [
+        "bukhari-fadail",
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Kaum Anshar dan Muhajirin bermusyawarah di balai Bani Sa’idah. Setelah perdebatan, Abu Bakar dibaiat. Sebagian keluarga Nabi dan sahabat lain baru menerimanya kemudian, dan peristiwa ini dipahami berbeda oleh Sunni dan Syiah."
+    },
+    {
+      "heading": "Perang Riddah",
+      "kicker": "632 sampai 633 M",
+      "visual": {
+        "points": [
+          [
+            "Madinah",
+            516,
+            275,
+            "l"
+          ],
+          [
+            "Yamamah",
+            585,
+            280
+          ],
+          [
+            "Yaman",
+            560,
+            370
+          ]
+        ],
+        "routes": [
+          [
+            "Madinah",
+            "Yamamah"
+          ],
+          [
+            "Madinah",
+            "Yaman"
+          ]
+        ]
+      },
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Sejumlah kabilah menolak membayar zakat, dan beberapa orang mengaku sebagai nabi. Abu Bakar mengirim pasukan ke berbagai penjuru Arabia. Dalam waktu sekitar setahun, jazirah itu kembali berada di bawah Madinah."
+    },
+    {
+      "heading": "Mengumpulkan Al-Qur’an",
+      "kicker": "Setelah Yamamah",
+      "visual": "dokumen",
+      "sources": [
+        "bukhari-quran"
+      ],
+      "text": "Banyak penghafal Al-Qur’an gugur di Yamamah. Atas usul Umar, Abu Bakar menugaskan Zaid bin Tsabit menghimpun tulisan dan hafalan menjadi satu kumpulan lembaran, dengan pemeriksaan yang sangat teliti."
+    },
+    {
+      "heading": "Menuju Syam dan Irak",
+      "kicker": "13 H, 634 M",
+      "visual": "surat",
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Pasukan juga dikirim ke perbatasan dua kekaisaran besar, Romawi Timur dan Persia. Abu Bakar wafat setelah memimpin sekitar dua tahun, dan menunjuk Umar bin Khaththab sebagai penggantinya."
+    }
+  ]
+}

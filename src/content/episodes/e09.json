@@ -1,0 +1,84 @@
+{
+  "season": 2,
+  "order": 3,
+  "slug": "utsman-bin-affan",
+  "title": "Utsman: mushaf dan gejolak",
+  "years": {
+    "from": 644,
+    "to": 656
+  },
+  "place": {
+    "name": "Aleksandria",
+    "x": 405,
+    "y": 238,
+    "side": "b"
+  },
+  "summary": "Penyalinan mushaf, armada laut pertama, dan gejolak yang berujung pada wafatnya Utsman.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Terpilihnya Utsman"
+    },
+    {
+      "t": 12,
+      "title": "Armada di lautan"
+    },
+    {
+      "t": 25,
+      "title": "Satu mushaf"
+    },
+    {
+      "t": 38,
+      "title": "Ketidakpuasan"
+    },
+    {
+      "t": 51,
+      "title": "Pengepungan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Dari musyawarah enam sahabat, terpilihlah Utsman bin Affan, saudagar dermawan yang menikahi dua putri Nabi secara berurutan. Masa awal pemerintahannya relatif tenang dan makmur."
+    },
+    {
+      "t": 12.5,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Kaum muslim membangun armada laut. Mereka mencapai Siprus, lalu mengalahkan armada Romawi Timur dalam pertempuran Dzatus Shawari. Di daratan, wilayah terus meluas ke timur dan barat."
+    },
+    {
+      "t": 25.7,
+      "sources": [
+        "bukhari-quran"
+      ],
+      "text": "Perbedaan cara baca mulai menimbulkan perselisihan di daerah jauh. Utsman membentuk tim yang dipimpin Zaid bin Tsabit untuk menyalin mushaf, lalu mengirim salinannya ke kota-kota utama."
+    },
+    {
+      "t": 38.1,
+      "sources": [
+        "tabari",
+        "kennedy-prophet"
+      ],
+      "text": "Sebagian penduduk daerah mengeluhkan pengangkatan kerabat khalifah sebagai pejabat dan pembagian harta. Para sejarawan berbeda pendapat tentang seberapa benar keluhan itu dan siapa yang mengobarkannya."
+    },
+    {
+      "t": 51.3,
+      "sources": [
+        "bukhari-fadail",
+        "tabari"
+      ],
+      "text": "Rombongan pemberontak mengepung rumah Utsman di Madinah. Ia menolak pertumpahan darah untuk membela dirinya, dan akhirnya terbunuh. Peristiwa ini membuka masa fitnah, perpecahan yang amat berat bagi umat."
+    }
+  ],
+  "draft": true,
+  "video": "video/e09.mp4",
+  "poster": "video/e09.webp",
+  "captions": "video/e09.id.vtt"
+}
