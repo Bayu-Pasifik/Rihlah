@@ -40,3 +40,16 @@ Kedatangan dan teori-teorinya, kesultanan awal, Walisongo dan Demak, perlawanan 
 ## Musim 8: Dunia Islam modern hingga kini (1800 sampai sekarang)
 
 Kolonialisme, pembaruan, akhir Utsmani, kemerdekaan, umat Islam masa kini. Rujukan utama: Albert Hourani, A History of the Arab Peoples; Hodgson.
+
+## Status musim 2 sampai 8
+
+Naskah 32 episode (e07 sampai e38) ditulis dengan bantuan AI dari pengetahuan umum model. **Tidak ada kitab atau buku rujukan yang dibuka**: judul di `src/content/sources.json` adalah tempat memeriksa, bukan bukti sudah diperiksa. Tahun Masehi dan Hijriah di data episode serta linimasa juga belum diverifikasi.
+
+Bagian yang perlu review paling teliti:
+
+- Musim 2: Saqifah, terbunuhnya Utsman, Jamal, Shiffin, tahkim, perdamaian Hasan.
+- Musim 3: Karbala.
+- Musim 4: mihnah, jatuhnya Baghdad.
+- Musim 6: Janisari, hubungan Utsmani dan Safawi.
+- Musim 7: teori kedatangan Islam, riwayat Walisongo, Piagam Jakarta.
+- Musim 8: seluruhnya, terutama Armenia, Palestina, pemisahan India, dan konflik masa kini. Episode 38 diperbarui sampai Desember 2026.

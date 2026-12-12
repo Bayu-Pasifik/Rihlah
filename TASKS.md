@@ -80,13 +80,20 @@ Tiap episode: naskah, review, VO, komposisi, render, masuk data, uji. Produksi d
 
 ## Fase 7: Musim 2 sampai 8 (sekitar 250 jam)
 
-Tiap musim: tetapkan rujukan dan reviewer, naskah, review, produksi, rilis.
+Tiap musim: tetapkan rujukan dan reviewer, naskah, review, produksi, rilis. Produksi musim 2 sampai 8 dikerjakan sekaligus tanpa review naskah; semuanya bertanda draf sampai task review dicentang.
 
-- [ ] T7.0 Sebelum musim 3: putuskan dan uji tempat penyimpanan video
-- [ ] T7.1 Musim 2: Khulafaur Rasyidin (4 episode)
-- [ ] T7.2 Musim 3: Umayyah dan Andalusia (5 episode)
-- [ ] T7.3 Musim 4: Abbasiyah dan zaman keilmuan (5 episode)
-- [ ] T7.4 Musim 5: Fathimiyah sampai Mamluk (4 episode)
-- [ ] T7.5 Musim 6: Utsmani, Safawi, Mughal (5 episode)
-- [ ] T7.6 Musim 7: Islam di Nusantara (4 episode)
-- [ ] T7.7 Musim 8: Dunia Islam modern hingga kini (5 episode)
+- [x] T7.0 Penyimpanan video: tetap di repo (sekitar 1,5 MB per episode, 38 video sekitar 50 MB)
+- [x] T7.1 Musim 2: Khulafaur Rasyidin (4 episode): produksi (draf tayang)
+- [ ] T7.1r Musim 2: Khulafaur Rasyidin (4 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.2 Musim 3: Umayyah dan Andalusia (5 episode): produksi (draf tayang)
+- [ ] T7.2r Musim 3: Umayyah dan Andalusia (5 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.3 Musim 4: Abbasiyah dan zaman keilmuan (5 episode): produksi (draf tayang)
+- [ ] T7.3r Musim 4: Abbasiyah dan zaman keilmuan (5 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.4 Musim 5: Fathimiyah sampai Mamluk (4 episode): produksi (draf tayang)
+- [ ] T7.4r Musim 5: Fathimiyah sampai Mamluk (4 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.5 Musim 6: Utsmani, Safawi, Mughal (5 episode): produksi (draf tayang)
+- [ ] T7.5r Musim 6: Utsmani, Safawi, Mughal (5 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.6 Musim 7: Islam di Nusantara (4 episode): produksi (draf tayang)
+- [ ] T7.6r Musim 7: Islam di Nusantara (4 episode): review fakta, rujukan, dan dengar ulang
+- [x] T7.7 Musim 8: Dunia Islam modern hingga kini (5 episode): produksi (draf tayang)
+- [ ] T7.7r Musim 8: Dunia Islam modern hingga kini (5 episode): review fakta, rujukan, dan dengar ulang
