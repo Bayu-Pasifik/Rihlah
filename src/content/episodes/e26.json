@@ -1,0 +1,81 @@
+{
+  "season": 6,
+  "order": 2,
+  "slug": "konstantinopel",
+  "title": "Konstantinopel",
+  "years": {
+    "from": 1451,
+    "to": 1481
+  },
+  "place": {
+    "name": "Istanbul",
+    "x": 415,
+    "y": 105,
+    "side": "r"
+  },
+  "summary": "Pengepungan lima puluh tiga hari dan lahirnya ibu kota baru.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Sultan muda"
+    },
+    {
+      "t": 13,
+      "title": "Pengepungan"
+    },
+    {
+      "t": 24,
+      "title": "Kota jatuh"
+    },
+    {
+      "t": 39,
+      "title": "Istanbul"
+    },
+    {
+      "t": 51,
+      "title": "Sang Penakluk"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed yang Kedua naik takhta pada usia muda. Ia bertekad merebut Konstantinopel, ibu kota Romawi Timur yang dilindungi tembok berlapis. Di tepi selat ia membangun benteng Rumeli Hisari."
+    },
+    {
+      "t": 13.6,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Meriam-meriam besar menghantam tembok. Rantai raksasa menutup teluk Tanduk Emas, maka sebagian kapal Utsmani ditarik melewati daratan dan muncul di balik penghalang itu."
+    },
+    {
+      "t": 24.8,
+      "sources": [
+        "finkel",
+        "hodgson"
+      ],
+      "text": "Setelah lima puluh tiga hari, pertahanan ditembus. Kaisar terakhir, Konstantinus yang Kesebelas, gugur. Kota dijarah seperti lazimnya perang masa itu, lalu Mehmed menghentikannya dan mulai menata."
+    },
+    {
+      "t": 39.1,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Hagia Sophia dijadikan masjid. Penduduk dari berbagai daerah dan agama didatangkan, dan patriark Ortodoks diangkat kembali. Kota yang menyusut itu tumbuh lagi sebagai Istanbul."
+    },
+    {
+      "t": 51.1,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed bergelar Al-Fatih, sang penakluk. Ia memperluas wilayah ke Balkan dan Laut Hitam, menyusun undang-undang, serta mengundang sarjana dan seniman dari timur maupun barat."
+    }
+  ],
+  "draft": true,
+  "video": "video/e26.mp4",
+  "poster": "video/e26.webp",
+  "captions": "video/e26.id.vtt"
+}

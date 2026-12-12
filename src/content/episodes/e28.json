@@ -1,0 +1,82 @@
+{
+  "season": 6,
+  "order": 4,
+  "slug": "safawi",
+  "title": "Safawi dan Isfahan",
+  "years": {
+    "from": 1501,
+    "to": 1736
+  },
+  "place": {
+    "name": "Isfahan",
+    "x": 637,
+    "y": 193,
+    "side": "r"
+  },
+  "summary": "Persia di bawah Safawi, Syiah sebagai mazhab negara, dan keindahan Isfahan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Ismail"
+    },
+    {
+      "t": 12,
+      "title": "Chaldiran"
+    },
+    {
+      "t": 24,
+      "title": "Syah Abbas"
+    },
+    {
+      "t": 38,
+      "title": "Isfahan"
+    },
+    {
+      "t": 51,
+      "title": "Keruntuhan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "savory",
+        "lapidus"
+      ],
+      "text": "Ismail, pemimpin muda dari tarekat Safawiyah, merebut Tabriz dan menjadi syah. Ia menjadikan Syiah Dua Belas Imam sebagai mazhab negara, yang membentuk wajah Persia hingga kini."
+    },
+    {
+      "t": 12.7,
+      "sources": [
+        "savory",
+        "finkel"
+      ],
+      "text": "Persaingan dengan Utsmani memuncak di Chaldiran. Meriam dan senapan Utsmani mengalahkan pasukan berkuda Safawi. Perselisihan politik dan mazhab antara kedua negara berlangsung lama."
+    },
+    {
+      "t": 24.9,
+      "sources": [
+        "savory"
+      ],
+      "text": "Syah Abbas membenahi tentara, merebut kembali wilayah, dan mendorong perdagangan, terutama sutra. Pemerintahannya kuat, tetapi ia juga keras, bahkan terhadap anggota keluarganya sendiri."
+    },
+    {
+      "t": 38.4,
+      "sources": [
+        "savory"
+      ],
+      "text": "Abbas memindahkan ibu kota ke Isfahan. Lapangan luas, masjid berkubah biru, jembatan, dan pasar membuat orang menyebutnya separuh dunia. Permadani dan lukisan miniatur pun berkembang."
+    },
+    {
+      "t": 51.7,
+      "sources": [
+        "savory"
+      ],
+      "text": "Para penerus yang lemah membiarkan negara rapuh. Pada tahun seribu tujuh ratus dua puluh dua, pasukan Afghan merebut Isfahan. Beberapa belas tahun kemudian Nadir Syah mengakhiri dinasti Safawi."
+    }
+  ],
+  "draft": true,
+  "video": "video/e28.mp4",
+  "poster": "video/e28.webp",
+  "captions": "video/e28.id.vtt"
+}

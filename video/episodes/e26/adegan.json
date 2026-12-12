@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "heading": "Sultan muda",
+      "kicker": "1451 M",
+      "visual": "kota",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed yang Kedua naik takhta pada usia muda. Ia bertekad merebut Konstantinopel, ibu kota Romawi Timur yang dilindungi tembok berlapis. Di tepi selat ia membangun benteng Rumeli Hisari."
+    },
+    {
+      "heading": "Pengepungan",
+      "kicker": "April 1453 M",
+      "visual": "benteng",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Meriam-meriam besar menghantam tembok. Rantai raksasa menutup teluk Tanduk Emas, maka sebagian kapal Utsmani ditarik melewati daratan dan muncul di balik penghalang itu."
+    },
+    {
+      "heading": "Kota jatuh",
+      "kicker": "857 H, 29 Mei 1453",
+      "visual": "uhud",
+      "sources": [
+        "finkel",
+        "hodgson"
+      ],
+      "text": "Setelah lima puluh tiga hari, pertahanan ditembus. Kaisar terakhir, Konstantinus yang Kesebelas, gugur. Kota dijarah seperti lazimnya perang masa itu, lalu Mehmed menghentikannya dan mulai menata."
+    },
+    {
+      "heading": "Istanbul",
+      "kicker": "Ibu kota baru",
+      "visual": "kubah",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Hagia Sophia dijadikan masjid. Penduduk dari berbagai daerah dan agama didatangkan, dan patriark Ortodoks diangkat kembali. Kota yang menyusut itu tumbuh lagi sebagai Istanbul."
+    },
+    {
+      "heading": "Sang Penakluk",
+      "kicker": "Sampai 1481 M",
+      "visual": {
+        "points": [
+          [
+            "Istanbul",
+            410,
+            110,
+            "r"
+          ],
+          [
+            "Trabzon",
+            517,
+            110,
+            "r"
+          ],
+          [
+            "Sarajevo",
+            304,
+            82,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Istanbul",
+            "Trabzon"
+          ],
+          [
+            "Istanbul",
+            "Sarajevo"
+          ]
+        ]
+      },
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed bergelar Al-Fatih, sang penakluk. Ia memperluas wilayah ke Balkan dan Laut Hitam, menyusun undang-undang, serta mengundang sarjana dan seniman dari timur maupun barat."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "season": 6,
+  "order": 5,
+  "slug": "mughal",
+  "title": "Mughal di India",
+  "years": {
+    "from": 1526,
+    "to": 1857
+  },
+  "place": {
+    "name": "Delhi",
+    "x": 892,
+    "y": 234,
+    "side": "b"
+  },
+  "summary": "Dari Babur, Akbar, Taj Mahal, sampai berakhirnya dinasti pada 1857.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Babur"
+    },
+    {
+      "t": 13,
+      "title": "Akbar"
+    },
+    {
+      "t": 26,
+      "title": "Taj Mahal"
+    },
+    {
+      "t": 39,
+      "title": "Aurangzeb"
+    },
+    {
+      "t": 52,
+      "title": "Akhir dinasti"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "richards"
+      ],
+      "text": "Babur, keturunan Timur Lenk, datang dari Asia Tengah lewat Kabul. Di Panipat ia mengalahkan Sultan Delhi dan meletakkan dasar dinasti Mughal. Catatan hidupnya, Baburnama, masih dibaca."
+    },
+    {
+      "t": 13.6,
+      "sources": [
+        "richards",
+        "lapidus"
+      ],
+      "text": "Akbar memperluas dan menata kerajaan yang sebagian besar rakyatnya Hindu. Ia menghapus jizyah dan merangkul bangsawan Hindu. Gagasan keagamaannya sendiri menuai keberatan banyak ulama."
+    },
+    {
+      "t": 26.6,
+      "sources": [
+        "richards"
+      ],
+      "text": "Syah Jahan membangun Taj Mahal di Agra sebagai makam istrinya, Mumtaz Mahal. Marmer putih, taman, dan air menjadikannya salah satu bangunan paling terkenal di dunia."
+    },
+    {
+      "t": 39.1,
+      "sources": [
+        "richards"
+      ],
+      "text": "Di masa Aurangzeb, wilayah mencapai luas terbesar, tetapi perang berkepanjangan menguras negara. Kebijakan keagamaannya, termasuk memberlakukan kembali jizyah, masih diperdebatkan sejarawan."
+    },
+    {
+      "t": 52.7,
+      "sources": [
+        "richards"
+      ],
+      "text": "Sepeninggalnya, daerah-daerah melepaskan diri dan Kongsi Dagang Inggris makin berkuasa. Setelah perlawanan besar tahun seribu delapan ratus lima puluh tujuh ditumpas, sultan terakhir diasingkan ke Burma."
+    }
+  ],
+  "draft": true,
+  "video": "video/e29.mp4",
+  "poster": "video/e29.webp",
+  "captions": "video/e29.id.vtt"
+}

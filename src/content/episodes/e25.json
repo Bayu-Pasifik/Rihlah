@@ -1,0 +1,81 @@
+{
+  "season": 6,
+  "order": 1,
+  "slug": "awal-utsmani",
+  "title": "Awal Utsmani",
+  "years": {
+    "from": 1299,
+    "to": 1413
+  },
+  "place": {
+    "name": "Bursa",
+    "x": 388,
+    "y": 140,
+    "side": "l"
+  },
+  "summary": "Dari wilayah kecil di Anatolia menuju Balkan, lalu nyaris runtuh.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Perbatasan Anatolia"
+    },
+    {
+      "t": 12,
+      "title": "Bursa"
+    },
+    {
+      "t": 24,
+      "title": "Janisari"
+    },
+    {
+      "t": 38,
+      "title": "Ankara"
+    },
+    {
+      "t": 50,
+      "title": "Bangkit kembali"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Di barat laut Anatolia, seorang pemimpin bernama Osman menguasai wilayah kecil di perbatasan Romawi Timur. Dari namanya lahir sebutan Utsmani, atau Ottoman."
+    },
+    {
+      "t": 12,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Di masa putranya, Orhan, kota Bursa direbut dan menjadi ibu kota. Tidak lama kemudian pasukan Utsmani menyeberang ke Eropa, dan Edirne menjadi pusat baru di Balkan."
+    },
+    {
+      "t": 24.8,
+      "sources": [
+        "finkel",
+        "lapidus"
+      ],
+      "text": "Utsmani membentuk pasukan tetap bernama Janisari. Anggotanya direkrut dari anak-anak Kristen Balkan lewat pungutan paksa, lalu dididik sebagai muslim. Mereka menjadi tulang punggung tentara."
+    },
+    {
+      "t": 38.1,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Sultan Bayezid yang Pertama dikalahkan Timur Lenk di dekat Ankara dan menjadi tawanan. Negara terpecah, dan putra-putranya berperang satu sama lain selama sekitar sepuluh tahun."
+    },
+    {
+      "t": 50.1,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed yang Pertama keluar sebagai pemenang dan menyatukan kembali wilayah. Penerusnya memperkuat negara, sehingga Utsmani siap menatap kota yang lama didambakan: Konstantinopel."
+    }
+  ],
+  "draft": true,
+  "video": "video/e25.mp4",
+  "poster": "video/e25.webp",
+  "captions": "video/e25.id.vtt"
+}

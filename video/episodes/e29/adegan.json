@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "heading": "Babur",
+      "kicker": "1526 M",
+      "visual": {
+        "points": [
+          [
+            "Kabul",
+            812,
+            175,
+            "l"
+          ],
+          [
+            "Delhi",
+            892,
+            234,
+            "r"
+          ],
+          [
+            "Agra",
+            900,
+            248,
+            "b"
+          ]
+        ],
+        "routes": [
+          [
+            "Kabul",
+            "Delhi"
+          ],
+          [
+            "Delhi",
+            "Agra"
+          ]
+        ]
+      },
+      "sources": [
+        "richards"
+      ],
+      "text": "Babur, keturunan Timur Lenk, datang dari Asia Tengah lewat Kabul. Di Panipat ia mengalahkan Sultan Delhi dan meletakkan dasar dinasti Mughal. Catatan hidupnya, Baburnama, masih dibaca."
+    },
+    {
+      "heading": "Akbar",
+      "kicker": "1556 sampai 1605 M",
+      "visual": "timbangan",
+      "sources": [
+        "richards",
+        "lapidus"
+      ],
+      "text": "Akbar memperluas dan menata kerajaan yang sebagian besar rakyatnya Hindu. Ia menghapus jizyah dan merangkul bangsawan Hindu. Gagasan keagamaannya sendiri menuai keberatan banyak ulama."
+    },
+    {
+      "heading": "Taj Mahal",
+      "kicker": "Masa Syah Jahan",
+      "visual": "kubah",
+      "sources": [
+        "richards"
+      ],
+      "text": "Syah Jahan membangun Taj Mahal di Agra sebagai makam istrinya, Mumtaz Mahal. Marmer putih, taman, dan air menjadikannya salah satu bangunan paling terkenal di dunia."
+    },
+    {
+      "heading": "Aurangzeb",
+      "kicker": "1658 sampai 1707 M",
+      "visual": "benteng",
+      "sources": [
+        "richards"
+      ],
+      "text": "Di masa Aurangzeb, wilayah mencapai luas terbesar, tetapi perang berkepanjangan menguras negara. Kebijakan keagamaannya, termasuk memberlakukan kembali jizyah, masih diperdebatkan sejarawan."
+    },
+    {
+      "heading": "Akhir dinasti",
+      "kicker": "1857 M",
+      "visual": "duka",
+      "sources": [
+        "richards"
+      ],
+      "text": "Sepeninggalnya, daerah-daerah melepaskan diri dan Kongsi Dagang Inggris makin berkuasa. Setelah perlawanan besar tahun seribu delapan ratus lima puluh tujuh ditumpas, sultan terakhir diasingkan ke Burma."
+    }
+  ]
+}

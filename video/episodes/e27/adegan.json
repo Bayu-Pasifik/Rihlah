@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "heading": "Ke negeri Arab",
+      "kicker": "1516 sampai 1517 M",
+      "visual": {
+        "points": [
+          [
+            "Istanbul",
+            410,
+            110,
+            "r"
+          ],
+          [
+            "Kairo",
+            432,
+            220,
+            "l"
+          ],
+          [
+            "Makkah",
+            518,
+            306,
+            "r"
+          ]
+        ],
+        "routes": [
+          [
+            "Istanbul",
+            "Kairo"
+          ],
+          [
+            "Kairo",
+            "Makkah"
+          ]
+        ]
+      },
+      "sources": [
+        "finkel"
+      ],
+      "text": "Selim yang Pertama mengalahkan Mamluk dan menguasai Syam serta Mesir. Penguasa Makkah mengakui kedaulatannya. Sultan Utsmani kini menjadi pelayan dua tanah suci."
+    },
+    {
+      "heading": "Al-Qanuni",
+      "kicker": "1520 sampai 1566 M",
+      "visual": "timbangan",
+      "sources": [
+        "finkel",
+        "lapidus"
+      ],
+      "text": "Di masa Sulaiman, wilayah mencapai Hungaria, Irak, dan Afrika Utara. Ia dijuluki Al-Qanuni, pembuat undang-undang, karena menata hukum negara agar selaras dengan syariat."
+    },
+    {
+      "heading": "Di darat dan laut",
+      "kicker": "Wina dan Laut Tengah",
+      "visual": "kapal",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Armada di bawah Khairuddin Barbarossa berpengaruh besar di Laut Tengah. Namun tidak semua berhasil: pengepungan Wina pada tahun seribu lima ratus dua puluh sembilan gagal."
+    },
+    {
+      "heading": "Mimar Sinan",
+      "kicker": "Arsitek agung",
+      "visual": "kubah",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Arsitek Mimar Sinan merancang ratusan bangunan, termasuk Masjid Suleymaniye di Istanbul dan Selimiye di Edirne. Kubah besar dan menara ramping menjadi ciri gaya Utsmani."
+    },
+    {
+      "heading": "Banyak umat",
+      "kicker": "Sistem millet",
+      "visual": "rempah",
+      "sources": [
+        "lapidus",
+        "finkel"
+      ],
+      "text": "Negara ini menaungi banyak bangsa dan agama. Komunitas Kristen dan Yahudi mengatur urusan keagamaannya sendiri. Orang Yahudi yang terusir dari Spanyol juga diterima di wilayah Utsmani."
+    }
+  ]
+}

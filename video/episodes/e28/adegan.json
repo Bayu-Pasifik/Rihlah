@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "heading": "Ismail",
+      "kicker": "1501 M",
+      "visual": {
+        "points": [
+          [
+            "Tabriz",
+            583,
+            139,
+            "l"
+          ],
+          [
+            "Qazvin",
+            620,
+            157,
+            "r"
+          ],
+          [
+            "Isfahan",
+            637,
+            193,
+            "b"
+          ]
+        ],
+        "routes": [
+          [
+            "Tabriz",
+            "Qazvin"
+          ],
+          [
+            "Qazvin",
+            "Isfahan"
+          ]
+        ]
+      },
+      "sources": [
+        "savory",
+        "lapidus"
+      ],
+      "text": "Ismail, pemimpin muda dari tarekat Safawiyah, merebut Tabriz dan menjadi syah. Ia menjadikan Syiah Dua Belas Imam sebagai mazhab negara, yang membentuk wajah Persia hingga kini."
+    },
+    {
+      "heading": "Chaldiran",
+      "kicker": "1514 M",
+      "visual": "uhud",
+      "sources": [
+        "savory",
+        "finkel"
+      ],
+      "text": "Persaingan dengan Utsmani memuncak di Chaldiran. Meriam dan senapan Utsmani mengalahkan pasukan berkuda Safawi. Perselisihan politik dan mazhab antara kedua negara berlangsung lama."
+    },
+    {
+      "heading": "Syah Abbas",
+      "kicker": "1588 sampai 1629 M",
+      "visual": "timbangan",
+      "sources": [
+        "savory"
+      ],
+      "text": "Syah Abbas membenahi tentara, merebut kembali wilayah, dan mendorong perdagangan, terutama sutra. Pemerintahannya kuat, tetapi ia juga keras, bahkan terhadap anggota keluarganya sendiri."
+    },
+    {
+      "heading": "Isfahan",
+      "kicker": "Separuh dunia",
+      "visual": "kubah",
+      "sources": [
+        "savory"
+      ],
+      "text": "Abbas memindahkan ibu kota ke Isfahan. Lapangan luas, masjid berkubah biru, jembatan, dan pasar membuat orang menyebutnya separuh dunia. Permadani dan lukisan miniatur pun berkembang."
+    },
+    {
+      "heading": "Keruntuhan",
+      "kicker": "1722 sampai 1736 M",
+      "visual": "batu",
+      "sources": [
+        "savory"
+      ],
+      "text": "Para penerus yang lemah membiarkan negara rapuh. Pada tahun seribu tujuh ratus dua puluh dua, pasukan Afghan merebut Isfahan. Beberapa belas tahun kemudian Nadir Syah mengakhiri dinasti Safawi."
+    }
+  ]
+}

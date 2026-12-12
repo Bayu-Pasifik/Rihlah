@@ -1,0 +1,82 @@
+{
+  "season": 6,
+  "order": 3,
+  "slug": "sulaiman",
+  "title": "Utsmani di masa Sulaiman",
+  "years": {
+    "from": 1512,
+    "to": 1600
+  },
+  "place": {
+    "name": "Kairo",
+    "x": 432,
+    "y": 220,
+    "side": "b"
+  },
+  "summary": "Penaklukan negeri Arab, masa Sulaiman Al-Qanuni, dan karya Mimar Sinan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Ke negeri Arab"
+    },
+    {
+      "t": 11,
+      "title": "Al-Qanuni"
+    },
+    {
+      "t": 25,
+      "title": "Di darat dan laut"
+    },
+    {
+      "t": 36,
+      "title": "Mimar Sinan"
+    },
+    {
+      "t": 48,
+      "title": "Banyak umat"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Selim yang Pertama mengalahkan Mamluk dan menguasai Syam serta Mesir. Penguasa Makkah mengakui kedaulatannya. Sultan Utsmani kini menjadi pelayan dua tanah suci."
+    },
+    {
+      "t": 11.7,
+      "sources": [
+        "finkel",
+        "lapidus"
+      ],
+      "text": "Di masa Sulaiman, wilayah mencapai Hungaria, Irak, dan Afrika Utara. Ia dijuluki Al-Qanuni, pembuat undang-undang, karena menata hukum negara agar selaras dengan syariat."
+    },
+    {
+      "t": 25.5,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Armada di bawah Khairuddin Barbarossa berpengaruh besar di Laut Tengah. Namun tidak semua berhasil: pengepungan Wina pada tahun seribu lima ratus dua puluh sembilan gagal."
+    },
+    {
+      "t": 36.6,
+      "sources": [
+        "finkel"
+      ],
+      "text": "Arsitek Mimar Sinan merancang ratusan bangunan, termasuk Masjid Suleymaniye di Istanbul dan Selimiye di Edirne. Kubah besar dan menara ramping menjadi ciri gaya Utsmani."
+    },
+    {
+      "t": 48.8,
+      "sources": [
+        "lapidus",
+        "finkel"
+      ],
+      "text": "Negara ini menaungi banyak bangsa dan agama. Komunitas Kristen dan Yahudi mengatur urusan keagamaannya sendiri. Orang Yahudi yang terusir dari Spanyol juga diterima di wilayah Utsmani."
+    }
+  ],
+  "draft": true,
+  "video": "video/e27.mp4",
+  "poster": "video/e27.webp",
+  "captions": "video/e27.id.vtt"
+}

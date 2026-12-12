@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "heading": "Perbatasan Anatolia",
+      "kicker": "Sekitar 1299 M",
+      "visual": "tenda",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Di barat laut Anatolia, seorang pemimpin bernama Osman menguasai wilayah kecil di perbatasan Romawi Timur. Dari namanya lahir sebutan Utsmani, atau Ottoman."
+    },
+    {
+      "heading": "Bursa",
+      "kicker": "1326 M",
+      "visual": {
+        "points": [
+          [
+            "Bursa",
+            411,
+            118,
+            "b"
+          ],
+          [
+            "Edirne",
+            385,
+            103,
+            "l"
+          ],
+          [
+            "Kosovo",
+            331,
+            93,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Bursa",
+            "Edirne"
+          ],
+          [
+            "Edirne",
+            "Kosovo"
+          ]
+        ]
+      },
+      "sources": [
+        "finkel"
+      ],
+      "text": "Di masa putranya, Orhan, kota Bursa direbut dan menjadi ibu kota. Tidak lama kemudian pasukan Utsmani menyeberang ke Eropa, dan Edirne menjadi pusat baru di Balkan."
+    },
+    {
+      "heading": "Janisari",
+      "kicker": "Abad ke-14",
+      "visual": "benteng",
+      "sources": [
+        "finkel",
+        "lapidus"
+      ],
+      "text": "Utsmani membentuk pasukan tetap bernama Janisari. Anggotanya direkrut dari anak-anak Kristen Balkan lewat pungutan paksa, lalu dididik sebagai muslim. Mereka menjadi tulang punggung tentara."
+    },
+    {
+      "heading": "Ankara",
+      "kicker": "1402 M",
+      "visual": "batu",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Sultan Bayezid yang Pertama dikalahkan Timur Lenk di dekat Ankara dan menjadi tawanan. Negara terpecah, dan putra-putranya berperang satu sama lain selama sekitar sepuluh tahun."
+    },
+    {
+      "heading": "Bangkit kembali",
+      "kicker": "1413 M",
+      "visual": "cahaya",
+      "sources": [
+        "finkel"
+      ],
+      "text": "Mehmed yang Pertama keluar sebagai pemenang dan menyatukan kembali wilayah. Penerusnya memperkuat negara, sehingga Utsmani siap menatap kota yang lama didambakan: Konstantinopel."
+    }
+  ]
+}
