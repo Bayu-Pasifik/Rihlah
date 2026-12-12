@@ -31,8 +31,7 @@ run(`ffmpeg -loglevel error -y -i ${raw} -c:v libx264 -crf 26 -preset slow -pix_
 run(`ffmpeg -loglevel error -y -ss 12 -i ${out} -frames:v 1 ${poster}`);
 
 // Subtitle diambil dari teks episode; waktunya dibagi per kalimat menurut panjang.
-const n = Number(id.slice(1));
-const file = `src/content/episodes/e0${n}.json`;
+const file = `src/content/episodes/${id}.json`;
 const episode = JSON.parse(readFileSync(file, 'utf8'));
 // awal layar penutup = akhir adegan terakhir
 const total = Number(readFileSync(`${dir}/index.html`, 'utf8').match(/id="(?:s6|penutup)" class="clip" data-start="([\d.]+)"/)[1]);

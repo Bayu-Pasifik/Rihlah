@@ -14,7 +14,7 @@ for (const file of readdirSync('src/content/episodes')) {
   if (!seasons.some((s) => s.id === e.season)) fail('musim tidak dikenal');
   if (slugs.has(e.slug)) fail('slug ganda');
   slugs.add(e.slug);
-  if (e.years.from > e.years.to) fail('rentang tahun terbalik');
+  if (e.years.to !== null && e.years.from > e.years.to) fail('rentang tahun terbalik');
   for (const p of e.paragraphs) {
     if (!p.sources?.length) fail(`paragraf tanpa sumber: ${p.text.slice(0, 40)}`);
     for (const s of p.sources ?? []) if (!sources[s]) fail(`sumber tidak dikenal: ${s}`);

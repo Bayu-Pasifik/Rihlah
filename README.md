@@ -27,7 +27,7 @@ npm run e2e        # perlu npm run preview berjalan
 
 ## Membuat video episode
 
-Episode 2 dan seterusnya bersumber dari `video/episodes/eNN/adegan.json`.
+Episode 2 sampai 38 bersumber dari `video/episodes/eNN/adegan.json`.
 
 ```bash
 node scripts/episode.mjs teks e02       # naskah, teks VO

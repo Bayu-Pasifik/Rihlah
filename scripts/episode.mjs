@@ -7,7 +7,7 @@ import { motif } from './motif.mjs';
 
 const [mode, id] = process.argv.slice(2);
 const dir = `video/episodes/${id}`;
-const dataFile = `src/content/episodes/e0${Number(id.slice(1))}.json`;
+const dataFile = `src/content/episodes/${id}.json`;
 const { scenes } = JSON.parse(readFileSync(`${dir}/adegan.json`, 'utf8'));
 const episode = JSON.parse(readFileSync(dataFile, 'utf8'));
 const sources = JSON.parse(readFileSync('src/content/sources.json', 'utf8'));
@@ -78,7 +78,8 @@ if (mode === 'teks') {
 ${sections}
       <section id="penutup" class="clip" data-start="${end}" data-duration="5" data-track-index="1">
         <div class="rujukan">
-          <h2>Rujukan</h2>
+          <h2>Rujukan untuk diperiksa</h2>
+          <div><em>Draf: naskah belum direview.</em></div>
           ${used.map((k) => `<div>${sources[k]}</div>`).join('\n          ')}
         </div>
       </section>

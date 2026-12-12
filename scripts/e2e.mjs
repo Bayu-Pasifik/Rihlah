@@ -1,7 +1,9 @@
 // Uji alur utama di Chrome. Pakai: npm run build && npm run preview, lalu npm run e2e.
 // BASE bisa diisi alamat lain, misalnya versi live.
+import { readFileSync, readdirSync } from 'node:fs';
 import * as pw from 'playwright-core';
 
+const slugs = readdirSync('src/content/episodes').map((f) => JSON.parse(readFileSync(`src/content/episodes/${f}`, 'utf8')).slug);
 const BASE = process.env.BASE ?? 'http://localhost:4173/Rihlah/';
 // BROWSER=firefox atau webkit untuk uji lintas browser.
 const engine = process.env.BROWSER ?? 'chromium';
@@ -64,7 +66,7 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
 
   await page.goto(`${BASE}#/linimasa`);
   await page.locator('select').selectOption('2');
-  check((await page.locator('.linimasa li').count()) === 0, `${label}: saring musim tanpa data`);
+  check((await page.locator('.linimasa li').count()) === 4, `${label}: saring musim 2`);
   await page.locator('select').selectOption('1');
   check((await page.locator('.linimasa li').count()) === 13, `${label}: saring musim 1`);
 
@@ -74,7 +76,7 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
   }
 
   // setiap episode punya video, subtitle, dan file yang bisa diputar
-  for (const slug of ['wahyu-pertama', 'ujian-di-makkah', 'hijrah-ke-madinah', 'badar-uhud-khandaq', 'hudaibiyah-sampai-haji-wada']) {
+  for (const slug of slugs) {
     await page.goto(`${BASE}#/episode/${slug}`);
     await page.locator('video').waitFor();
     const duration = await page.locator('video').evaluate((v) => new Promise((resolve) => {
@@ -85,6 +87,12 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
     const track = await page.locator('video track').count();
     const parts = await page.locator('.alinea').count();
     check(duration > 60 && track === 1 && parts === 5 && (await noOverflow()), `${label}: ${slug} (${Math.round(duration)} detik)`);
+  }
+
+  for (let season = 1; season <= 8; season++) {
+    await page.goto(`${BASE}#/musim/${season}`);
+    await page.locator('.kartu').first().waitFor();
+    check((await page.locator('.kartu a').count()) >= 4 && (await noOverflow()), `${label}: musim ${season} berisi episode`);
   }
 
   const fresh = await browser.newPage({ viewport });
