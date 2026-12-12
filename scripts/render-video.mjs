@@ -2,7 +2,7 @@
 // Tanpa --publish hasil hanya ada di video/episodes/<id>/renders (tidak masuk git).
 // Dengan --publish hasil disalin ke public/video dan data episode diperbarui.
 import { execSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 
 const [id = 'e01', flag] = process.argv.slice(2);
 const dir = `video/episodes/${id}`;
@@ -16,6 +16,9 @@ for (const [from, to] of [
   ['node_modules/@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2', 'source-sans.woff2'],
   ['public/peta-daratan.svg', 'peta-daratan.svg'],
 ]) copyFileSync(from, `${dir}/assets/${to}`);
+for (const file of readdirSync(`${dir}/vo`).filter((f) => f.endsWith('.mp3'))) {
+  copyFileSync(`${dir}/vo/${file}`, `${dir}/assets/vo-${file}`);
+}
 
 const raw = `${dir}/renders/${id}-mentah.mp4`;
 const out = `${dir}/renders/${id}.mp4`;
@@ -31,7 +34,8 @@ run(`ffmpeg -loglevel error -y -ss 12 -i ${out} -frames:v 1 ${poster}`);
 const n = Number(id.slice(1));
 const file = `src/content/episodes/e0${n}.json`;
 const episode = JSON.parse(readFileSync(file, 'utf8'));
-const total = Number(readFileSync(`${dir}/index.html`, 'utf8').match(/data-start="(\d+)" data-duration="5" data-track-index/)?.[1] ?? 85);
+// awal layar penutup = akhir adegan terakhir
+const total = Number(readFileSync(`${dir}/index.html`, 'utf8').match(/id="s6" class="clip" data-start="([\d.]+)"/)[1]);
 const clock = (s) => new Date(s * 1000).toISOString().slice(11, 23);
 let cues = 'WEBVTT\n';
 episode.paragraphs.forEach((p, i) => {

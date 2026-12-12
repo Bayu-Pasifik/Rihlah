@@ -3,25 +3,86 @@
   "order": 1,
   "slug": "makkah-sebelum-risalah",
   "title": "Makkah sebelum risalah",
-  "years": { "from": 570, "to": 610 },
-  "place": { "name": "Makkah", "x": 518, "y": 306, "side": "l" },
+  "years": {
+    "from": 570,
+    "to": 610
+  },
+  "place": {
+    "name": "Makkah",
+    "x": 518,
+    "y": 306,
+    "side": "l"
+  },
   "summary": "Lembah tandus, Ka’bah, kafilah Quraisy, dan masa muda Nabi.",
   "draft": true,
-  "video": null,
-  "poster": null,
-  "captions": null,
+  "video": "video/e01.mp4",
+  "poster": "video/e01.webp",
+  "captions": "video/e01.id.vtt",
   "chapters": [
-    { "t": 0, "title": "Lembah tanpa sungai" },
-    { "t": 17, "title": "Rumah yang dimuliakan" },
-    { "t": 32, "title": "Kafilah Quraisy" },
-    { "t": 49, "title": "Tahun Gajah" },
-    { "t": 67, "title": "Al-Amin" }
+    {
+      "t": 0,
+      "title": "Lembah tanpa sungai"
+    },
+    {
+      "t": 18,
+      "title": "Rumah yang dimuliakan"
+    },
+    {
+      "t": 32,
+      "title": "Kafilah Quraisy"
+    },
+    {
+      "t": 47,
+      "title": "Tahun Gajah"
+    },
+    {
+      "t": 67,
+      "title": "Al-Amin"
+    }
   ],
   "paragraphs": [
-    { "t": 0, "sources": ["quran", "bukhari"], "text": "Jauh sebelum menjadi kota, Makkah hanyalah lembah berbatu di tengah gurun. Tidak ada sungai, hampir tidak ada tanaman. Di sinilah, menurut Al-Qur’an, Nabi Ibrahim menempatkan sebagian keturunannya. Air zamzam memancar, dan orang mulai menetap." },
-    { "t": 17, "sources": ["quran", "hisyam", "mubarakfuri"], "text": "Ibrahim dan putranya, Ismail, meninggikan fondasi Ka’bah. Berabad kemudian, penyembahan berhala menyebar di Jazirah Arab, dan patung-patung memenuhi sekeliling rumah itu. Namun orang Arab tetap datang berhaji." },
-    { "t": 32, "sources": ["quran", "hisyam", "mubarakfuri"], "text": "Kaum Quraisy, dipersatukan oleh Qushay bin Kilab, mengurus Ka’bah dan berdagang jauh. Musim dingin ke Yaman, musim panas ke Syam. Makkah menjadi persimpangan yang ramai, sekaligus tempat jurang antara yang kaya dan yang lemah." },
-    { "t": 49, "sources": ["quran", "hisyam", "mubarakfuri"], "text": "Sekitar tahun 570, pasukan bergajah pimpinan Abrahah datang hendak meruntuhkan Ka’bah, dan mereka gagal. Pada tahun itu pula, menurut pendapat yang masyhur, Nabi Muhammad ﷺ lahir. Ayahnya telah wafat, dan ibunya menyusul ketika beliau berusia sekitar enam tahun." },
-    { "t": 67, "sources": ["hisyam", "mubarakfuri"], "text": "Diasuh kakeknya, lalu pamannya, Abu Thalib, beliau menggembala dan berdagang. Kejujurannya membuat orang menyebutnya Al-Amin, yang tepercaya. Ketika kabilah berselisih soal peletakan Hajar Aswad, beliau menyelesaikannya dengan selembar kain yang diangkat bersama. Kelak, di Gua Hira, sebuah peristiwa akan mengubah sejarah." }
+    {
+      "t": 0,
+      "sources": [
+        "quran",
+        "bukhari"
+      ],
+      "text": "Jauh sebelum menjadi kota, Makkah hanyalah lembah berbatu di tengah gurun. Tidak ada sungai, hampir tidak ada tanaman. Di sinilah, menurut Al-Qur’an, Nabi Ibrahim menempatkan sebagian keturunannya. Air zamzam memancar, dan orang mulai menetap."
+    },
+    {
+      "t": 18,
+      "sources": [
+        "quran",
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Ibrahim dan putranya, Ismail, meninggikan fondasi Ka’bah. Berabad kemudian, penyembahan berhala menyebar di Jazirah Arab, dan patung-patung memenuhi sekeliling rumah itu. Namun orang Arab tetap datang berhaji."
+    },
+    {
+      "t": 32.5,
+      "sources": [
+        "quran",
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Kaum Quraisy, dipersatukan oleh Qushay bin Kilab, mengurus Ka’bah dan berdagang jauh. Musim dingin ke Yaman, musim panas ke Syam. Makkah menjadi persimpangan yang ramai, sekaligus tempat jurang antara yang kaya dan yang lemah."
+    },
+    {
+      "t": 47,
+      "sources": [
+        "quran",
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Sekitar tahun 570, pasukan bergajah pimpinan Abrahah datang hendak meruntuhkan Ka’bah, dan mereka gagal. Pada tahun itu pula, menurut pendapat yang masyhur, Nabi Muhammad ﷺ lahir. Ayahnya telah wafat, dan ibunya menyusul ketika beliau berusia sekitar enam tahun."
+    },
+    {
+      "t": 67,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Diasuh kakeknya, lalu pamannya, Abu Thalib, beliau menggembala dan berdagang. Kejujurannya membuat orang menyebutnya Al-Amin, yang tepercaya. Ketika kabilah berselisih soal peletakan Hajar Aswad, beliau menyelesaikannya dengan selembar kain yang diangkat bersama. Kelak, di Gua Hira, sebuah peristiwa akan mengubah sejarah."
+    }
   ]
 }

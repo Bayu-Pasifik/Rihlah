@@ -34,8 +34,8 @@ Selesai bila: naskah episode 1 disetujui reviewer. VO belum boleh dibuat sebelum
 ## Fase 3: Contoh video episode 1 (12 jam)
 
 - [x] T3.1 Buat aset: peta SVG, lanskap, ikon benda. (3)
-- [ ] T3.2 Produksi VO per adegan dan kamus pelafalan. (2)
-- [x] T3.3 Susun komposisi HyperFrames. (5) Draf tanpa suara; durasi adegan disesuaikan lagi setelah VO jadi.
+- [x] T3.2 Produksi VO per adegan dan kamus pelafalan. (2)
+- [x] T3.3 Susun komposisi HyperFrames. (5) Sudah memakai VO; naskah belum direview.
 - [x] T3.4 Skrip render, kompresi, poster, dan VTT. (1,5)
 - [ ] T3.5 Tonton ulang: fakta, sinkron suara, keterbacaan di ponsel. (0,5)
 

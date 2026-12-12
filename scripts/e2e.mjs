@@ -40,6 +40,11 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
   check((await page.locator('.alinea').count()) === 5, `${label}: lima adegan teks`);
   check(await page.locator('.peringatan').isVisible(), `${label}: tanda draf tampil`);
   check(await noOverflow(), `${label}: episode tidak meluber`);
+  check((await page.locator('video track[kind=captions]').count()) === 1, `${label}: video dan subtitle terpasang`);
+  await page.getByRole('button', { name: /Tahun Gajah/ }).click();
+  check(await until(() => document.querySelector('video').currentTime > 46), `${label}: lompat ke bab`);
+  check(await until(() => document.querySelector('.alinea.aktif h3')?.innerText === 'Tahun Gajah'), `${label}: transkrip mengikuti`);
+  await page.locator('video').evaluate((v) => v.pause());
 
   await page.goBack();
   check(await shows('Kisah sejarah'), `${label}: tombol kembali`);

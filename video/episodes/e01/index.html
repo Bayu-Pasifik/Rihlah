@@ -22,9 +22,9 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="e01" data-start="0" data-duration="90" data-width="1280" data-height="720">
+    <div id="root" data-composition-id="e01" data-start="0" data-duration="94" data-width="1280" data-height="720">
       <!-- Adegan 1: lembah -->
-      <section id="s1" class="clip" data-start="0" data-duration="17" data-track-index="1">
+      <section id="s1" class="clip" data-start="0" data-duration="18" data-track-index="1">
         <svg viewBox="0 0 1280 720">
           <circle class="matahari" cx="960" cy="300" r="74" fill="#d2a24c" />
           <path class="gunung-jauh" d="M0 470 L170 340 L300 430 L470 290 L640 450 L820 350 L1000 470 L1150 370 L1280 440 V720 H0Z" fill="#223553" />
@@ -40,7 +40,7 @@
       </section>
 
       <!-- Adegan 2: Ka'bah -->
-      <section id="s2" class="clip" data-start="17" data-duration="15" data-track-index="1">
+      <section id="s2" class="clip" data-start="18" data-duration="14.5" data-track-index="1">
         <svg viewBox="0 0 1280 720">
           <path d="M0 600 C300 560 900 570 1280 600 V720 H0Z" fill="#2c3f5c" />
           <g class="kabah">
@@ -59,7 +59,7 @@
       </section>
 
       <!-- Adegan 3: rute dagang -->
-      <section id="s3" class="clip" data-start="32" data-duration="17" data-track-index="1">
+      <section id="s3" class="clip" data-start="32.5" data-duration="14.5" data-track-index="1">
         <svg viewBox="380 120 480 270">
           <image href="assets/peta-daratan.svg" x="0" y="0" width="1520" height="640" />
           <g style="font: 600 9px 'Source Sans'; fill: #ede3cc">
@@ -76,7 +76,7 @@
       </section>
 
       <!-- Adegan 4: Tahun Gajah -->
-      <section id="s4" class="clip" data-start="49" data-duration="18" data-track-index="1">
+      <section id="s4" class="clip" data-start="47" data-duration="20" data-track-index="1">
         <svg viewBox="0 0 1280 720">
           <path d="M0 590 C300 540 900 610 1280 570 V720 H0Z" fill="#4a4436" />
           <g class="gajah" fill="#6b7a99">
@@ -91,7 +91,7 @@
       </section>
 
       <!-- Adegan 5: Al-Amin -->
-      <section id="s5" class="clip" data-start="67" data-duration="18" data-track-index="1">
+      <section id="s5" class="clip" data-start="67" data-duration="22" data-track-index="1">
         <svg viewBox="0 0 1280 720">
           <g class="kain">
             <path d="M640 290 L900 440 L640 590 L380 440Z" fill="#ede3cc" />
@@ -106,7 +106,7 @@
       </section>
 
       <!-- Penutup -->
-      <section id="s6" class="clip" data-start="85" data-duration="5" data-track-index="1">
+      <section id="s6" class="clip" data-start="89" data-duration="5" data-track-index="1">
         <div class="rujukan">
           <h2>Rujukan</h2>
           <div>Al-Qur’an: Ibrahim 37, Al-Baqarah 127, Al-Fil, Quraisy</div>
@@ -115,38 +115,48 @@
           <div>Shahih al-Bukhari, Kitab Ahaditsul Anbiya</div>
         </div>
       </section>
+
+      <!-- narasi -->
+      <audio id="vo1" data-start="0.4" data-duration="16.8" data-track-index="2" data-volume="1" src="assets/vo-s1.mp3"></audio>
+      <audio id="vo2" data-start="18.4" data-duration="13.44" data-track-index="2" data-volume="1" src="assets/vo-s2.mp3"></audio>
+      <audio id="vo3" data-start="32.9" data-duration="13.6" data-track-index="2" data-volume="1" src="assets/vo-s3.mp3"></audio>
+      <audio id="vo4" data-start="47.4" data-duration="18.88" data-track-index="2" data-volume="1" src="assets/vo-s4.mp3"></audio>
+      <audio id="vo5" data-start="67.4" data-duration="20.64" data-track-index="2" data-volume="1" src="assets/vo-s5.mp3"></audio>
     </div>
 
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
 
+      // awal tiap adegan (detik); mengikuti panjang narasi
+      const [S1, S2, S3, S4, S5, AKHIR] = [0, 18, 32.5, 47, 67, 89];
+
       // judul tiap adegan
-      [['#s1', 0], ['#s2', 17], ['#s3', 32], ['#s4', 49], ['#s5', 67]].forEach(([id, at]) => {
+      [['#s1', S1], ['#s2', S2], ['#s3', S3], ['#s4', S4], ['#s5', S5]].forEach(([id, at]) => {
         tl.fromTo(`${id} .judul`, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, at + 0.3);
       });
 
-      tl.fromTo('#s1 .matahari', { y: 190 }, { y: 0, duration: 16, ease: 'none' }, 0)
-        .fromTo('#s1 .gunung-jauh', { x: -20 }, { x: 0, duration: 17, ease: 'none' }, 0)
-        .fromTo('#s1 .zamzam', { opacity: 0 }, { opacity: 1, duration: 1 }, 10)
-        .fromTo('#s1 .riak', { scale: 0.3, opacity: 0, transformOrigin: '50% 50%' }, { scale: 1, opacity: 1, duration: 2, stagger: 0.8 }, 10.5)
+      tl.fromTo('#s1 .matahari', { y: 190 }, { y: 0, duration: 17, ease: 'none' }, S1)
+        .fromTo('#s1 .gunung-jauh', { x: -20 }, { x: 0, duration: 18, ease: 'none' }, S1)
+        .fromTo('#s1 .zamzam', { opacity: 0 }, { opacity: 1, duration: 1 }, S1 + 13)
+        .fromTo('#s1 .riak', { scale: 0.3, opacity: 0, transformOrigin: '50% 50%' }, { scale: 1, opacity: 1, duration: 1.6, stagger: 0.6 }, S1 + 13.5)
 
-        .fromTo('#s2 .kabah', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 2, ease: 'power2.out' }, 17.5)
-        .fromTo('#s2 .berhala path', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, stagger: 0.6 }, 24)
+        .fromTo('#s2 .kabah', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 1.8, ease: 'power2.out' }, S2 + 0.5)
+        .fromTo('#s2 .berhala path', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, stagger: 0.5 }, S2 + 5)
 
-        .fromTo('#s3 .t-utara', { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 4, ease: 'power1.inOut' }, 39)
-        .fromTo('#s3 .syam', { opacity: 0 }, { opacity: 1, duration: 0.6 }, 42.4)
-        .fromTo('#s3 .t-selatan', { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 3, ease: 'power1.inOut' }, 36)
-        .fromTo('#s3 .yaman', { opacity: 0 }, { opacity: 1, duration: 0.6 }, 38.6)
+        .fromTo('#s3 .t-selatan', { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 2, ease: 'power1.inOut' }, S3 + 4.5)
+        .fromTo('#s3 .yaman', { opacity: 0 }, { opacity: 1, duration: 0.6 }, S3 + 6.2)
+        .fromTo('#s3 .t-utara', { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 2.5, ease: 'power1.inOut' }, S3 + 6.5)
+        .fromTo('#s3 .syam', { opacity: 0 }, { opacity: 1, duration: 0.6 }, S3 + 8.6)
 
-        .fromTo('#s4 .gajah', { x: -520 }, { x: 180, duration: 7, ease: 'power1.out' }, 49.5)
-        .to('#s4 .gajah', { x: -520, duration: 4, ease: 'power1.in' }, 58)
+        .fromTo('#s4 .gajah', { x: -520 }, { x: 180, duration: 5.5, ease: 'power1.out' }, S4 + 0.5)
+        .to('#s4 .gajah', { x: -520, duration: 3.5, ease: 'power1.in' }, S4 + 6.5)
 
-        .fromTo('#s5 .kain', { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 1.5 }, 68)
-        .fromTo('#s5 .sudut circle', { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.3 }, 73)
-        .to('#s5 .kain, #s5 .sudut', { y: -60, duration: 3, ease: 'power1.inOut' }, 76)
+        .fromTo('#s5 .kain', { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 1.5 }, S5 + 8)
+        .fromTo('#s5 .sudut circle', { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.3 }, S5 + 11)
+        .to('#s5 .kain, #s5 .sudut', { y: -60, duration: 3, ease: 'power1.inOut' }, S5 + 13)
 
-        .fromTo('#s6 .rujukan', { opacity: 0 }, { opacity: 1, duration: 0.8 }, 85.1);
+        .fromTo('#s6 .rujukan', { opacity: 0 }, { opacity: 1, duration: 0.8 }, AKHIR + 0.1);
 
       window.__timelines.e01 = tl;
     </script>

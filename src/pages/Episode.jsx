@@ -39,7 +39,7 @@ function View({ episode }) {
       <p className="meta">{yearRange(episode.years)}</p>
       {episode.draft && (
         <p className="peringatan" role="note">
-          Naskah masih draf dan belum direview ahli sirah. Jangan jadikan rujukan sebelum review selesai.
+          Naskah masih draf, belum direview ahli sirah, dan narasinya memakai suara AI. Jangan jadikan rujukan sebelum review selesai.
         </p>
       )}
       <Player ref={video} episode={episode} onTime={setTime} onEnded={() => markWatched(episode.slug)} />

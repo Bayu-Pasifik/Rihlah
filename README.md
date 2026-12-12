@@ -44,6 +44,7 @@ Dokumen rencana: [PRD](PRD.md), [DESIGN](DESIGN.md), [TASKS](TASKS.md).
 | Bentuk daratan peta | [Natural Earth](https://www.naturalearthdata.com/) lewat `world-atlas` | Domain publik (data), ISC (paket) |
 | Fraunces, Source Sans 3, Amiri | Fontsource | SIL Open Font License 1.1 |
 | GSAP | gsap.com | Lisensi standar GSAP |
+| Suara narator | [VoxCPM2](https://github.com/OpenBMB/VoxCPM) (suara AI, dibuat lokal) | Apache-2.0 |
 
 Posisi titik di peta bersifat ilustratif; titik yang berdekatan digeser agar terbaca.
 

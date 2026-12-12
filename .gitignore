@@ -9,3 +9,4 @@ video/**/.hyperframes
 *.png
 !public/**/*.png
 video/**/assets
+video/**/vo/*.flac
