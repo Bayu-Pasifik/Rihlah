@@ -1,0 +1,83 @@
+{
+  "season": 7,
+  "order": 2,
+  "slug": "walisongo-demak",
+  "title": "Walisongo dan Demak",
+  "years": {
+    "from": 1400,
+    "to": 1600
+  },
+  "place": {
+    "name": "Demak",
+    "x": 1226,
+    "y": 589,
+    "side": "b"
+  },
+  "summary": "Dakwah di Jawa lewat pendidikan dan budaya, serta kesultanan Demak.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Pesisir Jawa"
+    },
+    {
+      "t": 13,
+      "title": "Sembilan wali"
+    },
+    {
+      "t": 26,
+      "title": "Dakwah dan budaya"
+    },
+    {
+      "t": 38,
+      "title": "Masjid Demak"
+    },
+    {
+      "t": 51,
+      "title": "Sesudah Demak"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "ricklefs",
+        "azra"
+      ],
+      "text": "Di pelabuhan utara Jawa, masyarakat muslim tumbuh ketika kekuasaan Majapahit melemah. Bahkan sebelumnya, nisan di Jawa Timur menunjukkan sudah ada muslim di sekitar ibu kota kerajaan."
+    },
+    {
+      "t": 13.3,
+      "sources": [
+        "ricklefs",
+        "sunyoto"
+      ],
+      "text": "Tradisi mengenang sembilan wali, antara lain Sunan Ampel, Sunan Giri, dan Sunan Kalijaga. Sebagian rincian hidup mereka berasal dari babad yang ditulis belakangan, sehingga perlu dibaca hati-hati."
+    },
+    {
+      "t": 26.8,
+      "sources": [
+        "sunyoto",
+        "ricklefs"
+      ],
+      "text": "Para pendakwah mendirikan pesantren dan memanfaatkan tembang, seni, serta adat setempat untuk menyampaikan ajaran. Cara yang akrab ini membantu Islam diterima secara luas."
+    },
+    {
+      "t": 38.7,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Kesultanan Demak, dipimpin Raden Patah, menjadi kekuatan penting di Jawa. Masjid Agungnya beratap tumpang bersusun, memadukan fungsi Islam dengan bentuk bangunan Nusantara."
+    },
+    {
+      "t": 51.1,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Pengaruh Demak meluas, lalu memudar karena perebutan takhta. Muncul Banten, Cirebon, Pajang, dan Mataram. Sultan Agung dari Mataram kemudian menyelaraskan kalender Jawa dengan penanggalan Hijriah."
+    }
+  ],
+  "draft": true,
+  "video": "video/e31.mp4",
+  "poster": "video/e31.webp",
+  "captions": "video/e31.id.vtt"
+}

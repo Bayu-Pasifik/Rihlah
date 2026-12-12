@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Pesisir Jawa",
+      "kicker": "Abad ke-15",
+      "visual": {
+        "points": [
+          [
+            "Gresik",
+            1247,
+            592,
+            "r"
+          ],
+          [
+            "Demak",
+            1226,
+            589,
+            "b"
+          ],
+          [
+            "Cirebon",
+            1205,
+            587,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Gresik",
+            "Demak"
+          ],
+          [
+            "Demak",
+            "Cirebon"
+          ]
+        ]
+      },
+      "sources": [
+        "ricklefs",
+        "azra"
+      ],
+      "text": "Di pelabuhan utara Jawa, masyarakat muslim tumbuh ketika kekuasaan Majapahit melemah. Bahkan sebelumnya, nisan di Jawa Timur menunjukkan sudah ada muslim di sekitar ibu kota kerajaan."
+    },
+    {
+      "heading": "Sembilan wali",
+      "kicker": "Walisongo",
+      "visual": "lentera",
+      "sources": [
+        "ricklefs",
+        "sunyoto"
+      ],
+      "text": "Tradisi mengenang sembilan wali, antara lain Sunan Ampel, Sunan Giri, dan Sunan Kalijaga. Sebagian rincian hidup mereka berasal dari babad yang ditulis belakangan, sehingga perlu dibaca hati-hati."
+    },
+    {
+      "heading": "Dakwah dan budaya",
+      "kicker": "Gamelan, wayang, tembang",
+      "visual": "rumah",
+      "sources": [
+        "sunyoto",
+        "ricklefs"
+      ],
+      "text": "Para pendakwah mendirikan pesantren dan memanfaatkan tembang, seni, serta adat setempat untuk menyampaikan ajaran. Cara yang akrab ini membantu Islam diterima secara luas."
+    },
+    {
+      "heading": "Masjid Demak",
+      "kicker": "Sekitar akhir abad ke-15",
+      "visual": "masjid",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Kesultanan Demak, dipimpin Raden Patah, menjadi kekuatan penting di Jawa. Masjid Agungnya beratap tumpang bersusun, memadukan fungsi Islam dengan bentuk bangunan Nusantara."
+    },
+    {
+      "heading": "Sesudah Demak",
+      "kicker": "Banten, Cirebon, Mataram",
+      "visual": "benteng",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Pengaruh Demak meluas, lalu memudar karena perebutan takhta. Muncul Banten, Cirebon, Pajang, dan Mataram. Sultan Agung dari Mataram kemudian menyelaraskan kalender Jawa dengan penanggalan Hijriah."
+    }
+  ]
+}

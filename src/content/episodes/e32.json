@@ -1,0 +1,80 @@
+{
+  "season": 7,
+  "order": 3,
+  "slug": "kesultanan-nusantara",
+  "title": "Kesultanan dari Aceh ke Ternate",
+  "years": {
+    "from": 1500,
+    "to": 1700
+  },
+  "place": {
+    "name": "Makassar",
+    "x": 1314,
+    "y": 571,
+    "side": "r"
+  },
+  "summary": "Aceh, Ternate, Gowa-Tallo, jaringan ulama, dan persaingan dagang.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Aceh"
+    },
+    {
+      "t": 13,
+      "title": "Jaringan ulama"
+    },
+    {
+      "t": 26,
+      "title": "Ternate dan Tidore"
+    },
+    {
+      "t": 38,
+      "title": "Gowa-Tallo"
+    },
+    {
+      "t": 49,
+      "title": "Berhadapan dengan VOC"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Setelah Malaka jatuh, Aceh tumbuh sebagai kekuatan besar. Pada awal abad ketujuh belas, di bawah Sultan Iskandar Muda, Aceh menguasai banyak pelabuhan dan menjadi pusat keilmuan."
+    },
+    {
+      "t": 13,
+      "sources": [
+        "azra"
+      ],
+      "text": "Ulama Nusantara belajar di tanah suci dan pulang membawa ilmu. Abdurrauf as-Singkili menulis tafsir lengkap berbahasa Melayu, dan Yusuf al-Makassari dikenal sebagai ulama sekaligus pejuang."
+    },
+    {
+      "t": 26.5,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Di Maluku, cengkih membuat Ternate dan Tidore ramai didatangi. Sultan Baabullah berhasil mengusir Portugis dari Ternate pada tahun seribu lima ratus tujuh puluh lima."
+    },
+    {
+      "t": 38.2,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Penguasa Gowa dan Tallo memeluk Islam pada awal abad ketujuh belas. Makassar menjadi pelabuhan terbuka, tempat pedagang berbagai bangsa berdagang tanpa monopoli."
+    },
+    {
+      "t": 49.6,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Kongsi dagang Belanda, VOC, memaksakan monopoli. Sultan Hasanuddin melawan dengan gigih, tetapi akhirnya harus menyepakati Perjanjian Bungaya pada tahun seribu enam ratus enam puluh tujuh."
+    }
+  ],
+  "draft": true,
+  "video": "video/e32.mp4",
+  "poster": "video/e32.webp",
+  "captions": "video/e32.id.vtt"
+}

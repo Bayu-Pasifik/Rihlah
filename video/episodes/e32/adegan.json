@@ -1,0 +1,80 @@
+{
+  "scenes": [
+    {
+      "heading": "Aceh",
+      "kicker": "Masa Iskandar Muda",
+      "visual": {
+        "points": [
+          [
+            "Aceh",
+            1073,
+            465,
+            "b"
+          ],
+          [
+            "Makassar",
+            1314,
+            571,
+            "b"
+          ],
+          [
+            "Ternate",
+            1394,
+            512,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Aceh",
+            "Makassar"
+          ],
+          [
+            "Makassar",
+            "Ternate"
+          ]
+        ]
+      },
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Setelah Malaka jatuh, Aceh tumbuh sebagai kekuatan besar. Pada awal abad ketujuh belas, di bawah Sultan Iskandar Muda, Aceh menguasai banyak pelabuhan dan menjadi pusat keilmuan."
+    },
+    {
+      "heading": "Jaringan ulama",
+      "kicker": "Makkah dan Madinah",
+      "visual": "buku",
+      "sources": [
+        "azra"
+      ],
+      "text": "Ulama Nusantara belajar di tanah suci dan pulang membawa ilmu. Abdurrauf as-Singkili menulis tafsir lengkap berbahasa Melayu, dan Yusuf al-Makassari dikenal sebagai ulama sekaligus pejuang."
+    },
+    {
+      "heading": "Ternate dan Tidore",
+      "kicker": "Kepulauan rempah",
+      "visual": "rempah",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Di Maluku, cengkih membuat Ternate dan Tidore ramai didatangi. Sultan Baabullah berhasil mengusir Portugis dari Ternate pada tahun seribu lima ratus tujuh puluh lima."
+    },
+    {
+      "heading": "Gowa-Tallo",
+      "kicker": "Sulawesi Selatan",
+      "visual": "kapal",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Penguasa Gowa dan Tallo memeluk Islam pada awal abad ketujuh belas. Makassar menjadi pelabuhan terbuka, tempat pedagang berbagai bangsa berdagang tanpa monopoli."
+    },
+    {
+      "heading": "Berhadapan dengan VOC",
+      "kicker": "Bungaya 1667",
+      "visual": "uhud",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Kongsi dagang Belanda, VOC, memaksakan monopoli. Sultan Hasanuddin melawan dengan gigih, tetapi akhirnya harus menyepakati Perjanjian Bungaya pada tahun seribu enam ratus enam puluh tujuh."
+    }
+  ]
+}

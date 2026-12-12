@@ -1,0 +1,80 @@
+{
+  "season": 7,
+  "order": 4,
+  "slug": "perlawanan-dan-kebangkitan",
+  "title": "Perlawanan dan kebangkitan",
+  "years": {
+    "from": 1803,
+    "to": 1945
+  },
+  "place": {
+    "name": "Jakarta",
+    "x": 1188,
+    "y": 582,
+    "side": "l"
+  },
+  "summary": "Perang melawan penjajah, organisasi Islam, dan menuju kemerdekaan.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Padri dan Diponegoro"
+    },
+    {
+      "t": 13,
+      "title": "Perang Aceh"
+    },
+    {
+      "t": 27,
+      "title": "Berorganisasi"
+    },
+    {
+      "t": 39,
+      "title": "Merumuskan negara"
+    },
+    {
+      "t": 52,
+      "title": "Resolusi Jihad"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Di Minangkabau, gerakan Padri berawal dari pembaruan agama, lalu berhadapan dengan Belanda. Di Jawa, Pangeran Diponegoro memimpin perang besar dari tahun seribu delapan ratus dua puluh lima."
+    },
+    {
+      "t": 13.8,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Aceh melawan penyerbuan Belanda selama puluhan tahun. Ulama seperti Teungku Cik di Tiro dan pemimpin seperti Cut Nyak Dhien menggerakkan perlawanan. Korban di pihak rakyat sangat besar."
+    },
+    {
+      "t": 27,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Perjuangan mengambil bentuk baru. Sarekat Islam menghimpun massa, Muhammadiyah yang didirikan Ahmad Dahlan membangun sekolah, dan Nahdlatul Ulama di bawah Hasyim Asy’ari menyatukan para kiai."
+    },
+    {
+      "t": 39.7,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Menjelang merdeka, tokoh Islam dan kebangsaan berunding tentang dasar negara. Demi persatuan, tujuh kata tentang syariat dalam Piagam Jakarta dihapus sebelum undang-undang dasar disahkan."
+    },
+    {
+      "t": 52.5,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Setelah proklamasi, Nahdlatul Ulama menyerukan bahwa mempertahankan kemerdekaan adalah kewajiban. Seruan itu membakar semangat di Surabaya, menjelang pertempuran besar pada bulan November."
+    }
+  ],
+  "draft": true,
+  "video": "video/e33.mp4",
+  "poster": "video/e33.webp",
+  "captions": "video/e33.id.vtt"
+}

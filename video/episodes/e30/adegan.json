@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "heading": "Lewat lautan",
+      "kicker": "Jalur dagang",
+      "visual": {
+        "points": [
+          [
+            "Gujarat",
+            845,
+            300,
+            "l"
+          ],
+          [
+            "Pasai",
+            1091,
+            469,
+            "r"
+          ],
+          [
+            "Malaka",
+            1142,
+            498,
+            "b"
+          ]
+        ],
+        "routes": [
+          [
+            "Gujarat",
+            "Pasai"
+          ],
+          [
+            "Pasai",
+            "Malaka"
+          ]
+        ]
+      },
+      "sources": [
+        "ricklefs",
+        "azra"
+      ],
+      "text": "Nusantara berada di jalur dagang antara Arab, India, dan Tiongkok. Pedagang muslim sudah singgah berabad-abad sebelum muncul kerajaan Islam. Sebagian menetap dan berkeluarga di kota pelabuhan."
+    },
+    {
+      "heading": "Dari mana?",
+      "kicker": "Beberapa teori",
+      "visual": "surat",
+      "sources": [
+        "azra",
+        "ricklefs"
+      ],
+      "text": "Ada teori yang menekankan Gujarat, ada yang menunjuk Arab, Persia, Bengal, atau Tiongkok. Banyak sejarawan menilai prosesnya berlapis, lewat lebih dari satu jalur dan waktu."
+    },
+    {
+      "heading": "Samudera Pasai",
+      "kicker": "Akhir abad ke-13",
+      "visual": "benteng",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Di pesisir utara Sumatra berdiri Samudera Pasai. Nisan Sultan Malik ash-Shalih, bertanggal tahun seribu dua ratus sembilan puluh tujuh, menjadi salah satu bukti tertua kerajaan Islam di sini."
+    },
+    {
+      "heading": "Ibnu Battuta",
+      "kicker": "1345 M",
+      "visual": "kapal",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Pengelana Maroko, Ibnu Battuta, singgah di Samudera dalam perjalanannya. Ia menggambarkan sultan yang gemar berdiskusi dengan ahli agama dan bermazhab Syafi’i, mazhab yang hingga kini dominan."
+    },
+    {
+      "heading": "Malaka",
+      "kicker": "Abad ke-15",
+      "visual": "rempah",
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Malaka tumbuh menjadi pelabuhan besar setelah penguasanya memeluk Islam. Dari sana agama, bahasa Melayu, dan aksara Jawi menyebar. Pada tahun seribu lima ratus sebelas, Portugis merebutnya."
+    }
+  ]
+}

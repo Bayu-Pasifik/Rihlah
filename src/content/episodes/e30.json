@@ -1,0 +1,82 @@
+{
+  "season": 7,
+  "order": 1,
+  "slug": "islam-datang-ke-nusantara",
+  "title": "Islam datang ke Nusantara",
+  "years": {
+    "from": 1200,
+    "to": 1511
+  },
+  "place": {
+    "name": "Pasai",
+    "x": 1091,
+    "y": 469,
+    "side": "r"
+  },
+  "summary": "Jalur dagang, beberapa teori kedatangan, Samudera Pasai, dan Malaka.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Lewat lautan"
+    },
+    {
+      "t": 13,
+      "title": "Dari mana?"
+    },
+    {
+      "t": 26,
+      "title": "Samudera Pasai"
+    },
+    {
+      "t": 39,
+      "title": "Ibnu Battuta"
+    },
+    {
+      "t": 52,
+      "title": "Malaka"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "ricklefs",
+        "azra"
+      ],
+      "text": "Nusantara berada di jalur dagang antara Arab, India, dan Tiongkok. Pedagang muslim sudah singgah berabad-abad sebelum muncul kerajaan Islam. Sebagian menetap dan berkeluarga di kota pelabuhan."
+    },
+    {
+      "t": 13.5,
+      "sources": [
+        "azra",
+        "ricklefs"
+      ],
+      "text": "Ada teori yang menekankan Gujarat, ada yang menunjuk Arab, Persia, Bengal, atau Tiongkok. Banyak sejarawan menilai prosesnya berlapis, lewat lebih dari satu jalur dan waktu."
+    },
+    {
+      "t": 26.3,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Di pesisir utara Sumatra berdiri Samudera Pasai. Nisan Sultan Malik ash-Shalih, bertanggal tahun seribu dua ratus sembilan puluh tujuh, menjadi salah satu bukti tertua kerajaan Islam di sini."
+    },
+    {
+      "t": 39.1,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Pengelana Maroko, Ibnu Battuta, singgah di Samudera dalam perjalanannya. Ia menggambarkan sultan yang gemar berdiskusi dengan ahli agama dan bermazhab Syafi’i, mazhab yang hingga kini dominan."
+    },
+    {
+      "t": 52.3,
+      "sources": [
+        "ricklefs"
+      ],
+      "text": "Malaka tumbuh menjadi pelabuhan besar setelah penguasanya memeluk Islam. Dari sana agama, bahasa Melayu, dan aksara Jawi menyebar. Pada tahun seribu lima ratus sebelas, Portugis merebutnya."
+    }
+  ],
+  "draft": true,
+  "video": "video/e30.mp4",
+  "poster": "video/e30.webp",
+  "captions": "video/e30.id.vtt"
+}
