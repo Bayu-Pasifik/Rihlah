@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    { "heading": "Gua Hira", "kicker": "Sekitar 610 M", "visual": "gua", "sources": ["bukhari-wahyu", "quran2"],
+      "text": "Menjelang usia empat puluh tahun, Muhammad ﷺ sering menyendiri di Gua Hira. Pada suatu malam di bulan Ramadan, malaikat Jibril datang membawa wahyu pertama: perintah untuk membaca, dengan nama Tuhan yang menciptakan." },
+    { "heading": "Rumah yang menenangkan", "kicker": "Khadijah dan Waraqah", "visual": "rumah", "sources": ["bukhari-wahyu"],
+      "text": "Beliau pulang dengan hati bergetar. Khadijah menyelimuti dan menguatkannya. Waraqah bin Naufal, kerabat Khadijah yang memahami kitab terdahulu, membenarkan peristiwa itu, dan mengingatkan bahwa kaumnya kelak akan memusuhinya." },
+    { "heading": "Bangun dan sampaikan", "kicker": "Wahyu kembali turun", "visual": "cahaya", "sources": ["bukhari-wahyu", "quran2"],
+      "text": "Setelah wahyu sempat terhenti beberapa waktu, turunlah perintah baru: bangunlah dan berilah peringatan. Sejak itu, tugas kerasulan dijalankan." },
+    { "heading": "Orang-orang pertama", "kicker": "Dakwah secara tertutup", "visual": "tenda", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Khadijah, Ali bin Abi Thalib yang masih belia, Zaid bin Haritsah, dan Abu Bakar termasuk yang paling awal beriman. Menurut pendapat yang masyhur, selama sekitar tiga tahun dakwah berjalan diam-diam, antara lain di rumah Al-Arqam." },
+    { "heading": "Di Bukit Shafa", "kicker": "Dakwah terbuka", "visual": "bukit", "sources": ["bukhari-shafa", "quran2"],
+      "text": "Lalu datang perintah untuk menyampaikan secara terbuka, dimulai dari kerabat terdekat. Beliau naik ke Bukit Shafa dan mengajak kaum Quraisy mengesakan Allah. Pamannya sendiri, Abu Lahab, menentang dengan keras. Masa ujian pun dimulai." }
+  ]
+}
