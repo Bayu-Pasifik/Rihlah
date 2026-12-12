@@ -65,13 +65,18 @@ Selesai bila: skor Lighthouse minimal 90 untuk Performance dan Accessibility, si
 
 ## Fase 6: Episode 2 sampai 6 (sekitar 6 jam per episode)
 
-Tiap episode: naskah, review, VO, komposisi, render, masuk data, uji.
+Tiap episode: naskah, review, VO, komposisi, render, masuk data, uji. Produksi dicentang bila sudah tayang sebagai draf; review dicentang terpisah.
 
-- [ ] T6.1 Episode 2: Wahyu pertama dan dakwah awal
-- [ ] T6.2 Episode 3: Ujian di Makkah
-- [ ] T6.3 Episode 4: Hijrah dan membangun Madinah
-- [ ] T6.4 Episode 5: Badar, Uhud, Khandaq
-- [ ] T6.5 Episode 6: Hudaibiyah sampai Haji Wada'
+- [x] T6.1 Episode 2: Wahyu pertama dan dakwah awal: produksi (draf tayang)
+- [ ] T6.1r Episode 2: Wahyu pertama dan dakwah awal: review fakta dan dengar ulang
+- [x] T6.2 Episode 3: Ujian di Makkah: produksi (draf tayang)
+- [ ] T6.2r Episode 3: Ujian di Makkah: review fakta dan dengar ulang
+- [x] T6.3 Episode 4: Hijrah dan membangun Madinah: produksi (draf tayang)
+- [ ] T6.3r Episode 4: Hijrah dan membangun Madinah: review fakta dan dengar ulang
+- [x] T6.4 Episode 5: Badar, Uhud, Khandaq: produksi (draf tayang)
+- [ ] T6.4r Episode 5: Badar, Uhud, Khandaq: review fakta dan dengar ulang
+- [x] T6.5 Episode 6: Hudaibiyah sampai Haji Wada': produksi (draf tayang)
+- [ ] T6.5r Episode 6: Hudaibiyah sampai Haji Wada': review fakta dan dengar ulang
 
 ## Fase 7: Musim 2 sampai 8 (sekitar 250 jam)
 
