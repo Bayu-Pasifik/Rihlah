@@ -1,0 +1,17 @@
+[
+  { "id": 1, "title": "Sirah Nabawiyah", "years": { "from": 570, "to": 632 }, "viewBox": [420, 180, 180, 230], "places": [], "summary": "Dari Makkah sebelum risalah sampai wafatnya Nabi." },
+  { "id": 2, "title": "Khulafaur Rasyidin", "years": { "from": 632, "to": 661 }, "viewBox": [340, 80, 420, 340], "summary": "Masa empat khalifah pertama.", "places": [
+    { "name": "Madinah", "x": 516, "y": 275, "side": "r" }, { "name": "Kufah", "x": 564, "y": 200, "side": "r" }, { "name": "Damaskus", "x": 483, "y": 185, "side": "l" } ] },
+  { "id": 3, "title": "Umayyah dan Andalusia", "years": { "from": 661, "to": 1492 }, "viewBox": [0, 60, 560, 320], "summary": "Dari Damaskus sampai Cordoba dan Granada.", "places": [
+    { "name": "Damaskus", "x": 483, "y": 185, "side": "l" }, { "name": "Cordoba", "x": 72, "y": 141, "side": "r" }, { "name": "Granada", "x": 84, "y": 148, "side": "b" }, { "name": "Kairouan", "x": 221, "y": 163, "side": "r" } ] },
+  { "id": 4, "title": "Abbasiyah dan zaman keilmuan", "years": { "from": 750, "to": 1258 }, "viewBox": [360, 60, 460, 320], "summary": "Baghdad, penerjemahan, dan ilmu pengetahuan.", "places": [
+    { "name": "Baghdad", "x": 564, "y": 187, "side": "r" }, { "name": "Samarkand", "x": 789, "y": 123, "side": "l" }, { "name": "Kairo", "x": 432, "y": 220, "side": "l" } ] },
+  { "id": 5, "title": "Fathimiyah sampai Mamluk", "years": { "from": 909, "to": 1517 }, "viewBox": [200, 60, 520, 320], "summary": "Perang Salib, Mongol, dan Mamluk.", "places": [
+    { "name": "Kairo", "x": 432, "y": 220, "side": "l" }, { "name": "Yerusalem", "x": 472, "y": 202, "side": "r" }, { "name": "Isfahan", "x": 637, "y": 193, "side": "b" }, { "name": "Mahdia", "x": 231, "y": 165, "side": "r" } ] },
+  { "id": 6, "title": "Utsmani, Safawi, Mughal", "years": { "from": 1299, "to": 1857 }, "viewBox": [300, 60, 700, 380], "summary": "Tiga kekuatan besar.", "places": [
+    { "name": "Istanbul", "x": 410, "y": 110, "side": "r" }, { "name": "Isfahan", "x": 637, "y": 193, "side": "r" }, { "name": "Delhi", "x": 892, "y": 234, "side": "b" } ] },
+  { "id": 7, "title": "Islam di Nusantara", "years": { "from": 1200, "to": 1945 }, "viewBox": [1050, 350, 420, 280], "summary": "Kesultanan, ulama, dan perlawanan.", "places": [
+    { "name": "Pasai", "x": 1091, "y": 469, "side": "r" }, { "name": "Demak", "x": 1226, "y": 589, "side": "b" }, { "name": "Makassar", "x": 1314, "y": 571, "side": "r" }, { "name": "Ternate", "x": 1394, "y": 512, "side": "l" } ] },
+  { "id": 8, "title": "Dunia Islam modern", "years": { "from": 1800, "to": null }, "viewBox": [0, 0, 1520, 640], "summary": "Dari masa kolonial hingga kini.", "places": [
+    { "name": "Istanbul", "x": 410, "y": 110, "side": "r" }, { "name": "Kairo", "x": 432, "y": 220, "side": "l" }, { "name": "Makkah", "x": 518, "y": 306, "side": "r" }, { "name": "Jakarta", "x": 1188, "y": 582, "side": "l" } ] }
+]

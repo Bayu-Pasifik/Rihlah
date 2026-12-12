@@ -1,0 +1,22 @@
+{
+  "season": 1,
+  "order": 3,
+  "slug": "ujian-di-makkah",
+  "title": "Ujian di Makkah",
+  "years": {
+    "from": 615,
+    "to": 621
+  },
+  "place": {
+    "name": "Habasyah",
+    "x": 507,
+    "y": 379,
+    "side": "r"
+  },
+  "summary": "Hijrah ke Habasyah, pemboikotan, tahun duka, dan perjalanan ke Thaif.",
+  "video": null,
+  "poster": null,
+  "captions": null,
+  "chapters": [],
+  "paragraphs": []
+}

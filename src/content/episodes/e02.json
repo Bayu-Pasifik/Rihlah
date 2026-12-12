@@ -1,0 +1,22 @@
+{
+  "season": 1,
+  "order": 2,
+  "slug": "wahyu-pertama",
+  "title": "Wahyu pertama dan dakwah awal",
+  "years": {
+    "from": 610,
+    "to": 615
+  },
+  "place": {
+    "name": "Gua Hira",
+    "x": 532,
+    "y": 296,
+    "side": "r"
+  },
+  "summary": "Gua Hira, orang-orang pertama yang beriman, lalu dakwah terbuka.",
+  "video": null,
+  "poster": null,
+  "captions": null,
+  "chapters": [],
+  "paragraphs": []
+}

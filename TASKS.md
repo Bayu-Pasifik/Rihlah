@@ -44,7 +44,7 @@ Selesai bila: `e01.mp4` di bawah 15 MB, subtitle sinkron, disetujui.
 ## Fase 4: Web (15 jam)
 
 - [ ] T4.1 Layout, header, footer, `HashRouter`. (1,5)
-- [ ] T4.2 Struktur data episode dan validasinya. (1)
+- [x] T4.2 Struktur data episode dan validasinya. (1)
 - [ ] T4.3 `RouteMap` dengan garis rute yang mengikuti scroll. (4)
 - [ ] T4.4 Beranda dan `EpisodeCard`. (1,5)
 - [ ] T4.5 Halaman episode: `Player`, `ChapterList`, `Transcript`. (3)

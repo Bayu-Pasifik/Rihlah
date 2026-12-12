@@ -1,0 +1,22 @@
+{
+  "season": 1,
+  "order": 5,
+  "slug": "badar-uhud-khandaq",
+  "title": "Badar, Uhud, Khandaq",
+  "years": {
+    "from": 624,
+    "to": 627
+  },
+  "place": {
+    "name": "Badar",
+    "x": 496,
+    "y": 286,
+    "side": "l"
+  },
+  "summary": "Tiga peristiwa yang menguji ketahanan Madinah.",
+  "video": null,
+  "poster": null,
+  "captions": null,
+  "chapters": [],
+  "paragraphs": []
+}
