@@ -1,0 +1,80 @@
+{
+  "scenes": [
+    {
+      "heading": "Budak menjadi sultan",
+      "kicker": "1250 M",
+      "visual": "benteng",
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Mamluk adalah prajurit yang dibeli sejak muda, dididik, lalu dibebaskan. Mereka merebut kekuasaan di Mesir, dan selama lebih dari dua setengah abad memerintah dari Kairo."
+    },
+    {
+      "heading": "Ain Jalut",
+      "kicker": "658 H, 1260 M",
+      "visual": {
+        "points": [
+          [
+            "Kairo",
+            432,
+            220,
+            "b"
+          ],
+          [
+            "Ain Jalut",
+            473,
+            195,
+            "r"
+          ],
+          [
+            "Damaskus",
+            483,
+            183,
+            "r"
+          ]
+        ],
+        "routes": [
+          [
+            "Kairo",
+            "Ain Jalut"
+          ]
+        ]
+      },
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Di Ain Jalut, Palestina, pasukan Mamluk di bawah Quthuz dan Baybars mengalahkan tentara Mongol. Kemenangan itu menahan laju Mongol ke arah Mesir."
+    },
+    {
+      "heading": "Akhir negara Salib",
+      "kicker": "1291 M",
+      "visual": "uhud",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Para sultan Mamluk terus menekan benteng-benteng pasukan Salib di pesisir. Pada tahun seribu dua ratus sembilan puluh satu, Akka jatuh, dan kekuasaan mereka di daratan Syam berakhir."
+    },
+    {
+      "heading": "Kairo gemilang",
+      "kicker": "Abad ke-14",
+      "visual": "kubah",
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Kairo menjadi kota besar dengan madrasah, rumah sakit, dan masjid megah. Khalifah Abbasiyah diberi tempat sebagai lambang. Di sini Ibnu Khaldun mengajar dan menjadi hakim."
+    },
+    {
+      "heading": "Wabah dan akhir",
+      "kicker": "1348 sampai 1517 M",
+      "visual": "batu",
+      "sources": [
+        "hodgson",
+        "finkel"
+      ],
+      "text": "Wabah besar berulang kali melanda dan menguras penduduk. Jalur dagang juga berubah. Pada tahun seribu lima ratus tujuh belas, Sultan Utsmani Selim yang Pertama menaklukkan Kairo."
+    }
+  ]
+}

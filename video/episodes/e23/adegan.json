@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "heading": "Nuruddin",
+      "kicker": "1146 sampai 1174 M",
+      "visual": "masjid",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Nuruddin Zanki menyatukan banyak wilayah Syam. Ia membangun madrasah dan rumah sakit, serta menghidupkan seruan untuk membebaskan Yerusalem. Ia mengirim pasukan ke Mesir bersama seorang perwira muda, Shalahuddin."
+    },
+    {
+      "heading": "Shalahuddin",
+      "kicker": "Dinasti Ayyubiyah",
+      "visual": {
+        "points": [
+          [
+            "Kairo",
+            432,
+            220,
+            "b"
+          ],
+          [
+            "Yerusalem",
+            472,
+            202,
+            "r"
+          ],
+          [
+            "Damaskus",
+            483,
+            180,
+            "r"
+          ]
+        ],
+        "routes": [
+          [
+            "Kairo",
+            "Damaskus"
+          ],
+          [
+            "Damaskus",
+            "Yerusalem"
+          ]
+        ]
+      },
+      "sources": [
+        "hillenbrand",
+        "lapidus"
+      ],
+      "text": "Shalahuddin, seorang Kurdi, menjadi penguasa Mesir, lalu menyatukannya dengan Syam. Penyatuan itu tidak mudah, dan sebagian lawannya adalah sesama muslim."
+    },
+    {
+      "heading": "Hittin",
+      "kicker": "583 H, 1187 M",
+      "visual": "uhud",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Di dekat Danau Tiberias, pasukannya mengalahkan tentara Salib yang kehausan di bukit Hittin. Beberapa bulan kemudian Yerusalem menyerah. Sebagian besar penduduk Kristen diizinkan menebus diri dan pergi."
+    },
+    {
+      "heading": "Perjanjian damai",
+      "kicker": "1192 M",
+      "visual": "surat",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Eropa mengirim Perang Salib berikutnya, dipimpin antara lain Richard dari Inggris. Setelah pertempuran panjang, disepakati gencatan senjata. Yerusalem tetap di tangan muslim, dan peziarah Kristen boleh datang."
+    },
+    {
+      "heading": "Warisan",
+      "kicker": "Sesudah 1193 M",
+      "visual": "timbangan",
+      "sources": [
+        "hillenbrand",
+        "hodgson"
+      ],
+      "text": "Shalahuddin wafat di Damaskus dan dikenang, juga di Eropa, karena sikap ksatrianya. Keluarganya membagi wilayah, saling bersaing, sampai para perwira budak militer mengambil alih Mesir."
+    }
+  ]
+}

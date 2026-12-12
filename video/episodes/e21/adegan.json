@@ -1,0 +1,73 @@
+{
+  "scenes": [
+    {
+      "heading": "Khalifah di barat",
+      "kicker": "909 M",
+      "visual": "benteng",
+      "sources": [
+        "halm",
+        "lapidus"
+      ],
+      "text": "Di Afrika Utara berdiri kekhalifahan Fathimiyah, beraliran Syiah Ismailiyah, yang menisbatkan diri kepada Fathimah, putri Nabi. Dari kota Mahdia mereka menantang wibawa Abbasiyah di Baghdad."
+    },
+    {
+      "heading": "Berdirinya Kairo",
+      "kicker": "969 M",
+      "visual": {
+        "points": [
+          [
+            "Mahdia",
+            231,
+            165
+          ],
+          [
+            "Kairo",
+            432,
+            220
+          ]
+        ],
+        "routes": [
+          [
+            "Mahdia",
+            "Kairo"
+          ]
+        ]
+      },
+      "sources": [
+        "halm",
+        "lapidus"
+      ],
+      "text": "Panglima Jauhar merebut Mesir dan mendirikan kota baru, Al-Qahirah, yang berarti sang penakluk. Khalifah Al-Mu’izz kemudian pindah ke sana, dan Kairo menjadi pusat kekuasaan."
+    },
+    {
+      "heading": "Al-Azhar",
+      "kicker": "Mulai 970 M",
+      "visual": "masjid",
+      "sources": [
+        "halm",
+        "lapidus"
+      ],
+      "text": "Masjid Al-Azhar didirikan sebagai tempat ibadah dan pengajaran. Berabad-abad kemudian, di bawah penguasa Sunni, ia berkembang menjadi salah satu pusat ilmu Islam paling berpengaruh di dunia."
+    },
+    {
+      "heading": "Laut dan perdagangan",
+      "kicker": "Abad ke-11",
+      "visual": "kapal",
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Mesir makmur dari pertanian Sungai Nil dan jalur dagang Laut Merah ke India. Penduduknya beragam, sebagian besar tetap Sunni, bersama orang Kristen Koptik dan Yahudi."
+    },
+    {
+      "heading": "Memudar",
+      "kicker": "1171 M",
+      "visual": "batu",
+      "sources": [
+        "halm",
+        "hillenbrand"
+      ],
+      "text": "Kelaparan, pertikaian pasukan, dan perebutan kuasa para wazir melemahkan Fathimiyah. Pada tahun seribu seratus tujuh puluh satu, Shalahuddin mengakhiri dinasti ini, dan Mesir kembali menyebut khalifah Abbasiyah."
+    }
+  ]
+}

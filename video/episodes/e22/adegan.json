@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "heading": "Orang Seljuk",
+      "kicker": "1055 M",
+      "visual": {
+        "points": [
+          [
+            "Baghdad",
+            564,
+            187,
+            "l"
+          ],
+          [
+            "Isfahan",
+            637,
+            193,
+            "b"
+          ],
+          [
+            "Merv",
+            738,
+            144
+          ]
+        ],
+        "routes": [
+          [
+            "Merv",
+            "Isfahan"
+          ],
+          [
+            "Isfahan",
+            "Baghdad"
+          ]
+        ]
+      },
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Bangsa Turki Seljuk datang dari Asia Tengah dan memeluk Islam Sunni. Mereka memasuki Baghdad, dan pemimpinnya bergelar sultan, penguasa nyata di samping khalifah."
+    },
+    {
+      "heading": "Nizhamul Mulk",
+      "kicker": "Madrasah Nizhamiyah",
+      "visual": "buku",
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Wazir Nizhamul Mulk menata pemerintahan dan mendirikan madrasah Nizhamiyah. Di Baghdad, Al-Ghazali pernah mengajar di sana. Model madrasah ini kemudian ditiru di banyak kota."
+    },
+    {
+      "heading": "Manzikert",
+      "kicker": "1071 M",
+      "visual": "uhud",
+      "sources": [
+        "hillenbrand",
+        "hodgson"
+      ],
+      "text": "Seljuk mengalahkan Romawi Timur di Manzikert, membuka Anatolia bagi orang Turki. Setelah wafatnya para penguasa besar, wilayah Seljuk terpecah oleh persaingan keluarga."
+    },
+    {
+      "heading": "Jatuhnya Yerusalem",
+      "kicker": "1099 M",
+      "visual": "duka",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Atas seruan Paus Urbanus yang Kedua, pasukan Salib datang dari Eropa. Pada tahun seribu sembilan puluh sembilan mereka merebut Yerusalem dan membantai banyak penduduk, muslim maupun Yahudi."
+    },
+    {
+      "heading": "Bangkit perlahan",
+      "kicker": "Sampai 1144 M",
+      "visual": "benteng",
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Para penguasa muslim yang terpecah mula-mula lambat menanggapi. Semangat bersatu tumbuh bertahap, hingga Imaduddin Zanki merebut kembali Edessa, kota penting milik pasukan Salib."
+    }
+  ]
+}

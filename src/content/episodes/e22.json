@@ -1,0 +1,83 @@
+{
+  "season": 5,
+  "order": 2,
+  "slug": "seljuk-perang-salib",
+  "title": "Seljuk dan datangnya pasukan Salib",
+  "years": {
+    "from": 1037,
+    "to": 1144
+  },
+  "place": {
+    "name": "Isfahan",
+    "x": 637,
+    "y": 193,
+    "side": "b"
+  },
+  "summary": "Kekuatan Turki Seljuk, madrasah Nizhamiyah, dan jatuhnya Yerusalem.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Orang Seljuk"
+    },
+    {
+      "t": 11,
+      "title": "Nizhamul Mulk"
+    },
+    {
+      "t": 24,
+      "title": "Manzikert"
+    },
+    {
+      "t": 36,
+      "title": "Jatuhnya Yerusalem"
+    },
+    {
+      "t": 49,
+      "title": "Bangkit perlahan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Bangsa Turki Seljuk datang dari Asia Tengah dan memeluk Islam Sunni. Mereka memasuki Baghdad, dan pemimpinnya bergelar sultan, penguasa nyata di samping khalifah."
+    },
+    {
+      "t": 11.6,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Wazir Nizhamul Mulk menata pemerintahan dan mendirikan madrasah Nizhamiyah. Di Baghdad, Al-Ghazali pernah mengajar di sana. Model madrasah ini kemudian ditiru di banyak kota."
+    },
+    {
+      "t": 24.3,
+      "sources": [
+        "hillenbrand",
+        "hodgson"
+      ],
+      "text": "Seljuk mengalahkan Romawi Timur di Manzikert, membuka Anatolia bagi orang Turki. Setelah wafatnya para penguasa besar, wilayah Seljuk terpecah oleh persaingan keluarga."
+    },
+    {
+      "t": 36.7,
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Atas seruan Paus Urbanus yang Kedua, pasukan Salib datang dari Eropa. Pada tahun seribu sembilan puluh sembilan mereka merebut Yerusalem dan membantai banyak penduduk, muslim maupun Yahudi."
+    },
+    {
+      "t": 49.2,
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Para penguasa muslim yang terpecah mula-mula lambat menanggapi. Semangat bersatu tumbuh bertahap, hingga Imaduddin Zanki merebut kembali Edessa, kota penting milik pasukan Salib."
+    }
+  ],
+  "draft": true,
+  "video": "video/e22.mp4",
+  "poster": "video/e22.webp",
+  "captions": "video/e22.id.vtt"
+}

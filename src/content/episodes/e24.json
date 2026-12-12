@@ -1,0 +1,84 @@
+{
+  "season": 5,
+  "order": 4,
+  "slug": "mongol-mamluk",
+  "title": "Mongol dan Mamluk",
+  "years": {
+    "from": 1250,
+    "to": 1517
+  },
+  "place": {
+    "name": "Kairo",
+    "x": 432,
+    "y": 220,
+    "side": "b"
+  },
+  "summary": "Mamluk menahan Mongol, mengakhiri negara Salib, dan memimpin Mesir serta Syam.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Budak menjadi sultan"
+    },
+    {
+      "t": 11,
+      "title": "Ain Jalut"
+    },
+    {
+      "t": 22,
+      "title": "Akhir negara Salib"
+    },
+    {
+      "t": 34,
+      "title": "Kairo gemilang"
+    },
+    {
+      "t": 46,
+      "title": "Wabah dan akhir"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Mamluk adalah prajurit yang dibeli sejak muda, dididik, lalu dibebaskan. Mereka merebut kekuasaan di Mesir, dan selama lebih dari dua setengah abad memerintah dari Kairo."
+    },
+    {
+      "t": 11.9,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Di Ain Jalut, Palestina, pasukan Mamluk di bawah Quthuz dan Baybars mengalahkan tentara Mongol. Kemenangan itu menahan laju Mongol ke arah Mesir."
+    },
+    {
+      "t": 22.5,
+      "sources": [
+        "hillenbrand"
+      ],
+      "text": "Para sultan Mamluk terus menekan benteng-benteng pasukan Salib di pesisir. Pada tahun seribu dua ratus sembilan puluh satu, Akka jatuh, dan kekuasaan mereka di daratan Syam berakhir."
+    },
+    {
+      "t": 34.9,
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Kairo menjadi kota besar dengan madrasah, rumah sakit, dan masjid megah. Khalifah Abbasiyah diberi tempat sebagai lambang. Di sini Ibnu Khaldun mengajar dan menjadi hakim."
+    },
+    {
+      "t": 46.6,
+      "sources": [
+        "hodgson",
+        "finkel"
+      ],
+      "text": "Wabah besar berulang kali melanda dan menguras penduduk. Jalur dagang juga berubah. Pada tahun seribu lima ratus tujuh belas, Sultan Utsmani Selim yang Pertama menaklukkan Kairo."
+    }
+  ],
+  "draft": true,
+  "video": "video/e24.mp4",
+  "poster": "video/e24.webp",
+  "captions": "video/e24.id.vtt"
+}
