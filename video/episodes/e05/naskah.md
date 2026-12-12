@@ -22,7 +22,7 @@ Sumber: Al-Qur’an: Al-Baqarah 144, Al-Hajj 39, Ali ‘Imran 121–180, Al-Ahza
 
 ## Adegan 4: Parit
 
-VO: Lalu pasukan gabungan, sekitar sepuluh ribu orang, mengepung Madinah. Atas usul Salman al-Farisi, parit digali. Pengepungan berlangsung berminggu-minggu, sampai angin kencang dan perpecahan membuat pasukan sekutu pulang.
+VO: Lalu pasukan gabungan, sampai sekitar sepuluh ribu orang, mengepung Madinah. Atas usul Salman al-Farisi, parit digali. Pengepungan berlangsung berminggu-minggu, sampai angin kencang dan perpecahan membuat pasukan sekutu pulang.
 
 Sumber: Al-Qur’an: Al-Baqarah 144, Al-Hajj 39, Ali ‘Imran 121–180, Al-Ahzab 9–27. Shafiyyurrahman al-Mubarakfuri, Ar-Raheeq Al-Makhtum. Shahih al-Bukhari, Kitab al-Maghazi.
 
