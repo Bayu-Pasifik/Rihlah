@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    { "heading": "Kiblat dan izin membela diri", "kicker": "2 H", "visual": "kiblat", "sources": ["quran5", "mubarakfuri"],
+      "text": "Di Madinah, kiblat dipindahkan dari arah Baitul Maqdis ke Ka'bah. Setelah bertahun-tahun ditindas dan diusir, kaum muslim juga diizinkan mengangkat senjata untuk membela diri." },
+    { "heading": "Badar", "kicker": "Ramadan 2 H, 624 M", "visual": "sumur", "sources": ["mubarakfuri", "bukhari-maghazi", "hisyam"],
+      "text": "Di dekat sumur-sumur Badar, sekitar tiga ratus orang lebih menghadapi pasukan Quraisy yang jumlahnya kira-kira tiga kali lipat, dan menang. Sebagian tawanan menebus diri dengan mengajarkan baca tulis." },
+    { "heading": "Uhud", "kicker": "3 H, 625 M", "visual": "uhud", "sources": ["quran5", "bukhari-maghazi", "mubarakfuri"],
+      "text": "Setahun kemudian Quraisy datang membalas. Ketika sebagian pemanah meninggalkan posnya, keadaan berbalik. Hamzah, paman Nabi, gugur, dan Nabi ﷺ sendiri terluka. Peristiwa ini menjadi pelajaran tentang ketaatan dan kesabaran." },
+    { "heading": "Parit", "kicker": "5 H, 627 M", "visual": "parit", "sources": ["quran5", "mubarakfuri", "bukhari-maghazi"],
+      "text": "Lalu pasukan gabungan, sekitar sepuluh ribu orang, mengepung Madinah. Atas usul Salman al-Farisi, parit digali. Pengepungan berlangsung berminggu-minggu, sampai angin kencang dan perpecahan membuat pasukan sekutu pulang." },
+    { "heading": "Sesudah pengepungan", "kicker": "Bani Quraizhah", "visual": "lentera", "sources": ["quran5", "bukhari-maghazi", "mubarakfuri"],
+      "text": "Bani Quraizhah, yang dinilai melanggar perjanjian saat Madinah dikepung, kemudian dikepung dan dijatuhi hukuman yang sangat berat. Rincian riwayat dan jumlah korbannya masih dibahas para sejarawan. Sejak itu, kedudukan Madinah semakin kuat." }
+  ]
+}
