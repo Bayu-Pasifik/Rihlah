@@ -14,9 +14,72 @@
     "side": "r"
   },
   "summary": "Hijrah ke Habasyah, pemboikotan, tahun duka, dan perjalanan ke Thaif.",
-  "video": null,
-  "poster": null,
-  "captions": null,
-  "chapters": [],
-  "paragraphs": []
+  "video": "video/e03.mp4",
+  "poster": "video/e03.webp",
+  "captions": "video/e03.id.vtt",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Tekanan kaum Quraisy"
+    },
+    {
+      "t": 13,
+      "title": "Hijrah ke Habasyah"
+    },
+    {
+      "t": 30,
+      "title": "Pemboikotan"
+    },
+    {
+      "t": 43,
+      "title": "Tahun duka"
+    },
+    {
+      "t": 59,
+      "title": "Isra dan Mi'raj"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Semakin banyak yang beriman, semakin keras pula tekanan Quraisy, terutama terhadap mereka yang tidak punya pelindung. Bilal disiksa di bawah terik matahari, dan Sumayyah gugur sebagai syahidah pertama."
+    },
+    {
+      "t": 13.2,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Sebagian kaum muslim menyeberang laut ke Habasyah, negeri yang rajanya dikenal adil. Utusan Quraisy meminta mereka dipulangkan. Setelah mendengar penjelasan Ja'far bin Abi Thalib dan ayat-ayat tentang Maryam, Raja Najasyi memilih melindungi mereka."
+    },
+    {
+      "t": 30.2,
+      "sources": [
+        "hisyam",
+        "mubarakfuri"
+      ],
+      "text": "Quraisy lalu memboikot Bani Hasyim dan Bani al-Muththalib: tidak berdagang dan tidak menikah dengan mereka. Sekitar tiga tahun mereka bertahan dalam kekurangan di lembah Abu Thalib, sampai pakta itu dibatalkan."
+    },
+    {
+      "t": 43.8,
+      "sources": [
+        "mubarakfuri",
+        "bukhari-thaif"
+      ],
+      "text": "Tidak lama kemudian, dua pelindung beliau wafat: Abu Thalib dan Khadijah. Beliau mencari dukungan ke Thaif, namun ditolak dan dilempari batu. Meski begitu, beliau berharap kelak dari keturunan mereka lahir orang-orang yang menyembah Allah."
+    },
+    {
+      "t": 59.2,
+      "sources": [
+        "quran3",
+        "bukhari-isra"
+      ],
+      "text": "Di tengah masa sulit itu terjadi Isra dan Mi'raj: perjalanan malam dari Masjidil Haram ke Masjidil Aqsha, lalu naik ke langit. Dari peristiwa ini, shalat lima waktu diwajibkan."
+    }
+  ],
+  "draft": true
 }

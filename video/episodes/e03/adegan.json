@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    { "heading": "Tekanan kaum Quraisy", "kicker": "Ujian bagi yang lemah", "visual": "batu", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Semakin banyak yang beriman, semakin keras pula tekanan Quraisy, terutama terhadap mereka yang tidak punya pelindung. Bilal disiksa di bawah terik matahari, dan Sumayyah gugur sebagai syahidah pertama." },
+    { "heading": "Hijrah ke Habasyah", "kicker": "Sekitar 615 M", "visual": "kapal", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Sebagian kaum muslim menyeberang laut ke Habasyah, negeri yang rajanya dikenal adil. Utusan Quraisy meminta mereka dipulangkan. Setelah mendengar penjelasan Ja'far bin Abi Thalib dan ayat-ayat tentang Maryam, Raja Najasyi memilih melindungi mereka." },
+    { "heading": "Pemboikotan", "kicker": "Sekitar 616 sampai 619 M", "visual": "boikot", "sources": ["hisyam", "mubarakfuri"],
+      "text": "Quraisy lalu memboikot Bani Hasyim dan Bani al-Muththalib: tidak berdagang dan tidak menikah dengan mereka. Sekitar tiga tahun mereka bertahan dalam kekurangan di lembah Abu Thalib, sampai pakta itu dibatalkan." },
+    { "heading": "Tahun duka", "kicker": "Sekitar 619 M", "visual": "duka", "sources": ["mubarakfuri", "bukhari-thaif"],
+      "text": "Tidak lama kemudian, dua pelindung beliau wafat: Abu Thalib dan Khadijah. Beliau mencari dukungan ke Thaif, namun ditolak dan dilempari batu. Meski begitu, beliau berharap kelak dari keturunan mereka lahir orang-orang yang menyembah Allah." },
+    { "heading": "Isra dan Mi'raj", "kicker": "Waktunya diperselisihkan", "visual": "langit", "sources": ["quran3", "bukhari-isra"],
+      "text": "Di tengah masa sulit itu terjadi Isra dan Mi'raj: perjalanan malam dari Masjidil Haram ke Masjidil Aqsha, lalu naik ke langit. Dari peristiwa ini, shalat lima waktu diwajibkan." }
+  ]
+}
