@@ -6,11 +6,15 @@ import Timeline from './pages/Timeline.jsx';
 import Sources from './pages/Sources.jsx';
 import About from './pages/About.jsx';
 import NotFound from './pages/NotFound.jsx';
+import useMotion from './useMotion.js';
 
 function Layout() {
   const { pathname } = useLocation();
   const main = useRef(null);
   const previous = useRef(pathname);
+  const curtain = useRef(null);
+  const progress = useRef(null);
+  useMotion(pathname, main, curtain, progress);
 
   useEffect(() => {
     if (previous.current === pathname) return;
@@ -21,6 +25,8 @@ function Layout() {
 
   return (
     <>
+      <div ref={curtain} className="tirai" aria-hidden="true" />
+      <div ref={progress} className="progres" aria-hidden="true" />
       {/* tombol, bukan tautan #, karena hash dipakai router */}
       <button type="button" className="lewati" onClick={() => main.current.focus()}>
         Lewati ke isi

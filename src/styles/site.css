@@ -52,3 +52,6 @@ article { max-width: 52rem; margin-inline: auto; }
 .saring { display: flex; gap: var(--s-2); align-items: center; flex-wrap: wrap; margin-bottom: var(--s-3); }
 .saring select { font: inherit; max-width: 100%; background: var(--malam-2); color: var(--pasir); border: 1px solid var(--kuningan); border-radius: 0.5rem; padding: var(--s-2); }
 .catatan { font-size: var(--t-xs); margin: var(--s-1) 0 0; opacity: 0.8; }
+
+.tirai { position: fixed; inset: 0; z-index: 20; background: var(--malam-2); border-bottom: 3px dotted var(--kuningan); visibility: hidden; pointer-events: none; }
+.progres { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 15; background: var(--kuningan); transform: scaleX(0); transform-origin: left; pointer-events: none; }

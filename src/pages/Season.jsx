@@ -21,7 +21,7 @@ export default function Season() {
 
   return (
     <>
-      <section className="pembuka">
+      <section key={id ?? 'beranda'} className="pembuka">
         {id ? (
           <>
             <p className="meta">Musim {season.id} · {yearRange(season.years)}</p>
