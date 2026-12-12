@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+video/**/renders
+video/**/.hyperframes
+*.log
+.env*
+.playwright-mcp
+*.png
+!public/**/*.png

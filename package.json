@@ -1,0 +1,21 @@
+{
+  "name": "rihlah",
+  "version": "0.1.0",
+  "description": "Rihlah: web storytelling sejarah Islam",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.0",
+    "vite": "^8.4.2"
+  }
+}

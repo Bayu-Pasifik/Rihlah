@@ -1,0 +1,87 @@
+# TASKS: Rihlah
+
+Centang `[x]` saat selesai. Estimasi dalam jam kerja untuk satu orang, tidak termasuk waktu menunggu review.
+
+Total estimasi: sekitar 51 jam untuk web dan episode 1, sekitar 30 jam untuk episode 2 sampai 6, dan sekitar 250 jam untuk musim 2 sampai 8. Angka kasar, ditinjau ulang setelah episode 1.
+
+## Fase 0: Persiapan (2 jam)
+
+- [x] T0.1 Inisialisasi Vite + React di folder `rihlah`. (0,5)
+- [ ] T0.2 Pasang `gsap`, `@gsap/react`, `react-router-dom`. (0,5)
+- [ ] T0.3 Siapkan repo GitHub dan workflow Pages (`base: '/Rihlah/'`). (0,5)
+- [ ] T0.4 Cek HyperFrames dan FFmpeg terpasang (`npx hyperframes doctor`). (0,5)
+
+Selesai bila: halaman kosong tampil secara lokal dan di GitHub Pages.
+
+## Fase 1: Naskah dan riset (11 jam)
+
+- [ ] T1.1 Putuskan sumber VO dan reviewer naskah. (0,5)
+- [ ] T1.2 Kumpulkan rujukan dan verifikasi tanggal keenam episode. (3)
+- [ ] T1.3 Tulis naskah episode 1, bagi per adegan, sertakan sumber tiap klaim. (3)
+- [ ] T1.4 Tulis judul dan ringkasan episode 2 sampai 6. (1,5)
+- [ ] T1.5 Review naskah dan terapkan koreksi. (1)
+- [ ] T1.6 Susun outline musim 2 sampai 8: judul, rentang tahun, daftar episode, rujukan utama. (2)
+
+Selesai bila: naskah episode 1 disetujui reviewer. VO belum boleh dibuat sebelum ini.
+
+## Fase 2: Fondasi desain (4 jam)
+
+- [ ] T2.1 Token warna, huruf, jarak, gerak di `src/styles/tokens.css`. (1)
+- [ ] T2.2 Self-host Fraunces, Source Sans 3, Amiri. (1)
+- [ ] T2.3 Gaya dasar, fokus keyboard, `prefers-reduced-motion`. (1)
+- [ ] T2.4 Uji kontras warna. (1)
+
+## Fase 3: Contoh video episode 1 (12 jam)
+
+- [ ] T3.1 Buat aset: peta SVG, lanskap, ikon benda. (3)
+- [ ] T3.2 Produksi VO per adegan dan kamus pelafalan. (2)
+- [ ] T3.3 Susun komposisi HyperFrames. (5)
+- [ ] T3.4 Skrip render, kompresi, poster, dan VTT. (1,5)
+- [ ] T3.5 Tonton ulang: fakta, sinkron suara, keterbacaan di ponsel. (0,5)
+
+Selesai bila: `e01.mp4` di bawah 15 MB, subtitle sinkron, disetujui.
+
+## Fase 4: Web (15 jam)
+
+- [ ] T4.1 Layout, header, footer, `HashRouter`. (1,5)
+- [ ] T4.2 Struktur data episode dan validasinya. (1)
+- [ ] T4.3 `RouteMap` dengan garis rute yang mengikuti scroll. (4)
+- [ ] T4.4 Beranda dan `EpisodeCard`. (1,5)
+- [ ] T4.5 Halaman episode: `Player`, `ChapterList`, `Transcript`. (3)
+- [ ] T4.6 Linimasa, rujukan, tentang. (2)
+- [ ] T4.7 Data musim, pemilih musim, halaman musim, peta berpindah wilayah. (2)
+
+Selesai bila: alur beranda, episode 1, linimasa, rujukan berjalan di ponsel dan desktop.
+
+## Fase 5: Kualitas dan rilis (7 jam)
+
+- [ ] T5.1 Uji aksesibilitas: keyboard, pembaca layar, reduced motion. (2)
+- [ ] T5.2 Uji performa dan Lighthouse, tunda muat video. (2)
+- [ ] T5.3 Uji di Chrome, Firefox, Safari atau WebKit, ponsel. (1,5)
+- [ ] T5.4 README, lisensi aset, kredit sumber. (1)
+- [ ] T5.5 Deploy dan verifikasi versi live. (0,5)
+
+Selesai bila: skor Lighthouse minimal 90 untuk Performance dan Accessibility, situs live.
+
+## Fase 6: Episode 2 sampai 6 (sekitar 6 jam per episode)
+
+Tiap episode: naskah, review, VO, komposisi, render, masuk data, uji.
+
+- [ ] T6.1 Episode 2: Wahyu pertama dan dakwah awal
+- [ ] T6.2 Episode 3: Ujian di Makkah
+- [ ] T6.3 Episode 4: Hijrah dan membangun Madinah
+- [ ] T6.4 Episode 5: Badar, Uhud, Khandaq
+- [ ] T6.5 Episode 6: Hudaibiyah sampai Haji Wada'
+
+## Fase 7: Musim 2 sampai 8 (sekitar 250 jam)
+
+Tiap musim: tetapkan rujukan dan reviewer, naskah, review, produksi, rilis.
+
+- [ ] T7.0 Sebelum musim 3: putuskan dan uji tempat penyimpanan video
+- [ ] T7.1 Musim 2: Khulafaur Rasyidin (4 episode)
+- [ ] T7.2 Musim 3: Umayyah dan Andalusia (5 episode)
+- [ ] T7.3 Musim 4: Abbasiyah dan zaman keilmuan (5 episode)
+- [ ] T7.4 Musim 5: Fathimiyah sampai Mamluk (4 episode)
+- [ ] T7.5 Musim 6: Utsmani, Safawi, Mughal (5 episode)
+- [ ] T7.6 Musim 7: Islam di Nusantara (4 episode)
+- [ ] T7.7 Musim 8: Dunia Islam modern hingga kini (5 episode)
