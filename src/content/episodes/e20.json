@@ -1,0 +1,84 @@
+{
+  "season": 4,
+  "order": 5,
+  "slug": "jatuhnya-baghdad",
+  "title": "Menuju jatuhnya Baghdad",
+  "years": {
+    "from": 861,
+    "to": 1258
+  },
+  "place": {
+    "name": "Tigris",
+    "x": 590,
+    "y": 218,
+    "side": "b"
+  },
+  "summary": "Khalifah melemah, dinasti daerah bangkit, dan Baghdad dihancurkan Mongol.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Tentara istana"
+    },
+    {
+      "t": 12,
+      "title": "Banyak penguasa"
+    },
+    {
+      "t": 27,
+      "title": "Ancaman dari timur"
+    },
+    {
+      "t": 40,
+      "title": "Kota yang runtuh"
+    },
+    {
+      "t": 52,
+      "title": "Ilmu tidak mati"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "kennedy-baghdad"
+      ],
+      "text": "Para khalifah mengandalkan pasukan budak militer asal Turki, sampai ibu kota sempat dipindahkan ke Samarra. Lambat laun para panglima justru menentukan siapa yang boleh duduk di takhta."
+    },
+    {
+      "t": 12.8,
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Dinasti daerah bermunculan, seperti Samaniyah di timur dan Fathimiyah di Mesir. Buwaihi lalu Seljuk menguasai Baghdad. Khalifah tetap menjadi lambang persatuan, tetapi kekuasaan nyatanya terbatas."
+    },
+    {
+      "t": 27.1,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Di bawah Jenghis Khan dan penerusnya, pasukan Mongol menaklukkan wilayah luas, menghancurkan kota-kota di Asia Tengah dan Persia. Cucunya, Hulagu, kemudian bergerak menuju Irak."
+    },
+    {
+      "t": 40.1,
+      "sources": [
+        "hodgson",
+        "kennedy-baghdad"
+      ],
+      "text": "Baghdad dikepung dan direbut. Penduduk dibantai dalam jumlah besar, meski angkanya berbeda antarsumber. Khalifah Al-Musta’shim dibunuh, dan banyak bangunan serta buku musnah."
+    },
+    {
+      "t": 52.1,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Peristiwa itu pukulan yang dalam, tetapi bukan akhir peradaban Islam. Kairo menampung banyak ulama, para penguasa Mongol kelak memeluk Islam, dan di Maragha para astronom terus meneliti langit."
+    }
+  ],
+  "draft": true,
+  "video": "video/e20.mp4",
+  "poster": "video/e20.webp",
+  "captions": "video/e20.id.vtt"
+}

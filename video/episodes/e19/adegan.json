@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Empat mazhab",
+      "kicker": "Abad ke-8 dan 9",
+      "visual": "timbangan",
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Abu Hanifah, Malik bin Anas, Asy-Syafi’i, dan Ahmad bin Hanbal menjadi rujukan empat mazhab Sunni. Di kalangan Syiah berkembang pula mazhab Ja’fari, yang dinisbatkan kepada Imam Ja’far ash-Shadiq."
+    },
+    {
+      "heading": "Menyaring hadis",
+      "kicker": "Abad ke-9",
+      "visual": {
+        "points": [
+          [
+            "Makkah",
+            518,
+            306,
+            "l"
+          ],
+          [
+            "Baghdad",
+            564,
+            187,
+            "l"
+          ],
+          [
+            "Bukhara",
+            764,
+            123
+          ]
+        ],
+        "routes": [
+          [
+            "Bukhara",
+            "Baghdad"
+          ],
+          [
+            "Baghdad",
+            "Makkah"
+          ]
+        ]
+      },
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Al-Bukhari, Muslim, dan para ahli lain menempuh perjalanan jauh mencari riwayat. Mereka meneliti rantai perawi satu per satu, lalu menyusun kitab hadis yang sampai kini menjadi pegangan."
+    },
+    {
+      "heading": "Ujian keyakinan",
+      "kicker": "833 sampai sekitar 849 M",
+      "visual": "duka",
+      "sources": [
+        "tabari",
+        "hodgson"
+      ],
+      "text": "Negara pernah memaksa para ulama menerima pendapat bahwa Al-Qur’an adalah makhluk. Imam Ahmad menolak dan dipenjara. Kebijakan itu akhirnya dihentikan, dan wibawa ulama atas urusan agama menguat."
+    },
+    {
+      "heading": "Akal dan wahyu",
+      "kicker": "Teologi dan filsafat",
+      "visual": "cahaya",
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Muktazilah, Asy’ariyah, dan Maturidiyah berdebat tentang akal, takdir, dan sifat Tuhan. Para filsuf seperti Al-Kindi dan Al-Farabi menimbang warisan Yunani bersama ajaran Islam."
+    },
+    {
+      "heading": "Al-Ghazali",
+      "kicker": "Wafat 1111 M",
+      "visual": "lentera",
+      "sources": [
+        "hodgson"
+      ],
+      "text": "Imam Al-Ghazali menguasai fikih, teologi, dan filsafat, lalu mencari kedalaman batin lewat tasawuf. Karyanya, Ihya Ulumiddin, berusaha menghidupkan kembali makna di balik ibadah."
+    }
+  ]
+}

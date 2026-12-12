@@ -1,0 +1,84 @@
+{
+  "season": 4,
+  "order": 1,
+  "slug": "revolusi-abbasiyah",
+  "title": "Revolusi Abbasiyah",
+  "years": {
+    "from": 747,
+    "to": 754
+  },
+  "place": {
+    "name": "Merv",
+    "x": 738,
+    "y": 144,
+    "side": "l"
+  },
+  "summary": "Gerakan dari Khurasan yang menumbangkan Umayyah dan memindahkan pusat ke Irak.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Benih di Khurasan"
+    },
+    {
+      "t": 14,
+      "title": "Panji hitam"
+    },
+    {
+      "t": 26,
+      "title": "Baiat di Kufah"
+    },
+    {
+      "t": 38,
+      "title": "Sisi kelam"
+    },
+    {
+      "t": 50,
+      "title": "Al-Manshur berkuasa"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Jauh di timur, di Khurasan, ketidakpuasan terhadap Umayyah menguat. Dakwah rahasia menyerukan kepemimpinan seorang dari keluarga Nabi, tanpa menyebut nama, sehingga banyak kelompok bersedia mendukung."
+    },
+    {
+      "t": 14.3,
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Abu Muslim mengibarkan panji hitam di dekat Merv. Pasukannya, gabungan orang Arab dan mualaf Persia, bergerak ke barat dan memenangkan pertempuran demi pertempuran."
+    },
+    {
+      "t": 26.3,
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Di Kufah, Abul Abbas, keturunan paman Nabi, dibaiat sebagai khalifah. Di tepi Sungai Zab, pasukan Umayyah terakhir dikalahkan, dan khalifah Marwan terbunuh dalam pelariannya."
+    },
+    {
+      "t": 38.8,
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Kemenangan itu disertai pembunuhan banyak anggota keluarga Umayyah. Sebagian pendukung dari pihak keluarga Ali juga kecewa, karena kekuasaan tidak berpindah kepada mereka."
+    },
+    {
+      "t": 50.2,
+      "sources": [
+        "kennedy-baghdad"
+      ],
+      "text": "Khalifah kedua, Al-Manshur, memperkokoh negara dengan tangan keras. Abu Muslim yang terlalu berpengaruh disingkirkan, pemberontakan dipadamkan, dan tata usaha pemerintahan diperkuat dengan bantuan para sekretaris Persia."
+    }
+  ],
+  "draft": true,
+  "video": "video/e16.mp4",
+  "poster": "video/e16.webp",
+  "captions": "video/e16.id.vtt"
+}

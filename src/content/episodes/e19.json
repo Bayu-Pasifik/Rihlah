@@ -1,0 +1,84 @@
+{
+  "season": 4,
+  "order": 4,
+  "slug": "ulama-mazhab-hadis",
+  "title": "Ulama, mazhab, dan hadis",
+  "years": {
+    "from": 750,
+    "to": 1111
+  },
+  "place": {
+    "name": "Bukhara",
+    "x": 770,
+    "y": 112,
+    "side": "l"
+  },
+  "summary": "Terbentuknya mazhab fikih, pengumpulan hadis, teologi, dan tasawuf.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Empat mazhab"
+    },
+    {
+      "t": 14,
+      "title": "Menyaring hadis"
+    },
+    {
+      "t": 26,
+      "title": "Ujian keyakinan"
+    },
+    {
+      "t": 40,
+      "title": "Akal dan wahyu"
+    },
+    {
+      "t": 53,
+      "title": "Al-Ghazali"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Abu Hanifah, Malik bin Anas, Asy-Syafi’i, dan Ahmad bin Hanbal menjadi rujukan empat mazhab Sunni. Di kalangan Syiah berkembang pula mazhab Ja’fari, yang dinisbatkan kepada Imam Ja’far ash-Shadiq."
+    },
+    {
+      "t": 14,
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Al-Bukhari, Muslim, dan para ahli lain menempuh perjalanan jauh mencari riwayat. Mereka meneliti rantai perawi satu per satu, lalu menyusun kitab hadis yang sampai kini menjadi pegangan."
+    },
+    {
+      "t": 26.8,
+      "sources": [
+        "tabari",
+        "hodgson"
+      ],
+      "text": "Negara pernah memaksa para ulama menerima pendapat bahwa Al-Qur’an adalah makhluk. Imam Ahmad menolak dan dipenjara. Kebijakan itu akhirnya dihentikan, dan wibawa ulama atas urusan agama menguat."
+    },
+    {
+      "t": 40.4,
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Muktazilah, Asy’ariyah, dan Maturidiyah berdebat tentang akal, takdir, dan sifat Tuhan. Para filsuf seperti Al-Kindi dan Al-Farabi menimbang warisan Yunani bersama ajaran Islam."
+    },
+    {
+      "t": 53.4,
+      "sources": [
+        "hodgson"
+      ],
+      "text": "Imam Al-Ghazali menguasai fikih, teologi, dan filsafat, lalu mencari kedalaman batin lewat tasawuf. Karyanya, Ihya Ulumiddin, berusaha menghidupkan kembali makna di balik ibadah."
+    }
+  ],
+  "draft": true,
+  "video": "video/e19.mp4",
+  "poster": "video/e19.webp",
+  "captions": "video/e19.id.vtt"
+}

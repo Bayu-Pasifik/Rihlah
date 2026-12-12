@@ -1,0 +1,51 @@
+{
+  "scenes": [
+    {
+      "heading": "Menerjemahkan dunia",
+      "kicker": "Abad ke-8 sampai 10",
+      "visual": "buku",
+      "sources": [
+        "gutas",
+        "kennedy-baghdad"
+      ],
+      "text": "Karya Yunani, Persia, dan India diterjemahkan ke bahasa Arab. Penerjemahnya beragam, termasuk orang Kristen seperti Hunain bin Ishaq dan orang Sabian dari Harran. Khalifah dan orang kaya menjadi penyokongnya."
+    },
+    {
+      "heading": "Baitul Hikmah",
+      "kicker": "Masa Al-Ma’mun",
+      "visual": "kubah",
+      "sources": [
+        "gutas"
+      ],
+      "text": "Baitul Hikmah sering disebut sebagai pusat kegiatan ini. Sejarawan berbeda pendapat tentang bentuk persisnya, apakah akademi besar atau terutama perpustakaan istana. Yang pasti, semangat ilmunya meluas."
+    },
+    {
+      "heading": "Aljabar",
+      "kicker": "Al-Khawarizmi",
+      "visual": "dokumen",
+      "sources": [
+        "gutas",
+        "lapidus"
+      ],
+      "text": "Al-Khawarizmi menulis kitab tentang cara menyelesaikan persamaan. Dari judulnya lahir kata aljabar, dan dari namanya kata algoritma. Ia juga memperkenalkan hitungan dengan angka dari India."
+    },
+    {
+      "heading": "Langit dan cahaya",
+      "kicker": "Astronomi dan optik",
+      "visual": "astrolab",
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Para astronom memperbaiki tabel peredaran benda langit dan menyempurnakan astrolab. Ibnu al-Haitsam meneliti penglihatan dan cahaya dengan menekankan percobaan, dan karyanya kelak dibaca di Eropa."
+    },
+    {
+      "heading": "Kedokteran",
+      "kicker": "Ar-Razi dan Ibnu Sina",
+      "visual": "rempah",
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Ar-Razi membedakan cacar dari campak lewat pengamatan cermat. Ibnu Sina menyusun Al-Qanun fit Thibb, ensiklopedia kedokteran yang menjadi buku ajar selama berabad-abad di Timur dan Barat."
+    }
+  ]
+}

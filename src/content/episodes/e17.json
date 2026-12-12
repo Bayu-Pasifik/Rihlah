@@ -1,0 +1,85 @@
+{
+  "season": 4,
+  "order": 2,
+  "slug": "baghdad",
+  "title": "Baghdad, kota bundar",
+  "years": {
+    "from": 762,
+    "to": 833
+  },
+  "place": {
+    "name": "Baghdad",
+    "x": 564,
+    "y": 187,
+    "side": "r"
+  },
+  "summary": "Pendirian Baghdad, masa Harun ar-Rasyid, dan perang saudara dua putranya.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Kota Perdamaian"
+    },
+    {
+      "t": 13,
+      "title": "Persimpangan dunia"
+    },
+    {
+      "t": 27,
+      "title": "Harun ar-Rasyid"
+    },
+    {
+      "t": 39,
+      "title": "Kertas"
+    },
+    {
+      "t": 52,
+      "title": "Perang dua saudara"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Al-Manshur membangun ibu kota baru di tepi Sungai Tigris. Namanya Madinatus Salam, kota perdamaian, dikenal sebagai Baghdad. Bagian intinya berbentuk lingkaran dengan empat gerbang."
+    },
+    {
+      "t": 13,
+      "sources": [
+        "kennedy-baghdad",
+        "lapidus"
+      ],
+      "text": "Letaknya strategis. Kapal datang lewat sungai dari Teluk, kafilah tiba dari Asia Tengah dan Laut Tengah. Barang, orang, dan gagasan bertemu, menjadikan Baghdad salah satu kota terbesar di dunia."
+    },
+    {
+      "t": 27.3,
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Di masa Harun ar-Rasyid, istana Baghdad termasyhur karena kemewahan dan dukungan bagi ulama serta sastrawan. Kisah-kisah rakyat tentang dirinya perlu dibedakan dari catatan sejarah."
+    },
+    {
+      "t": 39.7,
+      "sources": [
+        "kennedy-baghdad",
+        "gutas"
+      ],
+      "text": "Pembuatan kertas berkembang di Baghdad, setelah lebih dulu dikenal di Samarkand. Buku menjadi lebih murah daripada perkamen, pasar penyalin tumbuh, dan ilmu menyebar lebih luas."
+    },
+    {
+      "t": 52.1,
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Sepeninggal Harun, putranya Al-Amin dan Al-Ma’mun berebut kekuasaan. Baghdad dikepung dan rusak berat. Al-Ma’mun menang, tetapi negara sudah mulai retak di daerah-daerahnya."
+    }
+  ],
+  "draft": true,
+  "video": "video/e17.mp4",
+  "poster": "video/e17.webp",
+  "captions": "video/e17.id.vtt"
+}

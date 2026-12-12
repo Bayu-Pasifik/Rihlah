@@ -1,0 +1,84 @@
+{
+  "scenes": [
+    {
+      "heading": "Tentara istana",
+      "kicker": "Abad ke-9",
+      "visual": "benteng",
+      "sources": [
+        "kennedy-baghdad"
+      ],
+      "text": "Para khalifah mengandalkan pasukan budak militer asal Turki, sampai ibu kota sempat dipindahkan ke Samarra. Lambat laun para panglima justru menentukan siapa yang boleh duduk di takhta."
+    },
+    {
+      "heading": "Banyak penguasa",
+      "kicker": "Abad ke-10 dan 11",
+      "visual": {
+        "points": [
+          [
+            "Kairo",
+            432,
+            220,
+            "l"
+          ],
+          [
+            "Baghdad",
+            564,
+            187,
+            "b"
+          ],
+          [
+            "Bukhara",
+            764,
+            123,
+            "l"
+          ]
+        ],
+        "routes": [
+          [
+            "Baghdad",
+            "Kairo"
+          ],
+          [
+            "Baghdad",
+            "Bukhara"
+          ]
+        ]
+      },
+      "sources": [
+        "lapidus",
+        "hodgson"
+      ],
+      "text": "Dinasti daerah bermunculan, seperti Samaniyah di timur dan Fathimiyah di Mesir. Buwaihi lalu Seljuk menguasai Baghdad. Khalifah tetap menjadi lambang persatuan, tetapi kekuasaan nyatanya terbatas."
+    },
+    {
+      "heading": "Ancaman dari timur",
+      "kicker": "Abad ke-13",
+      "visual": "tenda",
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Di bawah Jenghis Khan dan penerusnya, pasukan Mongol menaklukkan wilayah luas, menghancurkan kota-kota di Asia Tengah dan Persia. Cucunya, Hulagu, kemudian bergerak menuju Irak."
+    },
+    {
+      "heading": "Kota yang runtuh",
+      "kicker": "656 H, 1258 M",
+      "visual": "duka",
+      "sources": [
+        "hodgson",
+        "kennedy-baghdad"
+      ],
+      "text": "Baghdad dikepung dan direbut. Penduduk dibantai dalam jumlah besar, meski angkanya berbeda antarsumber. Khalifah Al-Musta’shim dibunuh, dan banyak bangunan serta buku musnah."
+    },
+    {
+      "heading": "Ilmu tidak mati",
+      "kicker": "Sesudah 1258",
+      "visual": "astrolab",
+      "sources": [
+        "hodgson",
+        "lapidus"
+      ],
+      "text": "Peristiwa itu pukulan yang dalam, tetapi bukan akhir peradaban Islam. Kairo menampung banyak ulama, para penguasa Mongol kelak memeluk Islam, dan di Maragha para astronom terus meneliti langit."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "heading": "Benih di Khurasan",
+      "kicker": "Sebelum 747 M",
+      "visual": {
+        "points": [
+          [
+            "Damaskus",
+            483,
+            185,
+            "l"
+          ],
+          [
+            "Kufah",
+            564,
+            200,
+            "b"
+          ],
+          [
+            "Merv",
+            738,
+            144
+          ]
+        ],
+        "routes": [
+          [
+            "Damaskus",
+            "Kufah"
+          ],
+          [
+            "Kufah",
+            "Merv"
+          ]
+        ]
+      },
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Jauh di timur, di Khurasan, ketidakpuasan terhadap Umayyah menguat. Dakwah rahasia menyerukan kepemimpinan seorang dari keluarga Nabi, tanpa menyebut nama, sehingga banyak kelompok bersedia mendukung."
+    },
+    {
+      "heading": "Panji hitam",
+      "kicker": "747 M",
+      "visual": "tenda",
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Abu Muslim mengibarkan panji hitam di dekat Merv. Pasukannya, gabungan orang Arab dan mualaf Persia, bergerak ke barat dan memenangkan pertempuran demi pertempuran."
+    },
+    {
+      "heading": "Baiat di Kufah",
+      "kicker": "132 H, 749 sampai 750 M",
+      "visual": "masjid",
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Di Kufah, Abul Abbas, keturunan paman Nabi, dibaiat sebagai khalifah. Di tepi Sungai Zab, pasukan Umayyah terakhir dikalahkan, dan khalifah Marwan terbunuh dalam pelariannya."
+    },
+    {
+      "heading": "Sisi kelam",
+      "kicker": "Perburuan lawan",
+      "visual": "duka",
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Kemenangan itu disertai pembunuhan banyak anggota keluarga Umayyah. Sebagian pendukung dari pihak keluarga Ali juga kecewa, karena kekuasaan tidak berpindah kepada mereka."
+    },
+    {
+      "heading": "Al-Manshur berkuasa",
+      "kicker": "754 M",
+      "visual": "timbangan",
+      "sources": [
+        "kennedy-baghdad"
+      ],
+      "text": "Khalifah kedua, Al-Manshur, memperkokoh negara dengan tangan keras. Abu Muslim yang terlalu berpengaruh disingkirkan, pemberontakan dipadamkan, dan tata usaha pemerintahan diperkuat dengan bantuan para sekretaris Persia."
+    }
+  ]
+}

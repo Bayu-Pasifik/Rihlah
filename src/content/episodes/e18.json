@@ -1,0 +1,82 @@
+{
+  "season": 4,
+  "order": 3,
+  "slug": "zaman-penerjemahan",
+  "title": "Penerjemahan dan ilmu",
+  "years": {
+    "from": 800,
+    "to": 1037
+  },
+  "place": {
+    "name": "Harran",
+    "x": 510,
+    "y": 153,
+    "side": "l"
+  },
+  "summary": "Gerakan penerjemahan, aljabar, kedokteran, optik, dan astronomi.",
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Menerjemahkan dunia"
+    },
+    {
+      "t": 14,
+      "title": "Baitul Hikmah"
+    },
+    {
+      "t": 29,
+      "title": "Aljabar"
+    },
+    {
+      "t": 42,
+      "title": "Langit dan cahaya"
+    },
+    {
+      "t": 55,
+      "title": "Kedokteran"
+    }
+  ],
+  "paragraphs": [
+    {
+      "t": 0,
+      "sources": [
+        "gutas",
+        "kennedy-baghdad"
+      ],
+      "text": "Karya Yunani, Persia, dan India diterjemahkan ke bahasa Arab. Penerjemahnya beragam, termasuk orang Kristen seperti Hunain bin Ishaq dan orang Sabian dari Harran. Khalifah dan orang kaya menjadi penyokongnya."
+    },
+    {
+      "t": 14.6,
+      "sources": [
+        "gutas"
+      ],
+      "text": "Baitul Hikmah sering disebut sebagai pusat kegiatan ini. Sejarawan berbeda pendapat tentang bentuk persisnya, apakah akademi besar atau terutama perpustakaan istana. Yang pasti, semangat ilmunya meluas."
+    },
+    {
+      "t": 29.2,
+      "sources": [
+        "gutas",
+        "lapidus"
+      ],
+      "text": "Al-Khawarizmi menulis kitab tentang cara menyelesaikan persamaan. Dari judulnya lahir kata aljabar, dan dari namanya kata algoritma. Ia juga memperkenalkan hitungan dengan angka dari India."
+    },
+    {
+      "t": 42.2,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Para astronom memperbaiki tabel peredaran benda langit dan menyempurnakan astrolab. Ibnu al-Haitsam meneliti penglihatan dan cahaya dengan menekankan percobaan, dan karyanya kelak dibaca di Eropa."
+    },
+    {
+      "t": 55,
+      "sources": [
+        "lapidus"
+      ],
+      "text": "Ar-Razi membedakan cacar dari campak lewat pengamatan cermat. Ibnu Sina menyusun Al-Qanun fit Thibb, ensiklopedia kedokteran yang menjadi buku ajar selama berabad-abad di Timur dan Barat."
+    }
+  ],
+  "draft": true,
+  "video": "video/e18.mp4",
+  "poster": "video/e18.webp",
+  "captions": "video/e18.id.vtt"
+}

@@ -1,0 +1,94 @@
+{
+  "scenes": [
+    {
+      "heading": "Kota Perdamaian",
+      "kicker": "145 H, 762 M",
+      "visual": "kota",
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Al-Manshur membangun ibu kota baru di tepi Sungai Tigris. Namanya Madinatus Salam, kota perdamaian, dikenal sebagai Baghdad. Bagian intinya berbentuk lingkaran dengan empat gerbang."
+    },
+    {
+      "heading": "Persimpangan dunia",
+      "kicker": "Perdagangan",
+      "visual": {
+        "points": [
+          [
+            "Kairo",
+            432,
+            220,
+            "l"
+          ],
+          [
+            "Baghdad",
+            564,
+            187,
+            "b"
+          ],
+          [
+            "Samarkand",
+            789,
+            123,
+            "l"
+          ],
+          [
+            "Basrah",
+            597,
+            215
+          ]
+        ],
+        "routes": [
+          [
+            "Baghdad",
+            "Samarkand"
+          ],
+          [
+            "Baghdad",
+            "Kairo"
+          ],
+          [
+            "Baghdad",
+            "Basrah"
+          ]
+        ]
+      },
+      "sources": [
+        "kennedy-baghdad",
+        "lapidus"
+      ],
+      "text": "Letaknya strategis. Kapal datang lewat sungai dari Teluk, kafilah tiba dari Asia Tengah dan Laut Tengah. Barang, orang, dan gagasan bertemu, menjadikan Baghdad salah satu kota terbesar di dunia."
+    },
+    {
+      "heading": "Harun ar-Rasyid",
+      "kicker": "786 sampai 809 M",
+      "visual": "kubah",
+      "sources": [
+        "kennedy-baghdad",
+        "tabari"
+      ],
+      "text": "Di masa Harun ar-Rasyid, istana Baghdad termasyhur karena kemewahan dan dukungan bagi ulama serta sastrawan. Kisah-kisah rakyat tentang dirinya perlu dibedakan dari catatan sejarah."
+    },
+    {
+      "heading": "Kertas",
+      "kicker": "Akhir abad ke-8",
+      "visual": "dokumen",
+      "sources": [
+        "kennedy-baghdad",
+        "gutas"
+      ],
+      "text": "Pembuatan kertas berkembang di Baghdad, setelah lebih dulu dikenal di Samarkand. Buku menjadi lebih murah daripada perkamen, pasar penyalin tumbuh, dan ilmu menyebar lebih luas."
+    },
+    {
+      "heading": "Perang dua saudara",
+      "kicker": "811 sampai 813 M",
+      "visual": "batu",
+      "sources": [
+        "tabari",
+        "kennedy-baghdad"
+      ],
+      "text": "Sepeninggal Harun, putranya Al-Amin dan Al-Ma’mun berebut kekuasaan. Baghdad dikepung dan rusak berat. Al-Ma’mun menang, tetapi negara sudah mulai retak di daerah-daerahnya."
+    }
+  ]
+}
