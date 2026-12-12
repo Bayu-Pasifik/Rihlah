@@ -6,7 +6,7 @@ export default function Sources() {
   return (
     <>
       <h1>Rujukan</h1>
-      <p>Sumber yang dipakai pada episode yang sudah terbit. Nomor halaman dan hadis dilengkapi saat review.</p>
+      <p>Rujukan yang disarankan untuk memeriksa naskah. Belum dicocokkan per halaman; nomor halaman dan hadis dilengkapi saat review.</p>
       <ul>{Object.entries(sources).map(([key, text]) => <li key={key}>{text}</li>)}</ul>
     </>
   );
