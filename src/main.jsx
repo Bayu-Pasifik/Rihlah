@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/fraunces';
-import '@fontsource-variable/source-sans-3';
+import '@fontsource/young-serif';
+import '@fontsource-variable/figtree';
 import '@fontsource/amiri/400.css';
 import './styles/tokens.css';
 import './styles/base.css';

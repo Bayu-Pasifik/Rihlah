@@ -1,0 +1,56 @@
+/* Beranda panorama. Dibatasi di bawah .pano agar halaman lain tidak terdampak. */
+.pano .panggung{position:fixed;inset:0;overflow:hidden;background:linear-gradient(var(--p-atas),var(--p-bawah) 78%)}
+.pano .matahari{position:absolute;width:13vmin;height:13vmin;border-radius:50%;background:var(--p-surya);box-shadow:0 0 8vmin 2vmin color-mix(in srgb,var(--p-surya) 55%,transparent)}
+.pano .lapis{position:absolute;left:0;bottom:0;height:100%;width:0;will-change:transform}
+.pano .lapis svg{position:absolute;overflow:visible;transform:translateX(-50%)}
+.pano .tanah{position:absolute;left:0;right:0;bottom:0;height:var(--t);background:var(--p-pasir)}
+.pano .kafilah{position:absolute;left:50%;bottom:calc(var(--t) - 8px);width:min(520px,80vw);transform:translateX(-50%)}
+.pano .kafilah .kaki{transform-box:fill-box;transform-origin:top}
+.pano h1{position:absolute;left:4vw;right:4vw;top:15vh;font:400 clamp(38px,7vw,104px)/1 var(--font-judul);text-align:center;color:var(--p-huruf);text-wrap:balance;pointer-events:none}
+.pano .judul{position:absolute;left:4vw;right:4vw;top:13vh;text-align:center;color:var(--p-huruf)}
+.pano .judul h2{font:400 clamp(30px,5.4vw,72px)/1.04 var(--font-judul);text-wrap:balance;max-width:18ch;margin:auto}
+.pano .judul p{font-weight:600;font-size:clamp(15px,1.6vw,20px);margin-top:8px}
+.pano .kartu{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(680px,calc(100% - 24px));background:#fffdf8;border-radius:20px;padding:14px;display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:center}
+.pano .kartu button.mini{position:relative;display:block;width:100%;height:132px;margin:0;padding:0;border-radius:12px;overflow:hidden;background:#2c5d86}
+.pano .mini svg{width:100%;height:100%;display:block}
+.pano .mini span{position:absolute;right:6px;bottom:6px;background:#fffdf8;color:#1b1420;font-size:12px;border-radius:99px;padding:2px 10px}
+.pano .peta-penuh{border:0;border-radius:20px;padding:0;width:min(1100px,94vw);height:min(720px,86vh);margin:auto;overflow:hidden;background:#2c5d86}
+.pano .peta-penuh[open]{display:flex;flex-direction:column}
+.pano .peta-penuh::backdrop{background:#0b0714cc}
+.pano .kepala-peta{display:flex;gap:10px;justify-content:space-between;background:#fffdf8;padding:10px 12px}
+.pano .kepala-peta select, .pano .kepala-peta button{font:600 15px var(--font-isi);border:2px solid #1b1420;border-radius:99px;background:#fff;padding:7px 14px;min-width:0}
+.pano .peta-penuh>svg{flex:1;min-height:0;width:100%;display:block}
+.pano .daratan{fill:#ecd6a4;stroke:#7a5a34;stroke-width:1;vector-effect:non-scaling-stroke}
+.pano .rel{fill:none;stroke:#b0291f;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-width:3;stroke-dasharray:1 7;opacity:.6}
+.pano .rel.lalu{stroke-dasharray:none;opacity:1}
+.pano .pos{cursor:pointer}
+.pano .pos circle{fill:#fffdf8;stroke:#1b1420}
+.pano .pos text{font-family:var(--font-isi);font-weight:800;fill:#1b1420;stroke:#fffdf8;paint-order:stroke;stroke-linejoin:round}
+.pano .pos:hover circle, .pano .pos:focus-visible circle{fill:#f4c65d}
+.pano .kini{fill:#b0291f;stroke:#fffdf8}
+.pano .kartu button{font:800 16px var(--font-isi);background:#1b1420;color:#fff;border:0;border-radius:99px;padding:10px 22px;margin-top:10px;cursor:pointer}
+.pano .kartu small{display:block;font-size:12px;opacity:.7;margin-top:6px}
+.pano .zaman{position:fixed;top:0;left:0;right:0;z-index:2;display:flex;gap:4px;padding:10px 12px}
+.pano .zaman button{flex:1;border:0;background:none;cursor:pointer;color:var(--p-huruf);font:600 12px var(--font-isi);text-align:left;min-width:0}
+.pano .zaman i{display:block;height:6px;border-radius:3px;background:color-mix(in srgb,var(--p-huruf) 28%,transparent);margin-bottom:5px;overflow:hidden}
+.pano .zaman i b{display:block;height:100%;width:100%;background:var(--p-huruf);transform:scaleX(var(--isi,0));transform-origin:left}
+.pano .zaman span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pano :focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #1b1420}
+.pano .sembunyi{opacity:0;visibility:hidden}
+.pano .judul, .pano h1, .pano .kartu{transition:opacity .3s,visibility .3s}
+@media (max-width:700px){
+ .pano .kartu{grid-template-columns:1fr;gap:8px}
+ .pano .kartu button.mini{height:104px}
+ .pano .dekat{display:none}
+ .pano .zaman span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* base.css membatasi lebar svg; lapisan selebar 0 butuh pembatas itu dimatikan */
+.pano svg { max-width: none; }
+.pano .kartu, .pano .peta-penuh { color: #1b1420; }
+.pano p { margin: 0; max-width: none; }
+.pano h1, .pano h2 { margin-bottom: 0; }
+@media (max-width: 30rem) {
+  .pano h1 { top: 22vh; }
+  .pano .judul { top: 21vh; }
+}

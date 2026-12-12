@@ -6,8 +6,8 @@ import { SplitText } from 'gsap/SplitText';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
 
-// beranda dan halaman musim berbagi peta, jadi perpindahannya tanpa tirai
-const onMap = (path) => path === '/' || path.startsWith('/musim/');
+// halaman musim berbagi peta, jadi perpindahan antar musim tanpa tirai
+const onMap = (path) => path.startsWith('/musim/');
 
 // Transisi halaman, judul muncul per baris, dan kartu muncul saat masuk layar.
 // Efek diambil dari katalog motion-lab. Semua mati bila gerak dikurangi.
@@ -28,13 +28,14 @@ export default function useMotion(pathname, main, curtain, progress) {
       }
       const delay = wipe ? 0.35 : 0;
 
-      const title = main.current.querySelector('h1');
+      // beranda panorama mengatur judulnya sendiri
+      const title = pathname === '/' ? null : main.current.querySelector('h1');
       if (title) {
         const split = SplitText.create(title, { type: 'lines', mask: 'lines' });
         gsap.from(split.lines, { yPercent: 110, duration: 0.8, delay, stagger: 0.12, ease: 'power3.out', onComplete: () => split.revert() });
       }
 
-      const items = main.current.querySelectorAll('.kartu, .linimasa li, .musim li');
+      const items = main.current.querySelectorAll(pathname === '/' ? '.tidak-ada' : '.kartu, .linimasa li, .musim li');
       if (items.length) {
         // opacity, bukan autoAlpha: kartu di bawah layar tetap bisa difokus dan dibaca pembaca layar
         gsap.set(items, { opacity: 0, y: 32 });

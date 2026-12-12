@@ -14,10 +14,10 @@ Hindari: kubah dan bulan sabit sebagai hiasan generik, gradien emas mengkilap, o
 
 | Token | Nilai | Pakai |
 |-------|-------|-------|
-| `--malam` | `#101B2D` | latar utama |
-| `--malam-2` | `#18263D` | panel |
-| `--pasir` | `#EDE3CC` | teks utama, latar halaman baca |
-| `--kuningan` | `#D2A24C` | garis rute, penanda aktif |
+| `--malam` | `#120F2B` | latar utama |
+| `--malam-2` | `#211B45` | panel |
+| `--pasir` | `#FFF6EA` | teks utama, latar halaman baca |
+| `--kuningan` | `#F4C65D` | garis rute, penanda aktif |
 | `--zaitun` | `#6F8F72` | wilayah dan oasis di peta |
 | `--bata` | `#B0563F` | peristiwa konflik, dipakai hemat |
 | `--tinta` | `#1E2430` | teks di atas pasir |
@@ -28,8 +28,8 @@ Kontras tiap pasangan teks dan latar diuji pada Fase 2.
 
 | Peran | Font | Catatan |
 |-------|------|---------|
-| Judul | Fraunces | berkarakter, dipakai besar |
-| Isi | Source Sans 3 | mudah dibaca di ponsel |
+| Judul | Young Serif | berkarakter, dipakai besar |
+| Isi | Figtree | mudah dibaca di ponsel |
 | Arab | Amiri | `lang="ar"`, `dir="rtl"`, `line-height` minimal 1.9 |
 
 Semua font di-host sendiri dengan `font-display: swap`.
@@ -56,6 +56,8 @@ Rute memakai `HashRouter` agar aman di GitHub Pages.
 | `#/tentang` | Tujuan proyek dan aturan konten |
 
 ### Beranda
+
+Panorama kafilah (`src/panorama/`): gulir berarti berjalan melintasi semua episode, langit berubah dari fajar ke malam, peta kecil mengikuti posisi dan bisa dibuka penuh. Sketsa di bawah adalah susunan lama, kini hanya untuk halaman musim.
 
 ```
 +----------------------------------+
@@ -143,7 +145,7 @@ Daftar musim (judul, rentang tahun, `viewBox` peta, status) di `src/content/seas
 - Sumber VO bebas (rekaman sendiri atau TTS), yang masuk pipeline hanya file `vo.wav` per adegan.
 - Durasi adegan mengikuti durasi file suara, bukan sebaliknya.
 - Kamus pelafalan untuk istilah Arab disimpan di `video/pelafalan.md`.
-- Latar suara opsional: ambien alam (angin, pasir) berlisensi bebas, tanpa musik.
+- Video tanpa musik. Situs punya instrumental latar yang dibuat di browser (`src/musik.js`), mati secara bawaan dan berhenti saat video diputar.
 
 ## 8. Alur produksi
 

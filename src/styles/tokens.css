@@ -1,16 +1,16 @@
 :root {
   /* Warna */
-  --malam: #101b2d;
-  --malam-2: #18263d;
-  --pasir: #ede3cc;
-  --kuningan: #d2a24c;
+  --malam: #120f2b;
+  --malam-2: #211b45;
+  --pasir: #fff6ea;
+  --kuningan: #f4c65d;
   --zaitun: #6f8f72;
   --bata: #b0563f;
   --tinta: #1e2430;
 
   /* Huruf */
-  --font-judul: 'Fraunces Variable', Georgia, serif;
-  --font-isi: 'Source Sans 3 Variable', system-ui, sans-serif;
+  --font-judul: 'Young Serif', Georgia, serif;
+  --font-isi: 'Figtree Variable', system-ui, sans-serif;
   --font-arab: 'Amiri', serif;
 
   /* Skala huruf */

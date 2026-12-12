@@ -30,12 +30,19 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
   const noOverflow = () => page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
 
   await page.goto(BASE);
-  check(await shows('Kisah sejarah'), `${label}: beranda tampil`);
-  check((await page.locator('.musim li').count()) === 8, `${label}: delapan musim`);
-  check((await page.locator('.kartu').count()) === 6, `${label}: enam episode`);
+  check(await shows('Berjalanlah'), `${label}: beranda tampil`);
+  check((await page.locator('.zaman button').count()) === 8, `${label}: delapan musim`);
+  check(await until(() => !!document.querySelector('.mini .daratan')), `${label}: peta kecil tampil`);
+  await page.locator('.mini').click();
+  check((await page.locator('.peta-penuh .pos').count()) === 6, `${label}: peta penuh enam titik`);
+  await page.getByRole('button', { name: 'Tutup' }).click();
+  check((await page.getByRole('button', { name: 'Musik mati' }).count()) === 1, `${label}: musik mati secara bawaan`);
+  await page.getByRole('button', { name: 'Musik mati' }).click();
+  check((await page.getByRole('button', { name: 'Musik nyala' }).count()) === 1, `${label}: musik bisa dinyalakan`);
   check(await noOverflow(), `${label}: beranda tidak meluber`);
 
-  await page.getByRole('link', { name: 'Mulai perjalanan' }).click();
+  await page.getByRole('button', { name: 'Berangkat' }).click();
+  await page.getByRole('button', { name: 'Tonton episode 1 dari 6' }).click();
   await page.locator('.alinea').first().waitFor();
   check(await shows('Makkah sebelum risalah'), `${label}: buka episode 1`);
   check(await until(() => document.title.startsWith('Makkah')), `${label}: judul tab episode`);
@@ -49,8 +56,11 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
   await page.locator('video').evaluate((v) => v.pause());
 
   await page.goBack();
-  check(await shows('Kisah sejarah'), `${label}: tombol kembali`);
+  check(await shows('Berjalanlah'), `${label}: tombol kembali`);
+  check(await until(() => scrollY > 100), `${label}: beranda ingat posisi`);
 
+  await page.goto(`${BASE}#/musim/1`);
+  await page.locator('.kartu').first().waitFor();
   const before = await page.locator('.peta').getAttribute('viewBox');
   await page.getByRole('link', { name: /Islam di Nusantara/ }).click();
   await page.waitForTimeout(1200);
@@ -109,7 +119,7 @@ for (const [label, viewport] of [['ponsel', { width: 360, height: 740 }], ['desk
 }
 
 const calm = await browser.newPage({ reducedMotion: 'reduce' });
-await calm.goto(BASE);
+await calm.goto(`${BASE}#/musim/1`);
 await calm.locator('.rute-topeng').waitFor({ state: 'attached' });
 check(
   await calm.evaluate(() => getComputedStyle(document.querySelector('.rute-topeng')).strokeDashoffset === '0px'),

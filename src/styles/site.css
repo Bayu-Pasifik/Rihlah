@@ -55,3 +55,10 @@ article { max-width: 52rem; margin-inline: auto; }
 
 .tirai { position: fixed; inset: 0; z-index: 20; background: var(--malam-2); border-bottom: 3px dotted var(--kuningan); visibility: hidden; pointer-events: none; }
 .progres { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 15; background: var(--kuningan); transform: scaleX(0); transform-origin: left; pointer-events: none; }
+
+.musik { font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 999px; padding: var(--s-1) var(--s-3); cursor: pointer; }
+.musik[aria-pressed='true'] { background: var(--kuningan); border-color: var(--kuningan); color: var(--tinta); }
+/* beranda: header menumpang di atas langit panorama */
+.kepala.di-langit { position: fixed; z-index: 3; left: 0; right: 0; top: 44px; color: var(--p-huruf); padding-block: var(--s-1); }
+.kepala.di-langit .merek, .kepala.di-langit nav a { color: var(--p-huruf); }
+@media (max-width: 30rem) { .kepala.di-langit { top: 24px; } .kepala nav { gap: var(--s-2); flex-wrap: wrap; font-size: var(--t-xs); } }

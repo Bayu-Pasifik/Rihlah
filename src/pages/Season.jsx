@@ -10,31 +10,20 @@ import NotFound from './NotFound.jsx';
 export default function Season() {
   const { id } = useParams();
   const list = useRef(null);
-  const season = seasons.find((s) => s.id === Number(id ?? 1));
-  useTitle(id && season ? season.title : '');
+  const season = seasons.find((s) => s.id === Number(id));
+  useTitle(season ? season.title : '');
   if (!season) return <NotFound />;
 
   const items = seasonEpisodes(season.id);
   const places = items.length ? items.map((e) => e.place) : season.places;
   const watched = getWatched();
-  const first = items.find(isAvailable);
 
   return (
     <>
-      <section key={id ?? 'beranda'} className="pembuka">
-        {id ? (
-          <>
-            <p className="meta">Musim {season.id} · {yearRange(season.years)}</p>
-            <h1>{season.title}</h1>
-            <p>{season.summary}</p>
-          </>
-        ) : (
-          <>
-            <h1>Kisah sejarah Islam, adegan demi adegan.</h1>
-            <p>Ikuti perjalanan dari Makkah sebelum risalah hingga dunia Islam masa kini.</p>
-            {first && <Link className="tombol" to={`/episode/${first.slug}`}>Mulai perjalanan</Link>}
-          </>
-        )}
+      <section key={id} className="pembuka">
+        <p className="meta">Musim {season.id} · {yearRange(season.years)}</p>
+        <h1>{season.title}</h1>
+        <p>{season.summary}</p>
       </section>
 
       <nav aria-label="Musim" className="musim">

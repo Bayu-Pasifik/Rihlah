@@ -7,6 +7,8 @@ import Sources from './pages/Sources.jsx';
 import About from './pages/About.jsx';
 import NotFound from './pages/NotFound.jsx';
 import useMotion from './useMotion.js';
+import Home from './pages/Home.jsx';
+import Musik from './components/Musik.jsx';
 
 function Layout() {
   const { pathname } = useLocation();
@@ -31,17 +33,18 @@ function Layout() {
       <button type="button" className="lewati" onClick={() => main.current.focus()}>
         Lewati ke isi
       </button>
-      <header className="kepala wadah">
+      <header className={pathname === '/' ? 'kepala wadah di-langit' : 'kepala wadah'}>
         <Link to="/" className="merek">Rihlah</Link>
         <nav aria-label="Utama">
           <NavLink to="/linimasa">Linimasa</NavLink>
           <NavLink to="/rujukan">Rujukan</NavLink>
           <NavLink to="/tentang">Tentang</NavLink>
+          <Musik />
         </nav>
       </header>
       <main ref={main} tabIndex={-1} className="wadah">
         <Routes>
-          <Route path="/" element={<Season />} />
+          <Route path="/" element={<Home />} />
           <Route path="/musim/:id" element={<Season />} />
           <Route path="/episode/:slug" element={<Episode />} />
           <Route path="/linimasa" element={<Timeline />} />
@@ -50,7 +53,7 @@ function Layout() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
-      <footer className="kaki wadah">
+      <footer className="kaki wadah" hidden={pathname === '/'}>
         <p>Rihlah. Kisah sejarah Islam, adegan demi adegan.</p>
         <p>Data daratan: Natural Earth.</p>
       </footer>
